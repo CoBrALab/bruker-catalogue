@@ -50,6 +50,14 @@ _Avoid_: fixture, sample data
 
 ### Access & Consent
 
+**Contact**:
+An individual researcher or shared institutional mailbox linked to one or more **Research Groups** or **Catalogue Entries** whose email publication is governed by **Contact Consent**.
+_Avoid_: contact person, email owner, PI email
+
 **Contact Consent**:
-The explicit publication permission state (`pending`, `approved`, or `declined`) for a **Research Group** contact person's direct contact details on the public website.
+The explicit publication permission state (`pending`, `approved`, or `declined`) governing whether a **Contact**'s email address may appear in the public **Catalogue**.
 _Avoid_: opt-in flag, privacy status, email permission
+
+**Takedown Exclusion**:
+A permanent local suppression record for a **Catalogue Entry** removed at its author's request, preventing future discovery sweeps from re-indexing it.
+_Avoid_: blocklist, blacklist, ignore entry
