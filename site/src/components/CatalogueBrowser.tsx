@@ -238,17 +238,24 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
               value={searchState.q}
               onInput={(e) => handleSearchChange((e.target as HTMLInputElement).value)}
               placeholder="Search MRI sequences, protocols, software, CAD, tokens (T2*, B1+, PV360, CEST, 2H, Pulseq, authors)..."
-              class="w-full rounded-lg border border-border-strong bg-surface px-3.5 py-2.5 text-sm text-ink placeholder:text-ink-faint focus:border-accent focus:bg-panel focus:outline-none focus:ring-2 focus:ring-accent/20"
+              class="w-full rounded-lg border border-border-strong bg-surface px-3.5 py-2.5 text-base sm:text-sm text-ink placeholder:text-ink-faint focus:border-accent focus:bg-panel focus:outline-none focus:ring-2 focus:ring-accent/20"
             />
           </div>
 
           <div class="flex flex-wrap items-center gap-2">
             <button
               type="button"
+              aria-expanded={mobileSidebarOpen}
+              aria-controls="catalogue-facet-sidebar"
               onClick={() => setMobileSidebarOpen((v) => !v)}
-              class="lg:hidden rounded-lg border border-border-strong bg-surface px-3 py-2 text-xs font-medium text-ink cursor-pointer"
+              class={`lg:hidden rounded-lg border px-3 py-2 text-xs font-medium cursor-pointer ${
+                mobileSidebarOpen
+                  ? 'border-accent bg-accent-soft text-accent'
+                  : 'border-border-strong bg-surface text-ink'
+              }`}
             >
-              Filters {activeCount > 0 ? `(${activeCount})` : ''}
+              Filters {activeCount > 0 ? `(${activeCount}) ` : ''}
+              {mobileSidebarOpen ? '▴' : '▾'}
             </button>
 
             <label class="flex items-center gap-1.5 text-xs text-ink-muted">
@@ -298,6 +305,7 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
       {/* Two-Column Sticky Left Sidebar + Card Grid */}
       <div class="flex flex-col lg:flex-row gap-6 items-start">
         <aside
+          id="catalogue-facet-sidebar"
           aria-label="Catalogue facet filters"
           class={`w-full lg:w-68 shrink-0 rounded-xl border border-border bg-panel p-4 space-y-4 lg:sticky lg:top-[4.5rem] lg:max-h-[calc(100vh-5.5rem)] lg:overflow-y-auto lg:overscroll-contain ${
             mobileSidebarOpen ? 'block' : 'hidden lg:block'
@@ -349,7 +357,7 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
         </aside>
 
         {/* Right Results Column */}
-        <section class="flex-1 min-w-0 space-y-3.5">
+        <section class="w-full flex-1 min-w-0 space-y-3.5">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <p class="text-sm text-ink-muted">
               Showing <strong class="text-ink">{searchResult.results.length}</strong> of{' '}
@@ -357,19 +365,19 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
             </p>
 
             {activeCount > 0 && (
-              <div class="flex flex-wrap items-center gap-1.5">
+              <div class="flex flex-wrap items-center gap-1.5 max-w-full">
                 {ALL_FACETS.flatMap((facet) =>
                   searchState.filters[facet].map((val) => (
                     <button
                       key={`${facet}:${val}`}
                       type="button"
                       onClick={() => handleToggleFacet(facet, val)}
-                      class="inline-flex items-center gap-1 rounded-full bg-accent-soft px-2.5 py-0.5 text-xs font-medium text-accent hover:bg-sky-200 cursor-pointer"
+                      class="inline-flex max-w-full items-center gap-1 rounded-full bg-accent-soft px-2.5 py-0.5 text-left text-xs font-medium text-accent hover:bg-sky-200 cursor-pointer"
                     >
-                      <span>
+                      <span class="min-w-0 wrap-anywhere">
                         {FACET_TITLES[facet]}: {engine.getOptionLabel(facet, val)}
                       </span>
-                      <span aria-hidden="true">×</span>
+                      <span class="shrink-0" aria-hidden="true">×</span>
                     </button>
                   ))
                 )}
@@ -378,7 +386,7 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
           </div>
 
           {searchResult.results.length === 0 ? (
-            <div class="rounded-xl border border-dashed border-border-strong bg-panel p-10 text-center space-y-3">
+            <div class="rounded-xl border border-dashed border-border-strong bg-panel p-6 sm:p-10 text-center space-y-3">
               <p class="text-sm font-medium text-ink">
                 No Catalogue Entries match your current search and filters.
               </p>
@@ -403,7 +411,7 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
                 return (
                   <article
                     key={entry.id}
-                    class="relative group flex flex-col justify-between rounded-xl border border-border bg-panel p-4 shadow-xs hover:border-accent hover:shadow-md transition space-y-3"
+                    class="relative group min-w-0 flex flex-col justify-between rounded-xl border border-border bg-panel p-4 shadow-xs hover:border-accent hover:shadow-md transition space-y-3"
                   >
                     <div class="space-y-2.5">
                       <div class="flex flex-wrap items-center justify-between gap-1.5">
@@ -424,7 +432,7 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
                       </div>
 
                       <div>
-                        <h3 class="text-base font-bold leading-snug">
+                        <h3 class="text-base font-bold leading-snug wrap-anywhere">
                           <a
                             href={entryHref}
                             class="text-ink group-hover:text-accent focus-visible:underline after:absolute after:inset-0"
@@ -437,20 +445,20 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
                             <button
                               type="button"
                               onClick={() => handleToggleFacet('group', primaryGroup.id)}
-                              class="relative z-10 font-medium text-accent hover:underline cursor-pointer"
+                              class="relative z-10 text-left font-medium text-accent hover:underline cursor-pointer wrap-anywhere"
                             >
                               {primaryGroup.short_name ?? primaryGroup.name}
                             </button>
                           )}
                           {entry.short_name && (
-                            <span class="font-mono text-[11px] text-ink-faint">
+                            <span class="font-mono text-[11px] text-ink-faint wrap-anywhere">
                               · {entry.short_name}
                             </span>
                           )}
                         </div>
                       </div>
 
-                      <p class="text-xs leading-relaxed text-ink-muted line-clamp-3">
+                      <p class="text-xs leading-relaxed text-ink-muted line-clamp-3 wrap-anywhere">
                         {entry.summary}
                       </p>
 
@@ -514,7 +522,7 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
         <div
           role="status"
           aria-live="polite"
-          class="fixed bottom-4 right-4 z-50 rounded-lg bg-ink px-3.5 py-2 text-xs font-medium text-white shadow-lg"
+          class="fixed bottom-4 right-4 left-4 sm:left-auto z-50 rounded-lg bg-ink px-3.5 py-2 text-center sm:text-left text-xs font-medium text-white shadow-lg"
         >
           {toast}
         </div>

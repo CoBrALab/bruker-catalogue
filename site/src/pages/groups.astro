@@ -34,8 +34,8 @@ const jsonLd = buildCollectionJsonLd(
   jsonLd={jsonLd}
 >
   <main class="mx-auto max-w-6xl px-4 py-6 space-y-6">
-    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-2">
-      <h1 class="text-2xl font-bold text-ink">Research Groups</h1>
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-6 shadow-xs space-y-2">
+      <h1 class="text-xl sm:text-2xl font-bold text-ink">Research Groups</h1>
       <p class="text-sm text-ink-muted">
         <strong>{groupsList.length}</strong> laboratories, consortia, and contributor groups across{' '}
         <strong>{payload.entries.length}</strong> Catalogue Entries. Note that <strong>CRMSB</strong>{' '}
@@ -51,25 +51,25 @@ const jsonLd = buildCollectionJsonLd(
           return (
             <section
               id={group.id}
-              class="scroll-mt-20 rounded-xl border border-border bg-panel p-5 shadow-xs space-y-3"
+              class="min-w-0 scroll-mt-20 rounded-xl border border-border bg-panel p-4 sm:p-5 shadow-xs space-y-3"
             >
               <div class="flex items-start justify-between gap-3">
-                <div>
-                  <h2 class="text-base font-bold text-ink">{group.name}</h2>
-                  <p class="text-xs text-ink-muted">
+                <div class="min-w-0">
+                  <h2 class="text-base font-bold text-ink wrap-anywhere">{group.name}</h2>
+                  <p class="text-xs text-ink-muted wrap-anywhere">
                     {group.institution}
                     {group.city ? ` · ${group.city}` : ''} · {group.country}
                   </p>
                 </div>
                 <a
                   href={withBase(`/?group=${encodeURIComponent(group.id)}`)}
-                  class="shrink-0 rounded-md bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent hover:bg-sky-200"
+                  class="shrink-0 whitespace-nowrap rounded-md bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent hover:bg-sky-200"
                 >
                   Filter ({groupEntries.length})
                 </a>
               </div>
 
-              {group.notes && <p class="text-xs text-ink-muted">{group.notes}</p>}
+              {group.notes && <p class="text-xs text-ink-muted wrap-anywhere">{group.notes}</p>}
 
               {(group.homepage_url || group.portal_url) && (
                 <div class="flex flex-wrap gap-3 text-xs">
@@ -80,7 +80,7 @@ const jsonLd = buildCollectionJsonLd(
                       rel="noopener noreferrer"
                       class="text-accent hover:underline"
                     >
-                      Research Group webpage ↗
+                      Research Group webpage&nbsp;↗
                     </a>
                   )}
                   {group.portal_url && (
@@ -90,7 +90,7 @@ const jsonLd = buildCollectionJsonLd(
                       rel="noopener noreferrer"
                       class="text-accent hover:underline"
                     >
-                      Portal / index repository ↗
+                      Portal / index repository&nbsp;↗
                     </a>
                   )}
                 </div>
@@ -98,14 +98,14 @@ const jsonLd = buildCollectionJsonLd(
 
               <ul class="divide-y divide-border/70 border-t border-border pt-2 text-xs">
                 {groupEntries.map((entry) => (
-                  <li class="py-1.5 flex items-baseline justify-between gap-2">
+                  <li class="py-2 flex flex-col lg:flex-row lg:items-baseline lg:justify-between gap-0.5 lg:gap-3">
                     <a
                       href={withBase(`/entries/${entry.id}/`)}
-                      class="font-medium text-ink hover:text-accent"
+                      class="min-w-0 font-medium text-ink hover:text-accent wrap-anywhere"
                     >
                       {entry.title}
                     </a>
-                    <span class="shrink-0 text-[11px] text-ink-faint">
+                    <span class="text-[11px] text-ink-faint lg:text-right lg:shrink-0 lg:max-w-[45%]">
                       {entry.categories.map((c) => CATEGORY_LABELS[c]).join(', ')}
                     </span>
                   </li>

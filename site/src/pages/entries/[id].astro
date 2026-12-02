@@ -91,7 +91,7 @@ const indexHref = withBase('/');
     </div>
 
     {/* Entry Header Card */}
-    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-4">
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-6 shadow-xs space-y-4">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div class="flex flex-wrap items-center gap-1.5">
           {entry.categories.map((cat) => <CategoryBadge category={cat} />)}
@@ -103,7 +103,9 @@ const indexHref = withBase('/');
       </div>
 
       <div>
-        <h1 class="text-2xl font-bold tracking-tight text-ink">{entry.title}</h1>
+        <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-ink wrap-anywhere">
+          {entry.title}
+        </h1>
         <div class="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-muted">
           {
             entry.research_group_ids.map((gid) => {
@@ -111,19 +113,23 @@ const indexHref = withBase('/');
               return (
                 <a
                   href={withBase(`/groups/#${gid}`)}
-                  class="font-semibold text-accent hover:underline"
+                  class="font-semibold text-accent hover:underline wrap-anywhere"
                 >
                   {g ? g.name : gid}
                 </a>
               );
             })
           }
-          {entry.short_name && <span class="font-mono text-ink-faint">({entry.short_name})</span>}
+          {
+            entry.short_name && (
+              <span class="font-mono text-ink-faint wrap-anywhere">({entry.short_name})</span>
+            )
+          }
           <span class="text-ink-faint">· Last verified {entry.last_verified}</span>
         </div>
       </div>
 
-      <p class="text-sm leading-relaxed text-ink">{entry.summary}</p>
+      <p class="text-sm leading-relaxed text-ink wrap-anywhere">{entry.summary}</p>
 
       {/* Taxonomy Pills */}
       <div class="flex flex-wrap gap-1.5 pt-1 text-xs">
@@ -173,7 +179,7 @@ const indexHref = withBase('/');
         entry.field_strength.calibration_warning && (
           <div
             role="note"
-            class="rounded-lg border border-amber-border bg-amber-bg px-4 py-3 text-xs text-amber-ink"
+            class="rounded-lg border border-amber-border bg-amber-bg px-4 py-3 text-xs text-amber-ink wrap-anywhere"
           >
             <strong class="font-semibold">Field Calibration Warning: </strong>
             {entry.field_strength.calibration_warning}
@@ -185,13 +191,13 @@ const indexHref = withBase('/');
     {/* Technical Specs Grid */}
     <div class="grid gap-6 md:grid-cols-2">
       {/* ParaVision Support Table */}
-      <section class="rounded-xl border border-border bg-panel p-5 shadow-xs space-y-3">
+      <section class="min-w-0 rounded-xl border border-border bg-panel p-4 sm:p-5 shadow-xs space-y-3">
         <h2 class="text-sm font-bold uppercase tracking-wider text-ink">ParaVision Compatibility</h2>
         <div class="overflow-x-auto">
           <table class="w-full text-left text-xs">
             <thead>
               <tr class="border-b border-border text-ink-faint">
-                <th class="py-1.5 pr-3 font-semibold">Generation</th>
+                <th class="py-1.5 pr-3 font-semibold whitespace-nowrap">Generation</th>
                 <th class="py-1.5 pr-3 font-semibold">Status</th>
                 <th class="py-1.5 font-semibold">Versions / Notes</th>
               </tr>
@@ -200,13 +206,13 @@ const indexHref = withBase('/');
               {
                 entry.paravision_support.map((pv) => (
                   <tr>
-                    <td class="py-2 pr-3 font-mono font-medium text-ink">
+                    <td class="py-2 pr-3 font-mono font-medium text-ink whitespace-nowrap align-top">
                       {formatPvBadgeLabel(pv)}
                     </td>
-                    <td class="py-2 pr-3 capitalize text-ink-muted">
+                    <td class="py-2 pr-3 capitalize text-ink-muted align-top">
                       {pv.status.replace(/_/g, ' ')}
                     </td>
-                    <td class="py-2 text-ink-muted">
+                    <td class="py-2 text-ink-muted align-top wrap-anywhere">
                       {[
                         pv.versions?.join(', '),
                         pv.subversions?.map((s) => s.toUpperCase()).join(', '),
@@ -228,7 +234,7 @@ const indexHref = withBase('/');
               <h3 class="text-xs font-semibold text-ink-muted">Included Method / Module Names</h3>
               <div class="flex flex-wrap gap-1.5">
                 {entry.included_methods.map((m) => (
-                  <code class="rounded bg-subtle px-2 py-0.5 font-mono text-[11px] text-ink">
+                  <code class="max-w-full rounded bg-subtle px-2 py-0.5 font-mono text-[11px] text-ink wrap-anywhere">
                     {m}
                   </code>
                 ))}
@@ -239,14 +245,14 @@ const indexHref = withBase('/');
       </section>
 
       {/* Field, Nuclei, Platforms & Licensing Table */}
-      <section class="rounded-xl border border-border bg-panel p-5 shadow-xs space-y-3">
+      <section class="min-w-0 rounded-xl border border-border bg-panel p-4 sm:p-5 shadow-xs space-y-3">
         <h2 class="text-sm font-bold uppercase tracking-wider text-ink">
           Field, Platform &amp; Licensing
         </h2>
         <dl class="divide-y divide-border/70 text-xs">
-          <div class="py-2 flex justify-between gap-4">
-            <dt class="font-medium text-ink-muted">Field Strength</dt>
-            <dd class="text-right text-ink">
+          <div class="py-2 flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-4">
+            <dt class="font-medium text-ink-muted shrink-0">Field Strength</dt>
+            <dd class="min-w-0 sm:text-right text-ink wrap-anywhere">
               <span class="font-mono font-medium">{entry.field_strength.buckets.join(', ')}</span>
               <span class="text-ink-faint"> ({entry.field_strength.status})</span>
               {entry.field_strength.values_tesla && (
@@ -266,48 +272,52 @@ const indexHref = withBase('/');
               )}
             </dd>
           </div>
-          <div class="py-2 flex justify-between gap-4">
-            <dt class="font-medium text-ink-muted">Nuclei</dt>
-            <dd class="text-right font-mono text-ink">
+          <div class="py-2 flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-4">
+            <dt class="font-medium text-ink-muted shrink-0">Nuclei</dt>
+            <dd class="min-w-0 sm:text-right font-mono text-ink wrap-anywhere">
               {entry.nuclei.length > 0 ? entry.nuclei.map(labelFor).join(', ') : 'Unspecified'}
             </dd>
           </div>
-          <div class="py-2 flex justify-between gap-4">
-            <dt class="font-medium text-ink-muted">Platforms</dt>
-            <dd class="text-right text-ink">{entry.platforms.map(labelFor).join(', ')}</dd>
+          <div class="py-2 flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-4">
+            <dt class="font-medium text-ink-muted shrink-0">Platforms</dt>
+            <dd class="min-w-0 sm:text-right text-ink wrap-anywhere">
+              {entry.platforms.map(labelFor).join(', ')}
+            </dd>
           </div>
-          <div class="py-2 flex justify-between gap-4">
-            <dt class="font-medium text-ink-muted">Code License</dt>
-            <dd class="text-right font-mono text-ink">{entry.licensing.code_license}</dd>
+          <div class="py-2 flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-4">
+            <dt class="font-medium text-ink-muted shrink-0">Code License</dt>
+            <dd class="min-w-0 sm:text-right font-mono text-ink wrap-anywhere">
+              {entry.licensing.code_license}
+            </dd>
           </div>
-          <div class="py-2 flex justify-between gap-4">
-            <dt class="font-medium text-ink-muted">Sequence / Usage Terms</dt>
-            <dd class="text-right text-ink">
+          <div class="py-2 flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-4">
+            <dt class="font-medium text-ink-muted shrink-0">Sequence / Usage Terms</dt>
+            <dd class="min-w-0 sm:text-right text-ink wrap-anywhere">
               {entry.licensing.sequence_terms.replace(/_/g, ' ')}
             </dd>
           </div>
         </dl>
         {
           entry.licensing.acknowledgement_text && (
-            <p class="rounded bg-subtle p-2.5 text-[11px] text-ink-muted">
+            <p class="rounded bg-subtle p-2.5 text-[11px] text-ink-muted wrap-anywhere">
               <strong>Required acknowledgement:</strong> {entry.licensing.acknowledgement_text}
             </p>
           )
         }
         {
           entry.licensing.notes && (
-            <p class="text-xs text-ink-muted">{entry.licensing.notes}</p>
+            <p class="text-xs text-ink-muted wrap-anywhere">{entry.licensing.notes}</p>
           )
         }
       </section>
     </div>
 
     {/* Access & Distributions */}
-    <section class="rounded-xl border border-border bg-panel p-5 shadow-xs space-y-4">
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-5 shadow-xs space-y-4">
       <h2 class="text-sm font-bold uppercase tracking-wider text-ink">
         Access &amp; Upstream Distributions
       </h2>
-      <p class="text-sm text-ink">{entry.access.instructions}</p>
+      <p class="text-sm text-ink wrap-anywhere">{entry.access.instructions}</p>
 
       {
         entry.distributions.length > 0 && (
@@ -316,7 +326,7 @@ const indexHref = withBase('/');
               const status = dist.status ?? 'active';
               return (
                 <li class="rounded-lg border border-border bg-surface p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
-                  <div class="space-y-1 min-w-0">
+                  <div class="space-y-1 min-w-0 w-full">
                     <div class="flex flex-wrap items-center gap-2">
                       <span class="font-semibold text-ink">{dist.role.replace(/_/g, ' ')}</span>
                       {dist.reachability === 'network_restricted_403' && (
@@ -346,9 +356,9 @@ const indexHref = withBase('/');
                       rel="noopener noreferrer"
                       class="block truncate font-mono text-accent hover:underline"
                     >
-                      {dist.url} ↗
+                      {dist.url}&nbsp;↗
                     </a>
-                    {dist.notes && <p class="text-ink-muted">{dist.notes}</p>}
+                    {dist.notes && <p class="text-ink-muted wrap-anywhere">{dist.notes}</p>}
                   </div>
                 </li>
               );
@@ -365,7 +375,7 @@ const indexHref = withBase('/');
         entry.known_upstream_caveats.length > 0 ||
         entry.strengths.length > 0 ||
         entry.limitations.length > 0) && (
-        <section class="rounded-xl border border-border bg-panel p-5 shadow-xs space-y-4">
+        <section class="rounded-xl border border-border bg-panel p-4 sm:p-5 shadow-xs space-y-4">
           <h2 class="text-sm font-bold uppercase tracking-wider text-ink">
             Technical Notes &amp; Installation
           </h2>
@@ -373,7 +383,7 @@ const indexHref = withBase('/');
           {entry.known_upstream_caveats.length > 0 && (
             <div class="rounded-lg border border-amber-border/70 bg-amber-bg p-3.5 text-xs text-amber-ink space-y-1">
               <h3 class="font-bold">Known Upstream Caveats</h3>
-              <ul class="list-disc pl-5 space-y-1">
+              <ul class="list-disc pl-5 space-y-1 wrap-anywhere">
                 {entry.known_upstream_caveats.map((c) => (
                   <li>{c}</li>
                 ))}
@@ -384,16 +394,16 @@ const indexHref = withBase('/');
           {entry.usage_notes && (
             <div class="space-y-1">
               <h3 class="text-xs font-semibold uppercase tracking-wide text-ink-muted">Usage Notes</h3>
-              <p class="text-sm leading-relaxed text-ink">{entry.usage_notes}</p>
+              <p class="text-sm leading-relaxed text-ink wrap-anywhere">{entry.usage_notes}</p>
             </div>
           )}
 
           {(entry.strengths.length > 0 || entry.limitations.length > 0) && (
             <div class="grid gap-4 md:grid-cols-2 text-xs">
               {entry.strengths.length > 0 && (
-                <div class="space-y-1.5">
+                <div class="min-w-0 space-y-1.5">
                   <h3 class="font-semibold uppercase tracking-wide text-emerald-800">Strengths</h3>
-                  <ul class="list-disc pl-5 space-y-1 text-ink-muted">
+                  <ul class="list-disc pl-5 space-y-1 text-ink-muted wrap-anywhere">
                     {entry.strengths.map((s) => (
                       <li>{s}</li>
                     ))}
@@ -401,9 +411,9 @@ const indexHref = withBase('/');
                 </div>
               )}
               {entry.limitations.length > 0 && (
-                <div class="space-y-1.5">
+                <div class="min-w-0 space-y-1.5">
                   <h3 class="font-semibold uppercase tracking-wide text-ink-muted">Limitations</h3>
-                  <ul class="list-disc pl-5 space-y-1 text-ink-muted">
+                  <ul class="list-disc pl-5 space-y-1 text-ink-muted wrap-anywhere">
                     {entry.limitations.map((l) => (
                       <li>{l}</li>
                     ))}
@@ -418,7 +428,7 @@ const indexHref = withBase('/');
               <h3 class="text-xs font-semibold uppercase tracking-wide text-ink-muted">
                 Installation Notes
               </h3>
-              <pre class="overflow-x-auto rounded-lg bg-subtle p-3.5 font-mono text-xs text-ink whitespace-pre-wrap">{entry.install_notes}</pre>
+              <pre class="overflow-x-auto rounded-lg bg-subtle p-3.5 font-mono text-xs text-ink whitespace-pre-wrap wrap-anywhere">{entry.install_notes}</pre>
             </div>
           )}
         </section>
@@ -428,12 +438,12 @@ const indexHref = withBase('/');
     {/* Relations & Family Lineage */}
     {
       (entry.relations.length > 0 || inboundRelations.length > 0 || siblings.length > 0) && (
-        <section class="rounded-xl border border-border bg-panel p-5 shadow-xs space-y-3">
+        <section class="rounded-xl border border-border bg-panel p-4 sm:p-5 shadow-xs space-y-3">
           <h2 class="text-sm font-bold uppercase tracking-wider text-ink">
             Related Catalogue Entries
           </h2>
           {entry.family_id && siblings.length > 0 && (
-            <p class="text-xs text-ink-muted">
+            <p class="text-xs text-ink-muted wrap-anywhere">
               Family <code class="font-mono text-ink">{entry.family_id}</code>:{' '}
               {siblings.map((sib, i) => (
                 <>
@@ -449,7 +459,7 @@ const indexHref = withBase('/');
             {entry.relations.map((rel) => {
               const target = entryMap.get(rel.target_id);
               return (
-                <li class="flex flex-wrap items-baseline gap-2">
+                <li class="flex flex-wrap items-baseline gap-2 wrap-anywhere">
                   <span class="rounded bg-subtle px-2 py-0.5 font-medium text-ink-muted">
                     {RELATION_LABELS[rel.type] ?? rel.type}
                   </span>
@@ -464,7 +474,7 @@ const indexHref = withBase('/');
               );
             })}
             {inboundRelations.map((rel) => (
-              <li class="flex flex-wrap items-baseline gap-2">
+              <li class="flex flex-wrap items-baseline gap-2 wrap-anywhere">
                 <a
                   href={withBase(`/entries/${rel.source.id}/`)}
                   class="font-medium text-accent hover:underline"
@@ -482,7 +492,7 @@ const indexHref = withBase('/');
     }
 
     {/* Citations & License-Gated Verbatim Abstracts */}
-    <section class="rounded-xl border border-border bg-panel p-5 shadow-xs space-y-4">
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-5 shadow-xs space-y-4">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <h2 class="text-sm font-bold uppercase tracking-wider text-ink">Scholarly Citations</h2>
         {
@@ -490,7 +500,7 @@ const indexHref = withBase('/');
             <a
               href={withBase(`/entries/${entry.id}.bib`)}
               download={`${entry.id}.bib`}
-              class="rounded-md border border-border-strong bg-surface px-2.5 py-1 text-xs font-medium text-ink hover:border-accent hover:text-accent"
+              class="max-w-full rounded-md border border-border-strong bg-surface px-2.5 py-1 text-xs font-medium text-ink hover:border-accent hover:text-accent wrap-anywhere"
             >
               Download {entry.id}.bib
             </a>
@@ -507,7 +517,7 @@ const indexHref = withBase('/');
         ) : (
           <div class="space-y-4">
             {entry.citations.map((cite) => (
-              <div class="rounded-lg border border-border bg-surface p-4 space-y-2.5">
+              <div class="rounded-lg border border-border bg-surface p-3.5 sm:p-4 space-y-2.5">
                 <div class="flex flex-wrap items-center justify-between gap-2">
                   <span class="rounded bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-accent capitalize">
                     {cite.role.replace(/_/g, ' ')}
@@ -530,17 +540,17 @@ const indexHref = withBase('/');
                   </div>
                 </div>
 
-                <p class="text-xs leading-relaxed text-ink">{cite.apa}</p>
+                <p class="text-xs leading-relaxed text-ink wrap-anywhere">{cite.apa}</p>
 
-                <div class="flex flex-wrap items-center gap-3 text-xs">
+                <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs">
                   {cite.doi_url && (
                     <a
                       href={cite.doi_url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      class="font-mono text-accent hover:underline"
+                      class="font-mono text-accent hover:underline wrap-anywhere"
                     >
-                      DOI: {cite.doi} ↗
+                      DOI: {cite.doi}&nbsp;↗
                     </a>
                   )}
                   {cite.pubmed_url && (
@@ -550,7 +560,7 @@ const indexHref = withBase('/');
                       rel="noopener noreferrer"
                       class="text-accent hover:underline"
                     >
-                      PubMed ({cite.pmid}) ↗
+                      PubMed ({cite.pmid})&nbsp;↗
                     </a>
                   )}
                   {cite.pmc_url && (
@@ -560,7 +570,7 @@ const indexHref = withBase('/');
                       rel="noopener noreferrer"
                       class="text-accent hover:underline"
                     >
-                      PMC Full Text ({cite.pmcid}) ↗
+                      PMC Full Text ({cite.pmcid})&nbsp;↗
                     </a>
                   )}
                   {cite.oa_url && cite.oa_url !== cite.doi_url && cite.oa_url !== cite.pmc_url && (
@@ -570,7 +580,7 @@ const indexHref = withBase('/');
                       rel="noopener noreferrer"
                       class="text-accent hover:underline"
                     >
-                      Open Access Copy ↗
+                      Open Access Copy&nbsp;↗
                     </a>
                   )}
                 </div>
@@ -580,8 +590,10 @@ const indexHref = withBase('/');
                     <summary class="cursor-pointer font-semibold text-accent">
                       Read verified CC-BY / CC0 verbatim abstract
                     </summary>
-                    <p class="mt-2.5 leading-relaxed text-ink">{cite.verbatim_abstract.text}</p>
-                    <p class="mt-2 text-[11px] text-ink-faint">
+                    <p class="mt-2.5 leading-relaxed text-ink wrap-anywhere">
+                      {cite.verbatim_abstract.text}
+                    </p>
+                    <p class="mt-2 text-[11px] text-ink-faint wrap-anywhere">
                       {cite.verbatim_abstract.attribution_text}{' '}
                       <a
                         href={cite.verbatim_abstract.license_uri}
@@ -589,7 +601,7 @@ const indexHref = withBase('/');
                         rel="noopener noreferrer"
                         class="text-accent hover:underline"
                       >
-                        License ↗
+                        License&nbsp;↗
                       </a>
                       {cite.verbatim_abstract.nlm_courtesy_required &&
                         ' · Metadata courtesy of the U.S. National Library of Medicine (PubMed/PMC).'}
@@ -609,7 +621,7 @@ const indexHref = withBase('/');
     </section>
 
     {/* Contact Block (Neutral Fallback vs. Approved / Local Preview) */}
-    <section class="rounded-xl border border-border bg-panel p-5 shadow-xs space-y-3">
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-5 shadow-xs space-y-3">
       <h2 class="text-sm font-bold uppercase tracking-wider text-ink">Contacts &amp; Attribution</h2>
       {
         entry.contact_ids.length === 0 ? (
@@ -630,9 +642,11 @@ const indexHref = withBase('/');
                     {contact.role && <span class="text-ink-muted">· {contact.role}</span>}
                     {payload.local_preview && <ConsentBadge consent={contact.contact_consent} />}
                   </div>
-                  {contact.affiliation && <p class="text-ink-muted">{contact.affiliation}</p>}
+                  {contact.affiliation && (
+                    <p class="text-ink-muted wrap-anywhere">{contact.affiliation}</p>
+                  )}
                   {vis.email ? (
-                    <p>
+                    <p class="wrap-anywhere">
                       <a
                         href={`mailto:${vis.email}`}
                         class="font-mono text-accent hover:underline"
@@ -652,15 +666,15 @@ const indexHref = withBase('/');
                     </p>
                   )}
                   {contact.public_urls.length > 0 && (
-                    <div class="flex flex-wrap gap-3 pt-0.5">
+                    <div class="flex flex-wrap gap-x-3 gap-y-1 pt-0.5">
                       {contact.public_urls.map((u) => (
                         <a
                           href={u}
                           target="_blank"
                           rel="noopener noreferrer"
-                          class="text-accent hover:underline"
+                          class="text-accent hover:underline wrap-anywhere"
                         >
-                          {u.replace(/^https?:\/\//, '')} ↗
+                          {u.replace(/^https?:\/\//, '')}&nbsp;↗
                         </a>
                       ))}
                     </div>

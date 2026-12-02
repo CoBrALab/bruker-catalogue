@@ -77,25 +77,30 @@ const bugUrl = buildIssueUrl('bug');
     }
 
     <header class="sticky top-0 z-30 border-b border-border bg-panel/95 backdrop-blur">
-      <div class="mx-auto max-w-7xl px-4 h-14 flex items-center justify-between gap-4">
-        <a href={withBase('/')} class="flex items-center gap-2.5 text-left">
+      <div class="mx-auto max-w-7xl px-4 min-h-14 py-2 flex items-center justify-between gap-3">
+        <a href={withBase('/')} class="flex items-center gap-2.5 text-left min-w-0">
           <span
             class="flex h-8 w-8 items-center justify-center rounded-lg bg-accent text-white font-mono text-xs font-bold shrink-0"
           >
             PV
           </span>
-          <span class="leading-tight">
-            <span class="block text-sm font-bold text-ink">Bruker ParaVision MRI Catalogue</span>
-            <span class="hidden sm:block text-[11px] text-ink-faint">
+          <span class="min-w-0 leading-tight">
+            <span class="block text-sm font-bold text-ink leading-snug">
+              Bruker ParaVision MRI Catalogue
+            </span>
+            <span class="hidden lg:block text-[11px] text-ink-faint truncate">
               CoBrALab Preclinical MRI Index · Sequences, Protocols, Software, Datasets &amp; Hardware
             </span>
           </span>
         </a>
 
-        <nav aria-label="Primary navigation" class="flex items-center gap-1 sm:gap-2 text-xs font-medium">
+        <nav
+          aria-label="Primary navigation"
+          class="hidden md:flex items-center gap-1 lg:gap-2 text-xs font-medium shrink-0"
+        >
           <a
             href={withBase('/')}
-            class={`rounded-md px-2.5 py-1.5 ${
+            class={`whitespace-nowrap rounded-md px-2.5 py-1.5 ${
               activeNav === 'catalogue'
                 ? 'bg-accent-soft text-accent font-semibold'
                 : 'text-ink-muted hover:bg-subtle hover:text-ink'
@@ -105,7 +110,7 @@ const bugUrl = buildIssueUrl('bug');
           </a>
           <a
             href={withBase('/groups/')}
-            class={`rounded-md px-2.5 py-1.5 ${
+            class={`whitespace-nowrap rounded-md px-2.5 py-1.5 ${
               activeNav === 'groups'
                 ? 'bg-accent-soft text-accent font-semibold'
                 : 'text-ink-muted hover:bg-subtle hover:text-ink'
@@ -115,7 +120,7 @@ const bugUrl = buildIssueUrl('bug');
           </a>
           <a
             href={withBase('/about/')}
-            class={`rounded-md px-2.5 py-1.5 ${
+            class={`whitespace-nowrap rounded-md px-2.5 py-1.5 ${
               activeNav === 'about'
                 ? 'bg-accent-soft text-accent font-semibold'
                 : 'text-ink-muted hover:bg-subtle hover:text-ink'
@@ -127,12 +132,137 @@ const bugUrl = buildIssueUrl('bug');
             href={submitUrl}
             target="_blank"
             rel="noopener noreferrer"
-            class="ml-1 rounded-md bg-accent px-3 py-1.5 text-white hover:bg-accent/90"
+            class="ml-1 whitespace-nowrap rounded-md bg-accent px-3 py-1.5 text-white hover:bg-accent/90"
           >
-            Submit Entry ↗
+            Submit Entry&nbsp;↗
           </a>
         </nav>
+
+        <button
+          id="mobile-nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav-panel"
+          aria-label="Toggle navigation menu"
+          class="md:hidden shrink-0 inline-flex h-9 w-9 items-center justify-center rounded-md border border-border-strong bg-surface text-ink-muted hover:bg-subtle hover:text-ink cursor-pointer"
+        >
+          <svg
+            id="mobile-nav-icon-open"
+            class="h-4 w-4"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M3 5h14M3 10h14M3 15h14" />
+          </svg>
+          <svg
+            id="mobile-nav-icon-close"
+            class="h-4 w-4 hidden"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M5 5l10 10M15 5L5 15" />
+          </svg>
+        </button>
       </div>
+
+      <nav
+        id="mobile-nav-panel"
+        aria-label="Mobile navigation"
+        class="hidden md:hidden absolute inset-x-0 top-full border-b border-border bg-panel shadow-md px-4 py-3 flex-col gap-1 text-sm font-medium"
+      >
+        <a
+          href={withBase('/')}
+          class={`rounded-md px-3 py-2 ${
+            activeNav === 'catalogue'
+              ? 'bg-accent-soft text-accent font-semibold'
+              : 'text-ink-muted hover:bg-subtle hover:text-ink'
+          }`}
+        >
+          Catalogue
+        </a>
+        <a
+          href={withBase('/groups/')}
+          class={`rounded-md px-3 py-2 ${
+            activeNav === 'groups'
+              ? 'bg-accent-soft text-accent font-semibold'
+              : 'text-ink-muted hover:bg-subtle hover:text-ink'
+          }`}
+        >
+          Research Groups
+        </a>
+        <a
+          href={withBase('/about/')}
+          class={`rounded-md px-3 py-2 ${
+            activeNav === 'about'
+              ? 'bg-accent-soft text-accent font-semibold'
+              : 'text-ink-muted hover:bg-subtle hover:text-ink'
+          }`}
+        >
+          About
+        </a>
+        <a
+          href={submitUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-1 rounded-md bg-accent px-3 py-2 text-center text-white hover:bg-accent/90"
+        >
+          Submit Entry&nbsp;↗
+        </a>
+      </nav>
+
+      <noscript>
+        <nav
+          aria-label="Mobile navigation"
+          class="md:hidden border-t border-border bg-panel px-4 py-2 flex flex-wrap items-center gap-1.5 text-xs font-medium"
+        >
+          <a
+            href={withBase('/')}
+            class={`whitespace-nowrap rounded-md px-2.5 py-1.5 ${
+              activeNav === 'catalogue'
+                ? 'bg-accent-soft text-accent font-semibold'
+                : 'text-ink-muted hover:bg-subtle hover:text-ink'
+            }`}
+          >
+            Catalogue
+          </a>
+          <a
+            href={withBase('/groups/')}
+            class={`whitespace-nowrap rounded-md px-2.5 py-1.5 ${
+              activeNav === 'groups'
+                ? 'bg-accent-soft text-accent font-semibold'
+                : 'text-ink-muted hover:bg-subtle hover:text-ink'
+            }`}
+          >
+            Research Groups
+          </a>
+          <a
+            href={withBase('/about/')}
+            class={`whitespace-nowrap rounded-md px-2.5 py-1.5 ${
+              activeNav === 'about'
+                ? 'bg-accent-soft text-accent font-semibold'
+                : 'text-ink-muted hover:bg-subtle hover:text-ink'
+            }`}
+          >
+            About
+          </a>
+          <a
+            href={submitUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="whitespace-nowrap rounded-md bg-accent px-2.5 py-1.5 text-white hover:bg-accent/90"
+          >
+            Submit Entry&nbsp;↗
+          </a>
+        </nav>
+      </noscript>
     </header>
 
     <div class="flex-1">
@@ -142,12 +272,12 @@ const bugUrl = buildIssueUrl('bug');
     <footer class="mt-12 border-t border-border bg-panel py-6 text-xs text-ink-muted">
       <div class="mx-auto max-w-7xl px-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
         <p>
-          <strong>Bruker ParaVision MRI Catalogue</strong> · Metadata licensed
+          <strong>Bruker ParaVision MRI Catalogue</strong> · Metadata licensed{' '}
           <a href="https://creativecommons.org/licenses/by/4.0/" class="text-accent hover:underline"
             >CC-BY-4.0</a
           > · Code licensed MIT · Zero analytics or tracking cookies.
         </p>
-        <div class="flex flex-wrap items-center gap-4">
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
           <a href={withBase('/about/')} class="hover:text-accent">How to Cite &amp; Opt-Out</a>
           <a href={withBase('/catalogue.bib')} class="hover:text-accent">Full .bib</a>
           <a
@@ -185,6 +315,38 @@ const bugUrl = buildIssueUrl('bug');
           }
         });
       });
+
+      var mobileToggle = document.getElementById('mobile-nav-toggle');
+      var mobilePanel = document.getElementById('mobile-nav-panel');
+      var iconOpen = document.getElementById('mobile-nav-icon-open');
+      var iconClose = document.getElementById('mobile-nav-icon-close');
+      if (mobileToggle && mobilePanel) {
+        var setMobileMenu = function (open) {
+          mobileToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          mobilePanel.classList.toggle('hidden', !open);
+          mobilePanel.classList.toggle('flex', open);
+          if (iconOpen) iconOpen.classList.toggle('hidden', open);
+          if (iconClose) iconClose.classList.toggle('hidden', !open);
+        };
+        mobileToggle.addEventListener('click', function () {
+          setMobileMenu(mobileToggle.getAttribute('aria-expanded') !== 'true');
+        });
+        document.addEventListener('click', function (e) {
+          if (
+            mobileToggle.getAttribute('aria-expanded') === 'true' &&
+            !mobilePanel.contains(e.target) &&
+            !mobileToggle.contains(e.target)
+          ) {
+            setMobileMenu(false);
+          }
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && mobileToggle.getAttribute('aria-expanded') === 'true') {
+            setMobileMenu(false);
+            mobileToggle.focus();
+          }
+        });
+      }
     </script>
   </body>
 </html>

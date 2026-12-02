@@ -35,7 +35,7 @@ export function CategoryBadge({
 }) {
   return (
     <span
-      class={`inline-flex items-center rounded-md border px-2 py-0.5 text-[11px] font-medium ${CATEGORY_STYLES[category]}`}
+      class={`inline-flex max-w-full items-center rounded-md border px-2 py-0.5 text-[11px] font-medium ${CATEGORY_STYLES[category]}`}
     >
       {compact ? COMPACT_CATEGORY_LABELS[category] : CATEGORY_LABELS[category]}
     </span>
@@ -62,10 +62,10 @@ export function AccessBadge({
           : 'bg-slate-500';
   return (
     <span
-      class={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-[11px] font-medium ${ACCESS_STYLES[mode]}`}
+      class={`inline-flex max-w-full items-center gap-1 rounded-md border px-2 py-0.5 text-[11px] font-medium ${ACCESS_STYLES[mode]}`}
     >
-      <span class={`h-1.5 w-1.5 rounded-full ${dot}`} />
-      {label}
+      <span class={`h-1.5 w-1.5 shrink-0 rounded-full ${dot}`} />
+      <span>{label}</span>
     </span>
   );
 }
@@ -82,11 +82,11 @@ export function PvBadge({ pv }: { pv: PvSupportRecord }) {
   const label = formatPvBadgeLabel(pv);
   return (
     <span
-      class="inline-flex items-center gap-1 rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] font-medium text-slate-800 border border-slate-200"
+      class="inline-flex max-w-full items-center gap-1 rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[11px] font-medium text-slate-800 border border-slate-200"
       title={`${STATIC_LABELS[pv.generation] ?? pv.generation} (${pv.status})`}
     >
-      <span class={`h-1.5 w-1.5 rounded-full ${dot}`} />
-      {label}
+      <span class={`h-1.5 w-1.5 shrink-0 rounded-full ${dot}`} />
+      <span>{label}</span>
     </span>
   );
 }

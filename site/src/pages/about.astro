@@ -34,8 +34,8 @@ const CATALOGUE_BIB = `@misc{devenyi2026brukercatalogue,
   jsonLd={jsonLd}
 >
   <main class="mx-auto max-w-4xl px-4 py-6 space-y-6">
-    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
-      <h1 class="text-2xl font-bold text-ink">About the Bruker ParaVision MRI Catalogue</h1>
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-6 shadow-xs space-y-3">
+      <h1 class="text-xl sm:text-2xl font-bold text-ink">About the Bruker ParaVision MRI Catalogue</h1>
       <p class="text-sm leading-relaxed text-ink-muted">
         The Bruker ParaVision MRI Catalogue is an open, static, schema-validated metadata
         index built by <strong>CoBrALab</strong> to help preclinical MRI researchers discover
@@ -48,7 +48,7 @@ const CATALOGUE_BIB = `@misc{devenyi2026brukercatalogue,
       </p>
     </section>
 
-    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-6 shadow-xs space-y-3">
       <h2 class="text-lg font-bold text-ink">Six Entry Categories</h2>
       <p class="text-xs text-ink-muted">
         Hybrid resources carry every category that applies alongside granular sub-role tags:
@@ -84,7 +84,7 @@ const CATALOGUE_BIB = `@misc{devenyi2026brukercatalogue,
       </ul>
     </section>
 
-    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-6 shadow-xs space-y-3">
       <h2 class="text-lg font-bold text-ink">Bruker Licensing &amp; Binary Disclaimer</h2>
       <p class="text-sm leading-relaxed text-ink-muted">
         This Catalogue is an independent academic resource and is not affiliated with, endorsed by,
@@ -96,34 +96,39 @@ const CATALOGUE_BIB = `@misc{devenyi2026brukercatalogue,
           rel="noopener noreferrer"
           class="text-accent hover:underline"
         >
-          Bruker PCI-Community sharing FAQ ↗
+          Bruker PCI-Community sharing FAQ&nbsp;↗
         </a>. This repository and website never host or redistribute Bruker sequence binaries,
         proprietary vendor headers, or private source code — every entry links directly to the
         upstream Research Group's public repository, webpage, archive, or request channel.
       </p>
       <p class="text-sm leading-relaxed text-ink-muted">
         Every entry presents an original technical summary written for Bruker ParaVision users.
-        Verbatim paper abstracts are displayed only for published articles carrying verified
-        <code class="font-mono text-xs">CC-BY</code> or <code class="font-mono text-xs">CC0</code>
+        Verbatim paper abstracts are displayed only for published articles carrying verified{' '}
+        <code class="font-mono text-xs">CC-BY</code> or <code class="font-mono text-xs">CC0</code>{' '}
         reuse licenses with attribution.
       </p>
     </section>
 
-    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-6 shadow-xs space-y-3">
       <h2 class="text-lg font-bold text-ink">ParaVision Installation Overview</h2>
       <ol class="list-decimal pl-5 space-y-2 text-sm text-ink-muted">
-        <li>
-          <strong class="text-ink">Pre-compiled binary (<code>.PvUserBinMethod</code>):</strong> Copy
-          to <code>/opt/PV6.0.1/share/</code> (or <code>/opt/PV360.X.X/share/</code>), open
+        <li class="wrap-anywhere">
+          <strong class="text-ink">
+            Pre-compiled binary (<code class="font-mono text-xs wrap-anywhere">.PvUserBinMethod</code>):
+          </strong>{' '}
+          Copy to <code class="font-mono text-xs wrap-anywhere">/opt/PV6.0.1/share/</code> (or{' '}
+          <code class="font-mono text-xs wrap-anywhere">/opt/PV360.X.X/share/</code>), open
           ParaVision, choose <em>File → Import → Binary Method</em>, copy auxiliary RF/gradient wave
-          files to <code>/opt/PV6.0.1/exp/stan/nmr/lists/wave/</code>, and locate the method under{' '}
-          <em>UserMethods</em>.
+          files to <code class="font-mono text-xs wrap-anywhere">/opt/PV6.0.1/exp/stan/nmr/lists/wave/</code>,
+          and locate the method under <em>UserMethods</em>.
         </li>
-        <li>
-          <strong class="text-ink">Source method (<code>.PvUserSrcMethod</code> or C/C++ tree):</strong>{' '}
-          Import via <em>File → Import → Source Method</em> or place the source directory inside
-          <code>/opt/PV6.0.1/prog/curdir/$USER/ParaVision/methods/src/</code> and compile in
-          Workspace Explorer.
+        <li class="wrap-anywhere">
+          <strong class="text-ink">
+            Source method (<code class="font-mono text-xs wrap-anywhere">.PvUserSrcMethod</code> or C/C++ tree):
+          </strong>{' '}
+          Import via <em>File → Import → Source Method</em> or place the source directory inside{' '}
+          <code class="font-mono text-xs wrap-anywhere">/opt/PV6.0.1/prog/curdir/$USER/ParaVision/methods/src/</code>{' '}
+          and compile in Workspace Explorer.
         </li>
         <li>
           <strong class="text-ink">Request-to-access or PCI-Community share:</strong> Follow the
@@ -133,7 +138,7 @@ const CATALOGUE_BIB = `@misc{devenyi2026brukercatalogue,
       </ol>
     </section>
 
-    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-6 shadow-xs space-y-3">
       <h2 class="text-lg font-bold text-ink">Contact Consent &amp; Seven-Day Takedown Policy</h2>
       <p class="text-sm leading-relaxed text-ink-muted">
         Author email addresses appear on this website <strong>only</strong> when the Contact owner
@@ -150,14 +155,14 @@ const CATALOGUE_BIB = `@misc{devenyi2026brukercatalogue,
           rel="noopener noreferrer"
           class="text-accent hover:underline"
         >
-          Contact Consent / Opt-Out GitHub Issue Form ↗
+          Contact Consent / Opt-Out GitHub Issue Form&nbsp;↗
         </a>. Verified email removals and full entry takedowns are completed within{' '}
         <strong>seven calendar days</strong>, and removed entries are permanently excluded from
         future discovery sweeps.
       </p>
     </section>
 
-    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-6 shadow-xs space-y-3">
       <h2 class="text-lg font-bold text-ink">How to Cite</h2>
       <p class="text-sm text-ink-muted">
         <strong>Always cite the original authors' papers first</strong> when using any sequence,
@@ -165,27 +170,27 @@ const CATALOGUE_BIB = `@misc{devenyi2026brukercatalogue,
         Catalogue itself:
       </p>
 
-      <div class="rounded-lg border border-border bg-surface p-4 space-y-2 text-xs">
+      <div class="rounded-lg border border-border bg-surface p-3.5 sm:p-4 space-y-2 text-xs">
         <div class="flex items-center justify-between gap-2">
           <span class="font-semibold text-ink">APA Citation</span>
           <button
             type="button"
             data-copy-text={CATALOGUE_APA}
-            class="copy-btn rounded border border-border-strong bg-panel px-2.5 py-1 font-medium text-ink-muted hover:text-accent cursor-pointer"
+            class="copy-btn shrink-0 rounded border border-border-strong bg-panel px-2.5 py-1 font-medium text-ink-muted hover:text-accent cursor-pointer"
           >
             Copy APA
           </button>
         </div>
-        <p class="text-ink">{CATALOGUE_APA}</p>
+        <p class="text-ink wrap-anywhere">{CATALOGUE_APA}</p>
       </div>
 
-      <div class="rounded-lg border border-border bg-surface p-4 space-y-2 text-xs">
+      <div class="rounded-lg border border-border bg-surface p-3.5 sm:p-4 space-y-2 text-xs">
         <div class="flex items-center justify-between gap-2">
           <span class="font-semibold text-ink">BibTeX</span>
           <button
             type="button"
             data-copy-text={CATALOGUE_BIB}
-            class="copy-btn rounded border border-border-strong bg-panel px-2.5 py-1 font-medium text-ink-muted hover:text-accent cursor-pointer"
+            class="copy-btn shrink-0 rounded border border-border-strong bg-panel px-2.5 py-1 font-medium text-ink-muted hover:text-accent cursor-pointer"
           >
             Copy BibTeX
           </button>
@@ -195,12 +200,13 @@ const CATALOGUE_BIB = `@misc{devenyi2026brukercatalogue,
 
       <p class="text-xs text-ink-faint">
         Catalogue metadata is licensed under CC-BY-4.0; website and script code is licensed under
-        MIT. Machine-readable exports: <a href={withBase('/catalogue.json')} class="text-accent hover:underline">/catalogue.json</a> and{' '}
+        MIT. Machine-readable exports:{' '}
+        <a href={withBase('/catalogue.json')} class="text-accent hover:underline">/catalogue.json</a> and{' '}
         <a href={withBase('/catalogue.bib')} class="text-accent hover:underline">/catalogue.bib</a>.
       </p>
     </section>
 
-    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+    <section class="rounded-xl border border-border bg-panel p-4 sm:p-6 shadow-xs space-y-3">
       <h2 class="text-lg font-bold text-ink">Contribute</h2>
       <div class="flex flex-wrap gap-2.5 text-xs font-medium">
         <a
