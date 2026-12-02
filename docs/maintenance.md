@@ -1,6 +1,6 @@
 # Catalogue Maintenance Runbook
 
-This runbook documents recurring post-launch maintenance procedures for the Bruker ParaVision MRI Sequence Catalogue (`docs/SPEC.md` Section 8.4).
+This runbook documents recurring post-launch maintenance procedures for the Bruker ParaVision MRI Catalogue (`docs/SPEC.md` Section 8.4).
 
 ## 1. Publication Cache Refresh (`data/publications-cache.json`)
 

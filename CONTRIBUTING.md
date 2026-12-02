@@ -1,4 +1,4 @@
-# Contributing to the Bruker ParaVision MRI Sequence Catalogue
+# Contributing to the Bruker ParaVision MRI Catalogue
 
 Contributions from preclinical MRI researchers, sequence developers, and facility staff are welcome.
 

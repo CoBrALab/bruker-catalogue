@@ -1,7 +1,7 @@
 [project]
 name = "bruker-catalogue-scripts"
 version = "0.1.0"
-description = "Validation, publication cache, link-checking, and local outreach scripts for the Bruker ParaVision MRI Sequence Catalogue."
+description = "Validation, publication cache, link-checking, and local outreach scripts for the Bruker ParaVision MRI Catalogue."
 requires-python = ">=3.11"
 dependencies = [
     "PyYAML>=6.0.2",

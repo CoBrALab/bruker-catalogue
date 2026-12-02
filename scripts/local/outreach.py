@@ -105,11 +105,11 @@ def cmd_generate_drafts(repo_root: Path) -> int:
         body = "\n".join(
             [
                 f"To: {name} <{email}>",
-                "Subject: Bruker ParaVision MRI Sequence Catalogue — contact email consent",
+                "Subject: Bruker ParaVision MRI Catalogue — contact email consent",
                 "",
                 f"Hello {name},",
                 "",
-                "We maintain the public Bruker ParaVision MRI Sequence Catalogue",
+                "We maintain the public Bruker ParaVision MRI Catalogue",
                 f"({SITE_BASE_URL}/), a searchable metadata index of publicly described",
                 "Bruker ParaVision MRI sequences, protocols, software, frameworks,",
                 "reference datasets, and hardware designs. The Catalogue does not host",
@@ -130,7 +130,7 @@ def cmd_generate_drafts(repo_root: Path) -> int:
                 "https://github.com/CoBrALab/bruker-catalogue/issues/new/choose",
                 "",
                 "Best regards,",
-                "CoBrALab / Bruker ParaVision MRI Sequence Catalogue Maintainers",
+                "CoBrALab / Bruker ParaVision MRI Catalogue Maintainers",
                 "",
             ]
         )

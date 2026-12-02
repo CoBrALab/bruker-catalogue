@@ -15,7 +15,7 @@ import type { CataloguePayload, FacetKey, SearchState, SortMode } from '../lib/t
 import { AccessBadge, CategoryBadge, ConsentBadge, PvBadge } from './Badges';
 
 const FACET_PREVIEW_LIMIT = 6;
-const QUICK_TRY_TOKENS = ['T2*', 'PV360', 'CEST', '2H', 'Pulseq', 'FLASH'];
+const QUICK_TRY_TOKENS = ['T2*', 'PV360', 'CEST', '2H', 'Pulseq', 'pvraw', 'CAD'];
 
 function FacetGroup({
   facet,

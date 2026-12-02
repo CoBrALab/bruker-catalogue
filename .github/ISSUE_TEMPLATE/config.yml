@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Browse the Bruker ParaVision MRI Sequence Catalogue
+  - name: Browse the Bruker ParaVision MRI Catalogue
     url: https://cobralab.github.io/bruker-catalogue/
     about: Search sequences, protocols, software, frameworks, reference datasets, and hardware/CAD designs.

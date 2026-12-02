@@ -6,7 +6,7 @@ import { buildIssueUrl, canonicalUrl, withBase } from '../lib/paths';
 
 const payload = loadCatalogue();
 const jsonLd = buildCollectionJsonLd(
-  'About the Bruker ParaVision MRI Sequence Catalogue',
+  'About the Bruker ParaVision MRI Catalogue',
   'Project scope, Entry Categories, Bruker licensing disclaimer, Contact Consent policy, ParaVision installation overview, and how to cite.',
   '/about/',
   canonicalUrl('/'),
@@ -14,11 +14,11 @@ const jsonLd = buildCollectionJsonLd(
 );
 
 const CATALOGUE_APA =
-  'Devenyi, G. A., & CoBrALab. (2026). Bruker ParaVision MRI Sequence Catalogue [Data set]. GitHub. https://github.com/CoBrALab/bruker-catalogue';
+  'Devenyi, G. A., & CoBrALab. (2026). Bruker ParaVision MRI Catalogue [Data set]. GitHub. https://github.com/CoBrALab/bruker-catalogue';
 
 const CATALOGUE_BIB = `@misc{devenyi2026brukercatalogue,
   author       = {Devenyi, Gabriel A. and {CoBrALab}},
-  title        = {Bruker ParaVision MRI Sequence Catalogue},
+  title        = {Bruker ParaVision MRI Catalogue},
   year         = {2026},
   howpublished = {\\url{https://github.com/CoBrALab/bruker-catalogue}},
   note         = {Website: \\url{https://cobralab.github.io/bruker-catalogue/}}
@@ -35,9 +35,9 @@ const CATALOGUE_BIB = `@misc{devenyi2026brukercatalogue,
 >
   <main class="mx-auto max-w-4xl px-4 py-6 space-y-6">
     <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
-      <h1 class="text-2xl font-bold text-ink">About the Bruker ParaVision MRI Sequence Catalogue</h1>
+      <h1 class="text-2xl font-bold text-ink">About the Bruker ParaVision MRI Catalogue</h1>
       <p class="text-sm leading-relaxed text-ink-muted">
-        The Bruker ParaVision MRI Sequence Catalogue is an open, static, schema-validated metadata
+        The Bruker ParaVision MRI Catalogue is an open, static, schema-validated metadata
         index built by <strong>CoBrALab</strong> to help preclinical MRI researchers discover
         Bruker ParaVision resources, verified scholarly citations, and upstream author access steps
         across ParaVision 5, 6, 7, and 360 systems.

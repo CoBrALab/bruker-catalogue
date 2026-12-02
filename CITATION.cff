@@ -3,7 +3,7 @@ message: >-
   Cite the original authors' papers for any indexed resource first. If you cite
   the Catalogue itself, please use the metadata below.
 type: dataset
-title: Bruker ParaVision MRI Sequence Catalogue
+title: Bruker ParaVision MRI Catalogue
 abstract: >-
   A curated, schema-validated public catalogue of Bruker ParaVision MRI pulse
   sequences, protocols, software and tools, frameworks and templates, reference
@@ -23,6 +23,10 @@ keywords:
   - ParaVision
   - preclinical MRI
   - pulse sequences
+  - protocols
+  - neuroimaging software
+  - reference datasets
+  - open hardware
   - open science
 version: 1.0.0
 date-released: '2026-12-02'

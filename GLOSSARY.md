@@ -1,4 +1,4 @@
-# Bruker Sequence Catalogue
+# Bruker ParaVision MRI Catalogue
 
 A public index of Bruker ParaVision MRI pulse sequences, protocols, software and tools, frameworks and templates, reference datasets, and hardware and CAD designs, with citations, abstracts, and access procedures.
 

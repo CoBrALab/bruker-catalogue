@@ -21,9 +21,9 @@ const {
 } = Astro.props;
 
 const fullTitle =
-  title === 'Bruker ParaVision MRI Sequence Catalogue'
+  title === 'Bruker ParaVision MRI Catalogue'
     ? title
-    : `${title} · Bruker ParaVision MRI Sequence Catalogue`;
+    : `${title} · Bruker ParaVision MRI Catalogue`;
 const canonical = canonicalUrl(canonicalPath);
 const ogImage = canonicalUrl('/og-card.png');
 const submitUrl = buildIssueUrl('submit');
@@ -40,7 +40,7 @@ const bugUrl = buildIssueUrl('bug');
     <link rel="canonical" href={canonical} />
 
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Bruker ParaVision MRI Sequence Catalogue" />
+    <meta property="og:site_name" content="Bruker ParaVision MRI Catalogue" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
@@ -84,7 +84,7 @@ const bugUrl = buildIssueUrl('bug');
           <span class="leading-tight">
             <span class="block text-sm font-bold text-ink">Bruker ParaVision MRI Catalogue</span>
             <span class="hidden sm:block text-[11px] text-ink-faint">
-              CoBrALab Community Sequence, Protocol, Software &amp; Dataset Index
+              CoBrALab Preclinical MRI Index · Sequences, Protocols, Software, Datasets &amp; Hardware
             </span>
           </span>
         </a>
@@ -139,7 +139,7 @@ const bugUrl = buildIssueUrl('bug');
     <footer class="mt-12 border-t border-border bg-panel py-6 text-xs text-ink-muted">
       <div class="mx-auto max-w-7xl px-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
         <p>
-          <strong>Bruker ParaVision MRI Sequence Catalogue</strong> · Metadata licensed
+          <strong>Bruker ParaVision MRI Catalogue</strong> · Metadata licensed
           <a href="https://creativecommons.org/licenses/by/4.0/" class="text-accent hover:underline"
             >CC-BY-4.0</a
           > · Code licensed MIT · Zero analytics or tracking cookies.

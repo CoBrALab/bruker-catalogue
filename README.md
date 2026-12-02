@@ -1,4 +1,4 @@
-# Bruker ParaVision MRI Sequence Catalogue
+# Bruker ParaVision MRI Catalogue
 
 [![Browse Catalogue](https://img.shields.io/badge/Catalogue-cobralab.github.io%2Fbruker--catalogue-0f766e)](https://cobralab.github.io/bruker-catalogue/)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data-CC%20BY%204.0-blue)](LICENSE-DATA)
@@ -80,14 +80,14 @@ If you cite the Catalogue itself, see [CITATION.cff](CITATION.cff) or use:
 
 **APA:**
 
-> Devenyi, G. A., & CoBrALab. (2026). *Bruker ParaVision MRI Sequence Catalogue* [Data set]. GitHub. https://github.com/CoBrALab/bruker-catalogue
+> Devenyi, G. A., & CoBrALab. (2026). *Bruker ParaVision MRI Catalogue* [Data set]. GitHub. https://github.com/CoBrALab/bruker-catalogue
 
 **BibTeX:**
 
 ```bibtex
 @misc{devenyi2026brukercatalogue,
   author       = {Devenyi, Gabriel A. and {CoBrALab}},
-  title        = {Bruker ParaVision MRI Sequence Catalogue},
+  title        = {Bruker ParaVision MRI Catalogue},
   year         = {2026},
   howpublished = {\url{https://github.com/CoBrALab/bruker-catalogue}},
   note         = {Website: \url{https://cobralab.github.io/bruker-catalogue/}}

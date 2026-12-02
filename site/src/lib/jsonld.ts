@@ -16,7 +16,7 @@ export function buildCatalogJsonLd(baseUrl: string, entryCount: number): Record<
   return {
     '@context': 'https://schema.org',
     '@type': 'DataCatalog',
-    name: 'Bruker ParaVision MRI Sequence Catalogue',
+    name: 'Bruker ParaVision MRI Catalogue',
     description:
       'A curated public index of Bruker ParaVision MRI pulse sequences, protocols, software and tools, frameworks and templates, reference datasets, and hardware and CAD designs.',
     url: `${clean}/`,

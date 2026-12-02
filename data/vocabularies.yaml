@@ -1,4 +1,4 @@
-# Controlled vocabularies for the Bruker ParaVision MRI Sequence Catalogue.
+# Controlled vocabularies for the Bruker ParaVision MRI Catalogue.
 # Slugs use lowercase snake_case; aliases enrich client-side MiniSearch indexing.
 
 modalities:
