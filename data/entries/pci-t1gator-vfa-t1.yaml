@@ -1,0 +1,41 @@
+id: pci-t1gator-vfa-t1
+title: T1Gator (Variable-Flip-Angle T1 Mapping Tool — PCI-Community Share)
+short_name: T1Gator
+categories:
+- software
+summary: Preclinical variable-flip-angle (VFA) T1 mapping software shared free on
+  request with Bruker users via PCI-Community topic /t/1053.
+research_group_ids:
+- independent-contributors
+modalities:
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+tags:
+- analysis
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: Request T1Gator through Bruker PCI-Community topic /t/1053.
+  request_channels:
+  - pci_forum
+  delivery_method: email_archive
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/1053
+  reachability: login_gated
+last_verified: '2026-12-02'

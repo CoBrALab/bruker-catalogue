@@ -1,0 +1,44 @@
+id: pci-pv360-dream-b1-scripts
+title: PV360 DREAM B1+ Map Conversion Scripts (PCI-Community)
+short_name: PV360 DREAM B1 Scripts
+categories:
+- software
+summary: Utility scripts shared on Bruker PCI-Community topic /t/900 converting ParaVision
+  360 DREAM sequence outputs into quantitative flip-angle and relative B1+ transmit
+  field maps.
+research_group_ids:
+- independent-contributors
+modalities:
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+tags:
+- utility_script
+- analysis
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: Log in to Bruker PCI-Community topic /t/900 to inspect the PV360 DREAM
+    B1+ conversion scripts.
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/900
+  reachability: login_gated
+last_verified: '2026-12-02'

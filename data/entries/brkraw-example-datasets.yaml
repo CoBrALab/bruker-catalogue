@@ -1,0 +1,56 @@
+id: brkraw-example-datasets
+title: BrkRaw Example ParaVision Reference Datasets (brkraw-dataset)
+short_name: brkraw-dataset
+categories:
+- reference_dataset
+summary: CC-BY-4.0 unit-test Bruker ParaVision 5.1 and 6.0.1 rat BOLD-EPI, FLASH,
+  and TurboRARE reference archives maintained by UNC CAMRI for validating readers
+  and orientation conversions.
+research_group_ids:
+- unc-camri-brkraw
+modalities:
+- general_multi_modality
+- fmri_functional
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+- flash_gre
+- rare_tse
+species_anatomy:
+- rat_brain
+- phantom_calibration
+tags:
+- validation_fixture
+- bids
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+  versions:
+  - '5.1'
+- generation: pv6
+  status: data_reader_only
+  versions:
+  - 6.0.1
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Clone or download archives from BrkRaw/brkraw-dataset on GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: dataset_archive
+  url: https://github.com/BrkRaw/brkraw-dataset
+  reachability: public
+citations:
+- bibkey: brkraw2020zenodo
+  role: dataset
+last_verified: '2026-12-02'

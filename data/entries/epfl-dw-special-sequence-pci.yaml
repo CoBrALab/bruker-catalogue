@@ -1,0 +1,56 @@
+id: epfl-dw-special-sequence-pci
+title: EPFL Diffusion-Weighted SPECIAL (dMRS User Method Share)
+short_name: EPFL DW-SPECIAL Method
+categories:
+- pulse_sequence
+summary: Bruker ParaVision diffusion-weighted SPECIAL (dMRS) pulse sequence shared
+  on request by EPFL CIBM (Cristina Cudalbu group) via Bruker PCI-Community topic
+  /t/1253 under Bruker's user-method sharing procedure.
+research_group_ids:
+- epfl-cibm-mrs4brain
+included_methods:
+- DW-SPECIAL
+modalities:
+- spectroscopy_mrsi
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- rodent_brain
+paravision_support:
+- generation: pv6
+  status: tested
+- generation: pv360
+  status: partial
+field_strength:
+  status: verified
+  values_tesla:
+  - 14.1
+access:
+  mode: login_gated_forum
+  instructions: Follow the Bruker user-method sharing procedure and contact Cristina
+    Cudalbu via PCI-Community forum topic /t/1253.
+  request_channels:
+  - pci_forum
+  delivery_method: email_archive
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/1253
+  reachability: login_gated
+contact_ids:
+- cristina-cudalbu
+relations:
+- target_id: epfl-dw-special-processing
+  type: processes
+citations:
+- bibkey: mosso2024dwspecial
+  role: primary_method
+last_verified: '2026-12-02'

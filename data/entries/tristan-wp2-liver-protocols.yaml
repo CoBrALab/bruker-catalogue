@@ -1,0 +1,55 @@
+id: tristan-wp2-liver-protocols
+title: TRISTAN WP2 Rat Liver Preclinical DCE-MRI & 3D T1-Mapping Protocols
+short_name: TRISTAN WP2 Protocols
+categories:
+- protocol
+summary: IMI2 TRISTAN Consortium harmonized ParaVision 6.0.1 free-breathing dynamic
+  3D T1-mapping and gadoxetate hepatobiliary DCE-MRI protocol files and screenshot
+  SOPs for rat liver studies.
+research_group_ids:
+- imi2-tristan
+modalities:
+- dce_dsc_contrast
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+species_anatomy:
+- liver_abdomen
+tags:
+- parameter_specification
+- qc
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  - 9.4
+  hardware_notes: Multi-center preclinical harmonization protocols across 4.7 T to
+    9.4 T systems.
+access:
+  mode: open_download
+  instructions: Download 5.2.D3_ImagingProtocols.zip and SOP PDFs directly from Zenodo
+    record 10886557.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No explicit license identifier recorded on Zenodo record 10886557.
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/10886557
+  reachability: public
+citations:
+- bibkey: gunwhy2024tristan
+  role: primary_method
+last_verified: '2026-12-02'

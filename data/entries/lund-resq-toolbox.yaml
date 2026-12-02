@@ -1,0 +1,46 @@
+id: lund-resq-toolbox
+title: resQ (Restriction-Weighted Q-Space Trajectory Imaging MATLAB Toolbox)
+short_name: resQ
+categories:
+- software
+summary: BSD-3-Clause MATLAB fitting toolbox for restriction-weighted tensor-valued
+  diffusion MRI (ResQ) compatible with the Lund md-dmri framework and ResQ PV7 Bruker
+  protocol.
+research_group_ids:
+- lund-topgaard-yon
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+tags:
+- analysis
+- matlab
+paravision_support:
+- generation: pv7
+  status: data_reader_only
+  versions:
+  - 7.0.0
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone filip-szczepankiewicz/resQ from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: BSD-3-Clause
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/filip-szczepankiewicz/resQ
+  reachability: public
+relations:
+- target_id: lund-resq-bruker-protocol
+  type: processes
+citations:
+- bibkey: szczepankiewicz2026resq
+  role: primary_method
+last_verified: '2026-12-02'

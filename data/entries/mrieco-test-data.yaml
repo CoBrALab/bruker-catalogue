@@ -1,0 +1,54 @@
+id: mrieco-test-data
+title: MRIRecoTestData (MRIReco.jl / MRIFiles.jl Bruker Raw Reference Fixtures)
+short_name: MRIRecoTestData
+categories:
+- reference_dataset
+summary: CC-BY-4.0 Zenodo test archive maintained by Tobias Knopp and Aurélien Trotier
+  bundling Bruker ParaVision raw phantom/mouse/kidney k-space datasets and ISMRMRD
+  files for MRIFiles.jl and MRIReco.jl validation.
+research_group_ids:
+- crmsb-bordeaux
+- independent-contributors
+modalities:
+- general_multi_modality
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+species_anatomy:
+- phantom_calibration
+- mouse_brain
+tags:
+- validation_fixture
+- ismrmrd
+- julia
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Download MRIRecoTestData.tar.gz directly from Zenodo record 24178207
+    (also referenced on PCI-Community /t/915).
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+  notes: CC-BY-4.0 for own data and Bruker mouse/kidney slices; individual third-party
+    knee/ISMRMRD files retain upstream licenses.
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/24178207
+  reachability: public
+- role: forum_topic
+  url: https://pci-community.com/t/915
+  reachability: login_gated
+contact_ids:
+- aurelien-trotier
+last_verified: '2026-12-02'

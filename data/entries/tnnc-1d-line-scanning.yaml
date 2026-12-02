@@ -1,0 +1,50 @@
+id: tnnc-1d-line-scanning
+title: TNNC 1D Line-Scanning Laminar fMRI Method
+short_name: 1D_Line_Scanning
+categories:
+- pulse_sequence
+summary: Original 50 ms / 50 um cortical laminar 1D line-scanning fMRI Bruker ParaVision
+  user method from Xin Yu's TNNC Lab at MGH Martinos Center.
+research_group_ids:
+- mgh-martinos-tnnc
+modalities:
+- fmri_functional
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- line_scanning
+- flash_gre
+species_anatomy:
+- rodent_brain
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Bruker ParaVision user method distributed via lab request form.
+field_strength:
+  status: unspecified
+access:
+  mode: request_access
+  instructions: Complete the public TNNC 1D Line-Scanning Method request web form
+    at tnnc.mgh.harvard.edu.
+  request_channels:
+  - web_form
+  delivery_method: email_archive
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: documentation
+  url: https://tnnc.mgh.harvard.edu/method/
+  reachability: public
+- role: request_form
+  url: https://tnnc.mgh.harvard.edu/line-scanning-method-download/
+  reachability: public
+contact_ids:
+- xin-yu
+family_id: tnnc-line-scanning
+citations:
+- bibkey: yu2014linescan
+  role: primary_method
+last_verified: '2026-12-02'

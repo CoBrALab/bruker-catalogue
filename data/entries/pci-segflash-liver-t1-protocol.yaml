@@ -1,0 +1,45 @@
+id: pci-segflash-liver-t1-protocol
+title: Stock SegFLASH Liver T1-Mapping Parameter Protocol (PCI-Community)
+short_name: SegFLASH Liver T1
+categories:
+- protocol
+summary: Reproducible parameter-only specification shared on Bruker PCI-Community
+  topic /t/1504 detailing stock SegFLASH acquisition settings for preclinical liver
+  T1 mapping without custom sequence compilation.
+research_group_ids:
+- independent-contributors
+modalities:
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+species_anatomy:
+- liver_abdomen
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: unspecified
+access:
+  mode: login_gated_forum
+  instructions: Log in to Bruker PCI-Community topic /t/1504 to view the reproducible
+    stock SegFLASH parameter specification.
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/1504
+  reachability: login_gated
+last_verified: '2026-12-02'

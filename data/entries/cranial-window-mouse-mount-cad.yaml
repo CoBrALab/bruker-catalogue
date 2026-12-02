@@ -1,0 +1,45 @@
+id: cranial-window-mouse-mount-cad
+title: 3D-Printed Mouse Optical Cranial Window MRI Head Attachment
+short_name: Zenodo 22675702
+categories:
+- hardware_cad
+summary: CC-BY-4.0 3D-printable mechanical head attachment designed to minimize susceptibility
+  and positioning artifacts during Bruker preclinical MRI of mice bearing optical
+  cranial windows.
+research_group_ids:
+- independent-contributors
+modalities:
+- general_multi_modality
+- structural_anatomical
+- fmri_functional
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+species_anatomy:
+- mouse_head_cranium
+- mouse_brain
+tags:
+- cad_model
+- animal_holder
+paravision_support:
+- generation: hardware_independent
+  status: tested
+field_strength:
+  status: universal
+  hardware_notes: Non-magnetic 3D-printable head mount for mouse optical cranial window
+    imaging.
+access:
+  mode: open_download
+  instructions: Download 3D-printable CAD files directly from Zenodo record 22675702.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/22675702
+  reachability: public
+last_verified: '2026-12-02'

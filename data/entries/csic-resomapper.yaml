@@ -1,0 +1,57 @@
+id: csic-resomapper
+title: Resomapper (Preclinical Quantitative Multiparametric MRI Python Pipeline)
+short_name: resomapper
+categories:
+- software
+summary: MIT-licensed Python qMRI pipeline for Bruker BioSpec studies automating T1,
+  T2, T2*, MTI, and DTI parametric mapping with denoising, Gibbs unringing, bias-field
+  correction, and BIDS-like organization.
+research_group_ids:
+- csic-biomedical-mr
+modalities:
+- t1_t2_relaxometry
+- magnetization_transfer
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+species_anatomy:
+- rodent_brain
+- whole_body_preclinical
+tags:
+- analysis
+- denoising
+- bids
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: Validated on Bruker BioSpec 7 T workflows; adaptable across fields.
+access:
+  mode: open_download
+  instructions: Install resomapper from PyPI or clone Biomedical-MR/resomapper from
+    GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/Biomedical-MR/resomapper
+  reachability: public
+- role: zenodo_record
+  url: https://zenodo.org/records/21397794
+  reachability: public
+citations:
+- bibkey: gonzalezalday2026resomapper
+  role: primary_method
+last_verified: '2026-12-02'

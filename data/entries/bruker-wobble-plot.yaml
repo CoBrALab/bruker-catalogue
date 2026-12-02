@@ -1,0 +1,42 @@
+id: bruker-wobble-plot
+title: BrukerWobble_Plot (RF Coil Wobble Curve Visualization & QC)
+short_name: BrukerWobble_Plot
+categories:
+- software
+summary: Python utility plotting Bruker ParaVision RF coil wobble/tuning reflection
+  curves for coil health monitoring and quality control.
+research_group_ids:
+- independent-contributors
+modalities:
+- b0_b1_calibration
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- viewer
+- qc
+- utility_script
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or install cecilyen/BrukerWobble_Plot from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/cecilyen/BrukerWobble_Plot
+  reachability: public
+last_verified: '2026-12-02'

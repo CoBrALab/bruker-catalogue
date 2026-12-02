@@ -1,0 +1,46 @@
+id: crmsb-subspace-dwi-dataset
+title: CRMSB Subspace DWI Ex Vivo Mouse Brain Raw Reference Dataset
+short_name: Zenodo 22751780
+categories:
+- reference_dataset
+summary: CC-BY-4.0 4.06 GB Bruker raw 3D diffusion spin-echo benchmark archive containing
+  a fully sampled reference scan and a prospectively 12x undersampled scan validating
+  CRMSB/PAPER_subspace_DWI.
+research_group_ids:
+- crmsb-bordeaux
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+species_anatomy:
+- mouse_brain
+- ex_vivo_tissue
+tags:
+- validation_fixture
+- compressed_sensing
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Download data_test.zip directly from Zenodo record 22751780.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/22751780
+  reachability: public
+contact_ids:
+- aurelien-trotier
+relations:
+- target_id: crmsb-subspace-dwi
+  type: validates
+last_verified: '2026-12-02'

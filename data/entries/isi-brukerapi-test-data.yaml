@@ -1,0 +1,51 @@
+id: isi-brukerapi-test-data
+title: BrukerAPI Multi-Version Phantom Reference Test Data
+short_name: Zenodo 4522220
+categories:
+- reference_dataset
+summary: CC-BY-4.0 collection of three multi-version Bruker ParaVision 5.1, 6.0.1,
+  and PV360/PV7 phantom studies (including Lego phantom API test fixtures) validating
+  brukerapi-python and downstream readers.
+research_group_ids:
+- isi-brno
+modalities:
+- general_multi_modality
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+- 2H
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+  versions:
+  - '5.1'
+- generation: pv6
+  status: data_reader_only
+  versions:
+  - 6.0.1
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Download directly from Zenodo record 4522220.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/4522220
+  reachability: public
+last_verified: '2026-12-02'

@@ -1,0 +1,40 @@
+id: pv-rawdata-loader
+title: PvRawdataLoader (Python Bruker Raw k-Space Loader for PvTemplate)
+short_name: PvRawdataLoader
+categories:
+- software
+summary: Python raw-data reader companion to rui-luo1002/PvTemplate for loading ParaVision
+  6 raw k-space and JCAMP-DX parameters.
+research_group_ids:
+- independent-contributors
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- converter_reader
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or install rui-luo1002/PvRawdataLoader from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/rui-luo1002/PvRawdataLoader
+  reachability: public
+last_verified: '2026-12-02'
+relations:
+- target_id: pv-template-mrf
+  type: processes

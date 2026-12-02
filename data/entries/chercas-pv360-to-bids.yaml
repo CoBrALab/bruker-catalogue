@@ -1,0 +1,37 @@
+id: chercas-pv360-to-bids
+title: Bruker_PV360_to_BIDS (ParaVision 360 to BIDS Pipeline)
+short_name: Bruker_PV360_to_BIDS
+categories:
+- software
+summary: MIT-licensed conversion scripts targeting Bruker ParaVision 360 raw directories
+  for automated BIDS NIfTI and sidecar export.
+research_group_ids:
+- ucl-cabi-mrmd
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- converter_reader
+- bids
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or install Chercas/Bruker_PV360_to_BIDS from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/Chercas/Bruker_PV360_to_BIDS
+  reachability: public
+last_verified: '2026-12-02'

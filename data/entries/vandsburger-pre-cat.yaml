@@ -1,0 +1,61 @@
+id: vandsburger-pre-cat
+title: Pre-CAT (Preclinical CEST-MRI Analysis Streamlit Webapp)
+short_name: Pre-CAT
+categories:
+- software
+summary: MIT-licensed Docker/Streamlit GUI application from UC Berkeley Vandsburger
+  Lab for preclinical Bruker PV6/PV7 CEST-MRI Z-spectrum inspection, multi-pool Lorentzian
+  fitting, B0/B1 mapping, and CEST-MRF workflows.
+research_group_ids:
+- uc-berkeley-vandsburger
+modalities:
+- cest
+- b0_b1_calibration
+- mrf_fingerprinting
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+tags:
+- analysis
+- viewer
+- docker
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or run Docker container from jweigandwhittier/Pre-CAT on GitHub;
+    reference dataset hosted on Figshare.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+  notes: MIT-licensed with MIT and Apache-2.0 third-party acknowledgements.
+known_upstream_caveats:
+- Guaranteed for cestsegCSUTE and PV6/PV7 MT-module CEST; PV360 native CEST module
+  is not yet supported upstream.
+distributions:
+- role: source_repo
+  url: https://github.com/jweigandwhittier/Pre-CAT
+  reachability: public
+- role: dataset_archive
+  url: https://doi.org/10.6084/m9.figshare.30505685
+  reachability: public
+  notes: Pre-CAT reference CEST dataset on Figshare.
+contact_ids:
+- moriel-vandsburger
+relations:
+- target_id: vandsburger-cardiac-cest
+  type: processes
+citations:
+- bibkey: weigandwhittier2026precat
+  role: primary_method
+last_verified: '2026-12-02'

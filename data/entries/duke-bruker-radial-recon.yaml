@@ -1,0 +1,48 @@
+id: duke-bruker-radial-recon
+title: Bruker_radial_recon (BART/CuPy 3D Radial UTE Reconstruction)
+short_name: Bruker_radial_recon
+categories:
+- software
+summary: Python BART and CuPy 3D radial reconstruction and coregistration companion
+  scripts for Duke QIAL custom ParaVision 6 UTE3D pulse sequences.
+research_group_ids:
+- duke-qial
+modalities:
+- ute_zte_short_t2
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- ute_radial
+tags:
+- reconstruction
+- ismrmrd
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+  versions:
+  - 6.0.1
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone andersonion/Bruker_radial_recon from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/andersonion/Bruker_radial_recon
+  reachability: public
+family_id: duke-qial-ute3d
+relations:
+- target_id: duke-qial-ute3d-custom
+  type: reconstructs
+- target_id: duke-qial-ute3d-golden-angle
+  type: reconstructs
+last_verified: '2026-12-02'

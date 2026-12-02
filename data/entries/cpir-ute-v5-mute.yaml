@@ -1,0 +1,67 @@
+id: cpir-ute-v5-mute
+title: cpir_UTE_V5 & pjn_MUTE (3D Radial Golden-Means & Multi-TE Flyback UTE)
+short_name: Preclinical_UTE_MRI_Source
+categories:
+- pulse_sequence
+- software
+summary: Public ParaVision 6.0.1 3D radial UTE source methods (cpir_UTE_V5 and pjn_MUTE)
+  supporting golden-means ordering, multi-TE flyback T2* mapping, shifted acquisition
+  window, DWI, ventilator-gated HP 129Xe lung imaging, and MATLAB recon scripts.
+research_group_ids:
+- cchmc-cpir
+included_methods:
+- cpir_UTE_V5
+- pjn_MUTE
+modalities:
+- ute_zte_short_t2
+- metabolic_dmi_hp
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+- 129Xe
+readouts:
+- ute_radial
+species_anatomy:
+- lung_thorax
+- whole_body_preclinical
+tags:
+- reconstruction
+- multi_method_archive
+- matlab
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Ships cpir_UTE_V5_6.0.1.PvUserSrcMethod and pjn_MUTE_6.0.1.PvUserSrcMethod.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+access:
+  mode: open_download
+  instructions: Clone cchmc-cpir/Preclinical_UTE_MRI_Source and import the .PvUserSrcMethod
+    files in ParaVision 6.0.1.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/cchmc-cpir/Preclinical_UTE_MRI_Source
+  reachability: public
+relations:
+- target_id: niedbalski-preclinical-ute-recon
+  type: reconstructs
+  notes: Supplies the PV6.0.1 UTE source methods paired with pniedbalski3/Preclinical_UTE_Recon.
+citations:
+- bibkey: niedbalski2021ute
+  role: primary_method
+- bibkey: niedbalski2021jmro
+  role: application
+last_verified: '2026-12-02'

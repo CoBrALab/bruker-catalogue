@@ -1,0 +1,45 @@
+id: benhibou-mp2rage-processing
+title: MP2RAGE_processing (Offline PV6 MP2RAGE Reconstruction & T1 Scripts)
+short_name: MP2RAGE_processing
+categories:
+- software
+summary: C and Python offline reconstruction and T1-mapping scripts written for a
+  ParaVision 6 MP2RAGE sequence.
+research_group_ids:
+- independent-contributors
+modalities:
+- t1_t2_relaxometry
+- structural_anatomical
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- reconstruction
+- analysis
+- python
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+  versions:
+  - 6.0.1
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or install benhibou/MP2RAGE_processing from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/benhibou/MP2RAGE_processing
+  reachability: public
+last_verified: '2026-12-02'
+known_upstream_caveats:
+- Upstream method_src/readme explicitly omits the ParaVision 6 MP2RAGE pulse sequence
+  source due to Bruker copyright concerns.

@@ -1,0 +1,51 @@
+id: bruker-official-pv360-standard-datasets
+title: Bruker Official PV360 Standard Datasets (3.5, 3.6 & 3.7)
+short_name: Bruker PV360 Std Datasets
+categories:
+- reference_dataset
+summary: Official Bruker BioSpin ParaVision 360.3.5, 3.6, and 3.7 standard reference
+  datasets distributed via the login-gated PCI-Community portal for validating readers,
+  converters, and institutional workflows.
+research_group_ids:
+- bruker-official
+modalities:
+- general_multi_modality
+- structural_anatomical
+- diffusion
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+  - pv360.3.7
+field_strength:
+  status: unspecified
+access:
+  mode: login_gated_forum
+  instructions: Log in to the Bruker PCI-Community forum and follow the official standard
+    dataset portal links in topic /t/988 (also cross-referenced in /t/915).
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/988
+  reachability: login_gated
+- role: forum_topic
+  url: https://pci-community.com/t/915
+  reachability: login_gated
+last_verified: '2026-12-02'

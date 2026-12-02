@@ -1,0 +1,69 @@
+id: tau-molecular-mrf
+title: molecular-mrf / open-py-cest-mrf (Deep-MRF Simulator, Recon & Bruker Schedules)
+short_name: molecular-mrf
+categories:
+- software
+- protocol
+summary: MIT-licensed Python/C++ Bloch-McConnell simulator, deep-learning MRF reconstruction
+  framework (Nature Protocols 2025), and 7 published Bruker .txt CEST/MTC-MRF schedule
+  folders succeeding operlman/cest-mrf.
+research_group_ids:
+- tau-momentum
+- mgh-martinos-cest
+modalities:
+- cest
+- magnetization_transfer
+- mrf_fingerprinting
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+nuclei:
+- 1H
+tags:
+- reconstruction
+- analysis
+- deep_learning
+- simulator
+- pulseq
+- docker
+- python
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.3.5
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or run Docker image from momentum-laboratory/molecular-mrf on
+    GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/momentum-laboratory/molecular-mrf
+  reachability: public
+- role: zenodo_record
+  url: https://zenodo.org/records/14211516
+  reachability: public
+contact_ids:
+- or-perlman
+- christian-farrar
+family_id: cest-mrf
+relations:
+- target_id: tau-cest-mrf-toolbox
+  type: supersedes
+- target_id: mgh-cest-cesl-mrf
+  type: reconstructs
+citations:
+- bibkey: vladimirov2025molecularmrf
+  role: primary_method
+last_verified: '2026-12-02'

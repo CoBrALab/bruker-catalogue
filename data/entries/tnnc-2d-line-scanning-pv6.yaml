@@ -1,0 +1,58 @@
+id: tnnc-2d-line-scanning-pv6
+title: tnnc2DLS_PV6 (2D Line-Scanning fMRI Method for ParaVision 6)
+short_name: tnnc2DLS_PV6
+categories:
+- pulse_sequence
+summary: ParaVision 6 C source sibling of tnnc_2D_LS1102 modifying Bruker GRE for
+  high-temporal-resolution 2D cortical laminar and single-vessel line-scanning fMRI.
+research_group_ids:
+- mgh-martinos-tnnc
+included_methods:
+- tnnc2DLS_PV6
+modalities:
+- fmri_functional
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- line_scanning
+- flash_gre
+species_anatomy:
+- rodent_brain
+tags:
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Clone dhike1/2D_LineScanning_PV6 into .../ParaVision/methods/src/
+    and compile in Workspace Explorer.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/dhike1/2D_LineScanning_PV6
+  reachability: public
+contact_ids:
+- xin-yu
+family_id: tnnc-line-scanning
+relations:
+- target_id: tnnc-2d-line-scanning-pv360
+  type: pv_port_of
+  notes: ParaVision 6 counterpart to PV360.3.3 tnnc_2D_LS1102.
+citations:
+- bibkey: hike2024linescan
+  role: primary_method
+- bibkey: choi2024linescan
+  role: application
+last_verified: '2026-12-02'

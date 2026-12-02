@@ -1,0 +1,43 @@
+id: baron-bruk-dcm-prep
+title: bruk_dcm_prep (Enhanced DICOM-to-NIfTI Converter for Bruker Scans)
+short_name: bruk_dcm_prep
+categories:
+- software
+summary: MIT-licensed Python utility preparing Bruker Enhanced DICOM exports for NIfTI
+  conversion and downstream diffusion/quantitative processing.
+research_group_ids:
+- western-baron-lab
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- converter_reader
+- utility_script
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or install baron-lab/bruk_dcm_prep from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/baron-lab/bruk_dcm_prep
+  reachability: public
+last_verified: '2026-12-02'
+known_upstream_caveats:
+- Companion custom Baron Lab sequences live on an internal institutional GitLab and
+  are not publicly distributed.

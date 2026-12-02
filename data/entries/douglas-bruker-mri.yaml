@@ -1,0 +1,45 @@
+id: douglas-bruker-mri
+title: bruker_mri (Lightweight Bruker Raw k-Space Loader & Reconstruction)
+short_name: bruker_mri
+categories:
+- software
+summary: Lightweight Python package from Douglas CIC for reading Bruker PV6 and PV360
+  raw k-space, inferring NIfTI affines, running partial-Fourier and B0-corrected reconstruction,
+  and exporting NIfTI volumes.
+research_group_ids:
+- douglas-cic
+modalities:
+- general_multi_modality
+- diffusion
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+tags:
+- reconstruction
+- converter_reader
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone jeremie-fouquet/bruker_mri from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/jeremie-fouquet/bruker_mri
+  reachability: public
+contact_ids:
+- jeremie-fouquet
+last_verified: '2026-12-02'

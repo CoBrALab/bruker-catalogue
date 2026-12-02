@@ -1,0 +1,45 @@
+id: eth-samri-test-data
+title: SAMRI ParaVision Mouse, Rat & Lemur Testing Data
+short_name: Zenodo 3823441
+categories:
+- reference_dataset
+summary: CC-BY-4.0 multi-species raw Bruker ParaVision testing archive (mouse, rat,
+  and lemur studies) used as continuous-integration validation fixtures for SAMRI
+  and small-animal preprocessing workflows.
+research_group_ids:
+- eth-samri
+modalities:
+- fmri_functional
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+species_anatomy:
+- non_human_primate_lemur
+- rodent_brain
+tags:
+- validation_fixture
+- bids
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Download samri_bindata-0.4.tar.xz directly from Zenodo record 3823441.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/3823441
+  reachability: public
+citations:
+- bibkey: ioanas2020samri
+  role: primary_method
+last_verified: '2026-12-02'

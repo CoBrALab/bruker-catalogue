@@ -1,0 +1,59 @@
+id: epfl-preclinical-mrs-basis-sets-pci
+title: EPFL Preclinical MRS Basis Sets & Simulation Resources (PCI-Community)
+short_name: Preclinical MRS Basis Sets
+categories:
+- protocol
+- software
+summary: Preclinical 1H MRS metabolite basis-set guidance and simulation workflows
+  shared across PCI-Community topics /t/1425 and /t/404 for LCModel and MRS4Brain
+  quantification on Bruker scanners.
+research_group_ids:
+- epfl-cibm-mrs4brain
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- rodent_brain
+tags:
+- analysis
+- simulator
+- parameter_specification
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: inferred
+  values_tesla:
+  - 9.4
+  - 14.1
+access:
+  mode: login_gated_forum
+  instructions: Log in to Bruker PCI-Community topics /t/1425 and /t/404 for basis-set
+    files and simulation parameters.
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/1425
+  reachability: login_gated
+- role: forum_topic
+  url: https://pci-community.com/t/404
+  reachability: login_gated
+contact_ids:
+- cristina-cudalbu
+relations:
+- target_id: epfl-mrs4brain-toolbox
+  type: processes
+last_verified: '2026-12-02'

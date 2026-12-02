@@ -1,0 +1,53 @@
+id: mgh-ocean-cest
+title: OCEAN (Open CEST, Relaxometry & MRF Analysis Application)
+short_name: OCEAN
+categories:
+- software
+summary: MIT-licensed cross-platform C++ application for Bruker ParaVision (PV6/PV360)
+  and clinical MRI supporting T1/T2/B1 mapping, WASABI/WASSR, PLOF/MPLF/AREX/QUESP
+  fitting, and Pulseq CEST-MRF dictionary matching.
+research_group_ids:
+- mgh-martinos-cest
+modalities:
+- cest
+- mrf_fingerprinting
+- t1_t2_relaxometry
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+nuclei:
+- 1H
+tags:
+- analysis
+- viewer
+- pulseq
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download prebuilt binaries or build from source at cdhakan/ocean on
+    GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+usage_notes: Officially recommended replacement for Korenchan's legacy MATLAB processing
+  scripts in dkorenchan/BrukerCESTmethod_processingPipeline.
+distributions:
+- role: source_repo
+  url: https://github.com/cdhakan/ocean
+  reachability: public
+family_id: cest-mrf
+relations:
+- target_id: mgh-cest-cesl-mrf
+  type: processes
+last_verified: '2026-12-02'

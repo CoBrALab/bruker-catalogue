@@ -1,0 +1,51 @@
+id: mrsl-dual-tuned-coil-cad
+title: Nested 35 mm Dual-Tuned Volume RF Coil CAD (Bruker 7 T)
+short_name: MRSL-Coil-Development
+categories:
+- hardware_cad
+summary: SolidWorks mechanical CAD files from MD Anderson MRSL for a nested 35 mm
+  dual-tuned volume RF coil designed for 7 T Bruker preclinical multinuclear MRI.
+research_group_ids:
+- mda-mrsl
+modalities:
+- metabolic_dmi_hp
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+- 13C
+- multi_nuclear
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- cad_model
+- rf_coil
+paravision_support:
+- generation: hardware_independent
+  status: tested
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: Nested 35 mm inner-diameter dual-tuned volume coil geometry for
+    7 T Bruker systems.
+access:
+  mode: open_download
+  instructions: Download SolidWorks CAD assemblies from cjharlan/MRSL-Coil-Development-Harlan
+    on GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: cad_repo
+  url: https://github.com/cjharlan/MRSL-Coil-Development-Harlan
+  reachability: public
+contact_ids:
+- james-bankson
+last_verified: '2026-12-02'

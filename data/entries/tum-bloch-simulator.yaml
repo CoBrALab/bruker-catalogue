@@ -1,0 +1,58 @@
+id: tum-bloch-simulator
+title: BlochSimulator (Pulseq 3D Bloch Simulator with PV7/PV360.3 Export)
+short_name: bloch_sim_gui
+categories:
+- framework_template
+- software
+summary: Fast C-core and Python/GUI 3D Bloch simulator supporting Pulseq sequences
+  and hyperpolarized kinetics that exports synthetic Bruker ParaVision 7 and PV360.3
+  study datasets for sequence and reconstruction testing.
+research_group_ids:
+- tum-schilling
+modalities:
+- general_multi_modality
+- metabolic_dmi_hp
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+nuclei:
+- 1H
+- 13C
+readouts:
+- pulseq_arbitrary
+tags:
+- simulator
+- pulseq
+- viewer
+- python
+- cpp_c
+paravision_support:
+- generation: pv7
+  status: tested
+  notes: Exports synthetic Bruker PV7 study datasets.
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+  - pv360.3.7
+  notes: Includes PV360.3 PARAVISION_PROFILES export.
+- generation: hardware_independent
+  status: tested
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Install blochsimulator from PyPI or clone LucaNagel/bloch_sim_gui
+    from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/LucaNagel/bloch_sim_gui
+  reachability: public
+last_verified: '2026-12-02'

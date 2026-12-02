@@ -1,0 +1,54 @@
+id: epfl-dw-special-processing
+title: DW-SPECIAL 14.1 T Diffusion-Weighted MRS Protocol & FID-A Processing
+short_name: DW-SPECIAL
+categories:
+- software
+- protocol
+summary: EPFL CIBM custom Bruker FID-A preprocessing scripts (ser/fid/rawdata.job0),
+  LCModel control/basis files, and 14.1 T DW-SPECIAL acquisition protocol documentation.
+research_group_ids:
+- epfl-cibm-mrs4brain
+modalities:
+- spectroscopy_mrsi
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- rodent_brain
+tags:
+- analysis
+- parameter_specification
+- denoising
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: verified
+  values_tesla:
+  - 14.1
+access:
+  mode: open_download
+  instructions: Clone MRS4Brain/https-github.com-jessie-mosso-DW-SPECIAL from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/MRS4Brain/https-github.com-jessie-mosso-DW-SPECIAL
+  reachability: public
+contact_ids:
+- cristina-cudalbu
+citations:
+- bibkey: mosso2024dwspecial
+  role: primary_method
+last_verified: '2026-12-02'

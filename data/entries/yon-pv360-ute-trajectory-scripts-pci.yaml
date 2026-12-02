@@ -1,0 +1,47 @@
+id: yon-pv360-ute-trajectory-scripts-pci
+title: PV360 UTE Trajectory & Parameter Extraction Scripts (PCI-Community)
+short_name: PV360 UTE Scripts
+categories:
+- software
+summary: Inline utility scripts shared by Maxime Yon on PCI-Community topic /t/1213
+  for parsing ParaVision 360 UTE k-space trajectories and acquisition parameters for
+  offline radial reconstruction.
+research_group_ids:
+- lund-topgaard-yon
+modalities:
+- ute_zte_short_t2
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- ute_radial
+tags:
+- utility_script
+- converter_reader
+- reconstruction
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: Log in to Bruker PCI-Community topic /t/1213 to access the PV360 UTE
+    trajectory and parameter scripts.
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/1213
+  reachability: login_gated
+contact_ids:
+- maxime-yon
+last_verified: '2026-12-02'

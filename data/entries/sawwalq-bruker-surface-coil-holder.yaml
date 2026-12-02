@@ -1,0 +1,44 @@
+id: sawwalq-bruker-surface-coil-holder
+title: 3D-Printable Bruker 2x2 Surface Array Coil Holder for Abdominal MRI
+short_name: Bruker-MRI-Surface-Coil-Holder
+categories:
+- hardware_cad
+summary: MIT-licensed 3D-printable holder adapting Bruker 2x2 mouse or rat surface
+  array coils for reproducible abdominal preclinical MRI positioning instead of brain-only
+  mounting.
+research_group_ids:
+- independent-contributors
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+species_anatomy:
+- liver_abdomen
+- rat_body_holder
+tags:
+- cad_model
+- animal_holder
+- rf_coil
+paravision_support:
+- generation: hardware_independent
+  status: tested
+field_strength:
+  status: universal
+  hardware_notes: Sized for Bruker 2x2 rodent surface array coils.
+access:
+  mode: open_download
+  instructions: Download 3D-printable CAD files from sawwalq/Bruker-MRI-Surface-Coil-Holder
+    on GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: not_applicable
+distributions:
+- role: cad_repo
+  url: https://github.com/sawwalq/Bruker-MRI-Surface-Coil-Holder
+  reachability: public
+last_verified: '2026-12-02'

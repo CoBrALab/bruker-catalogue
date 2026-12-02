@@ -1,0 +1,50 @@
+id: aswendt-aidaqc
+title: AIDAqc (Automated Quality Control & Phantom Standardization for Bruker MRI)
+short_name: AIDAqc
+categories:
+- software
+- protocol
+summary: GPL-3.0 containerized Python quality-control suite monitoring SNR, ghosting,
+  frequency drift, and phantom stability across Bruker ParaVision scanners, paired
+  with the MRI_Standardization_AIDAqc protocol.
+research_group_ids:
+- cologne-aswendt
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- qc
+- analysis
+- docker
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or install Aswendt-Lab/AIDAqc from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/Aswendt-Lab/AIDAqc
+  reachability: public
+- role: forum_topic
+  url: https://pci-community.com/t/470
+  reachability: login_gated
+- role: forum_topic
+  url: https://pci-community.com/t/915
+  reachability: login_gated
+  notes: Hosts the MRI_Standardization_AIDAqc phantom standardization protocol PDF.
+last_verified: '2026-12-02'

@@ -1,0 +1,57 @@
+id: lund-resq-bruker-protocol
+title: ResQ Restriction-Weighted Diffusion Protocol & Gradient Waveforms (PV7)
+short_name: ResQ Bruker Protocol
+categories:
+- protocol
+summary: BSD-3-Clause ParaVision 7.0.0 parameter set (targeting mcw_DWEpiWavev7) and
+  eight restriction-weighted tensor-valued diffusion gradient waveforms (LTE, PTE,
+  STE) for Q-space trajectory imaging.
+research_group_ids:
+- lund-topgaard-yon
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- tumor_oncology
+- whole_body_preclinical
+tags:
+- waveform_design
+- parameter_specification
+- matlab
+paravision_support:
+- generation: pv7
+  status: tested
+  versions:
+  - 7.0.0
+  notes: Targets User:mcw_DWEpiWavev7 on PV7.0.0.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+access:
+  mode: open_download
+  instructions: Download BrukerMethod/resQ_method and gradient waveforms from filip-szczepankiewicz/Szczepankiewicz_NMRBiomed_2026
+    on GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: BSD-3-Clause
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/filip-szczepankiewicz/Szczepankiewicz_NMRBiomed_2026
+  reachability: public
+relations:
+- target_id: mcw-dw-epi-wave-v7
+  type: designs_waveforms_for
+  notes: Targets User:mcw_DWEpiWavev7 on PV7.0.0.
+citations:
+- bibkey: szczepankiewicz2026resq
+  role: primary_method
+last_verified: '2026-12-02'

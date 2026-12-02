@@ -1,0 +1,77 @@
+id: epfl-mrs4brain-toolbox
+title: MRS4Brain Toolbox & Fast MRSI Protocols (1H/2H MRSI, SVS & dMRS on PV360)
+short_name: MRS4Brain-toolbox
+categories:
+- software
+- protocol
+summary: EPFL CIBM MATLAB GUI toolbox and fast MRSI protocols for Bruker PV360.1.1
+  (fid) and PV360.3.x (fid_proc.64) 1H and 2H MRSI, SVS, and dMRS preprocessing, LCModel
+  fitting, QC, and ANTs/SIGMA registration.
+research_group_ids:
+- epfl-cibm-mrs4brain
+modalities:
+- spectroscopy_mrsi
+- metabolic_dmi_hp
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+- 2H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- rodent_brain
+tags:
+- analysis
+- qc
+- viewer
+- matlab
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.1
+  - pv360.3.1
+  - pv360.3.3
+  - pv360.3.5
+  - pv360.3.6
+  notes: Handles both PV360.1.1 fid and PV360.3.x fid_proc.64 layouts; combines MRS4Brain
+    GitHub repo and PCI-Community /t/1464 Fast MRSI share.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  - 14.1
+access:
+  mode: open_with_agreement
+  instructions: Download from MRS4Brain/MRS4Brain-toolbox on GitHub under the EPFL
+    Non-Commercial License Agreement (see also PCI-Community /t/1464 and /t/958).
+  request_channels:
+  - direct
+  - pci_forum
+  delivery_method: public_repo
+licensing:
+  code_license: custom
+  sequence_terms: eula_required
+  notes: EPFL Non-Commercial License Agreement (LICENSE.txt).
+distributions:
+- role: source_repo
+  url: https://github.com/MRS4Brain/MRS4Brain-toolbox
+  reachability: public
+- role: forum_topic
+  url: https://pci-community.com/t/1464
+  reachability: login_gated
+  notes: Fast MRSI protocols and data processing thread referencing the same two 2026
+    MAGMA articles.
+- role: forum_topic
+  url: https://pci-community.com/t/958
+  reachability: login_gated
+contact_ids:
+- cristina-cudalbu
+citations:
+- bibkey: alves2026mrs4brain
+  role: primary_method
+- bibkey: nossa2026mrs4brain
+  role: primary_method
+last_verified: '2026-12-02'

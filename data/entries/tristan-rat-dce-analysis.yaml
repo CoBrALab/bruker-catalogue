@@ -1,0 +1,50 @@
+id: tristan-rat-dce-analysis
+title: TRISTAN-rat (Preclinical Rat Liver DCE-MRI Analysis Workflow)
+short_name: TRISTAN-rat
+categories:
+- software
+summary: Apache-2.0 Jupyter/Python quantitative analysis workflow from QIB Sheffield
+  implementing hepatobiliary gadoxetate DCE-MRI modeling for IMI2 TRISTAN Bruker rat
+  liver protocols.
+research_group_ids:
+- imi2-tristan
+modalities:
+- dce_dsc_contrast
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- analysis
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or install QIB-Sheffield/TRISTAN-rat from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: Apache-2.0
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/QIB-Sheffield/TRISTAN-rat
+  reachability: public
+- role: forum_topic
+  url: https://pci-community.com/t/1086
+  reachability: login_gated
+last_verified: '2026-12-02'
+citations:
+- bibkey: gunwhy2024tristan
+  role: companion_software
+relations:
+- target_id: tristan-wp2-liver-protocols
+  type: processes

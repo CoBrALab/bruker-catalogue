@@ -1,0 +1,54 @@
+id: dhakan-pulseq-bruker-cest
+title: pulseq_bruker_cest (Pulseq WASABI/CEST-to-PV360 Method Integrator)
+short_name: pulseq_bruker_cest
+categories:
+- framework_template
+- pulse_sequence
+summary: MATLAB integrator reading any Pulseq CEST or WASABI .seq file and injecting
+  its saturation block (cest_wasabi.mod, RF pulses, and patched C/PPG files) into
+  Bruker PV360.3.x readout methods, shipping an example EPI method.
+research_group_ids:
+- mgh-martinos-cest
+included_methods:
+- cbd_EPI
+modalities:
+- cest
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+nuclei:
+- 1H
+readouts:
+- epi
+- pulseq_arbitrary
+tags:
+- pulseq
+- rf_shape_library
+- matlab
+- cpp_c
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+access:
+  mode: open_download
+  instructions: Clone cdhakan/pulseq_bruker_cest from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/cdhakan/pulseq_bruker_cest
+  reachability: public
+family_id: pulseq-bruker
+last_verified: '2026-12-02'

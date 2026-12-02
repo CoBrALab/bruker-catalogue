@@ -1,0 +1,58 @@
+id: tum-hypermri
+title: HyperMRI (Bruker-First Hyperpolarized 13C, CSI & MRI Python Package)
+short_name: hypermri
+categories:
+- software
+summary: AGPL-3.0 Python package (xarray + Plotly) from TUM Schilling Lab offering
+  Bruker-first automatic sequence loading, hyperpolarized 13C CSI/MRSI spectroscopy
+  fitting, and conventional MRI reconstruction.
+research_group_ids:
+- tum-schilling
+modalities:
+- metabolic_dmi_hp
+- spectroscopy_mrsi
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 13C
+- 1H
+- multi_nuclear
+readouts:
+- csi_svs_spectroscopy
+- epi
+- flash_gre
+tags:
+- reconstruction
+- analysis
+- viewer
+- converter_reader
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Install hypermri via PyPI or clone LucaNagel/hypermri from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: AGPL-3.0-only
+  sequence_terms: open_source
+usage_notes: Canonical upstream toolbox superseding individual study snapshots under
+  the Schilling-Lab GitHub organization.
+distributions:
+- role: source_repo
+  url: https://github.com/LucaNagel/hypermri
+  reachability: public
+citations:
+- bibkey: gottwald2025hypermri
+  role: application
+last_verified: '2026-12-02'

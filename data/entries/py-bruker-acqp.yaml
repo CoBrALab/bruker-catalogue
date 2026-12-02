@@ -1,0 +1,40 @@
+id: py-bruker-acqp
+title: py_Bruker_acqp (Python Bruker acqp & Parameter Parser)
+short_name: py_Bruker_acqp
+categories:
+- software
+summary: MIT-licensed Python utility parsing Bruker ParaVision acqp and JCAMP-DX acquisition
+  parameter files for automated metadata extraction.
+research_group_ids:
+- ucl-cabi-mrmd
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- converter_reader
+- utility_script
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or install EAlexWaters/py_Bruker_acqp from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/EAlexWaters/py_Bruker_acqp
+  reachability: public
+last_verified: '2026-12-02'

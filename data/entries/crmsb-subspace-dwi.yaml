@@ -1,0 +1,46 @@
+id: crmsb-subspace-dwi
+title: Subspace_DWI.jl (Accelerated 3D Ex Vivo Diffusion Subspace Reconstruction)
+short_name: PAPER_subspace_DWI
+categories:
+- software
+summary: Julia (MRIReco.jl, MRIFiles.jl, BartIO.jl) and BART subspace-constrained
+  reconstruction pipeline from CRMSB Bordeaux for 12x accelerated ex vivo mouse brain
+  3D Bruker diffusion MRI.
+research_group_ids:
+- crmsb-bordeaux
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+species_anatomy:
+- mouse_brain
+- ex_vivo_tissue
+tags:
+- reconstruction
+- compressed_sensing
+- julia
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+  notes: Reads Bruker ParaVision raw 3D diffusion datasets via MRIFiles.jl.
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Clone CRMSB/PAPER_subspace_DWI from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: License file pending manuscript publication.
+distributions:
+- role: source_repo
+  url: https://github.com/CRMSB/PAPER_subspace_DWI
+  reachability: public
+contact_ids:
+- aurelien-trotier
+last_verified: '2026-12-02'

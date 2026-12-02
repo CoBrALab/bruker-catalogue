@@ -1,0 +1,55 @@
+id: uab-mrsi-semilaser-pv5
+title: MRSI semiLASER Patch for ParaVision 5.1 & Validation Datasets
+short_name: MRSI-semiLASER PV5.1
+categories:
+- pulse_sequence
+- reference_dataset
+summary: CC-BY-4.0 Zenodo source patch converting stock Bruker PV5.1 CSI-PRESS into
+  an MRSI semiLASER sequence at 7 T, bundled with compilation instructions and phantom/glioma
+  test datasets.
+research_group_ids:
+- uab-ciber-bbn
+included_methods:
+- MRSI-semiLASER
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- mouse_brain
+- tumor_oncology
+- phantom_calibration
+tags:
+- validation_fixture
+- cpp_c
+paravision_support:
+- generation: pv5
+  status: tested
+  versions:
+  - '5.1'
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+access:
+  mode: open_download
+  instructions: Download patch-files_csi-press_to_mrsi-semilaser-v3.zip, compile guide,
+    and test datasets directly from Zenodo record 18461488.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: open_source
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/18461488
+  reachability: public
+citations:
+- bibkey: javed2026semilaser
+  role: primary_method
+last_verified: '2026-12-02'

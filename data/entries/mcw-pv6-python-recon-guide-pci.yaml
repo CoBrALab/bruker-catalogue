@@ -1,0 +1,47 @@
+id: mcw-pv6-python-recon-guide-pci
+title: PV6 Online Python Reconstruction Integration Guide (PCI-Community)
+short_name: PV6 Python Recon Guide
+categories:
+- framework_template
+- software
+summary: Practical integration guide and example hooks shared by Matt Budde on PCI-Community
+  topic /t/1221 demonstrating how to invoke external Python reconstruction scripts
+  directly from ParaVision 6.
+research_group_ids:
+- mcw-budde
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- online_recon
+- reconstruction
+- utility_script
+- python
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: Log in to Bruker PCI-Community topic /t/1221 to view the PV6 Python
+    reconstruction guide.
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/1221
+  reachability: login_gated
+contact_ids:
+- matt-budde
+last_verified: '2026-12-02'

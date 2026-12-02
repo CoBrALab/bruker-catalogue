@@ -1,0 +1,44 @@
+id: brkraw-mrs
+title: brkraw-mrs (Bruker ParaVision MRS to NIfTI-MRS Converter)
+short_name: brkraw-mrs
+categories:
+- software
+summary: MIT-licensed BrkRaw extension converting Bruker ParaVision single-voxel and
+  spectroscopic imaging acquisitions into NIfTI-MRS format (portions derived from
+  spec2nii).
+research_group_ids:
+- unc-camri-brkraw
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- converter_reader
+- bids
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or install BrkRaw/brkraw-mrs from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/BrkRaw/brkraw-mrs
+  reachability: public
+- role: forum_topic
+  url: https://pci-community.com/t/1428
+  reachability: login_gated
+last_verified: '2026-12-02'

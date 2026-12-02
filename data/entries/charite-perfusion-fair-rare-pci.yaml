@@ -1,0 +1,49 @@
+id: charite-perfusion-fair-rare-pci
+title: Charité PV6 Perfusion_FAIR_RARE Protocol Share
+short_name: Perfusion_FAIR_RARE
+categories:
+- protocol
+summary: Validated ParaVision 6 FAIR-RARE ASL perfusion protocol offered on request
+  by Charité 7T Experimental MRIs (Philipp Boehm-Sturm) via Bruker PCI-Community topic
+  /t/459.
+research_group_ids:
+- charite-boehmsturm
+modalities:
+- perfusion_asl
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+species_anatomy:
+- rodent_brain
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: inferred
+  values_tesla:
+  - 7.0
+access:
+  mode: login_gated_forum
+  instructions: Request the ParaVision 6 Perfusion_FAIR_RARE protocol via Bruker PCI-Community
+    topic /t/459.
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/459
+  reachability: login_gated
+contact_ids:
+- philipp-boehm-sturm
+last_verified: '2026-12-02'

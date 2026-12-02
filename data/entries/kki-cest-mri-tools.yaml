@@ -1,0 +1,49 @@
+id: kki-cest-mri-tools
+title: CEST-MRI-Tools (Zero-Install Browser CEST Quick Analyzer & WASSR B0 Viewer)
+short_name: CEST-MRI-Tools
+categories:
+- software
+summary: Zero-install single-file HTML/JavaScript browser utilities from Kennedy Krieger
+  Institute for rapid on-scanner Bruker CEST ROI inspection, Z-spectrum plotting,
+  and WASSR B0 shift viewing.
+research_group_ids:
+- kki-mohanta
+modalities:
+- cest
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+tags:
+- viewer
+- analysis
+- browser_app
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download HTML utilities from ZiniaM/CEST-MRI-Tools on GitHub or Zenodo
+    record 23670168 and open locally in any browser.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/ZiniaM/CEST-MRI-Tools
+  reachability: public
+- role: zenodo_record
+  url: https://zenodo.org/records/23670168
+  reachability: public
+citations:
+- bibkey: mohanta2026cesttools
+  role: primary_method
+last_verified: '2026-12-02'

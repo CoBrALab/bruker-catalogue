@@ -1,0 +1,40 @@
+id: napari-bruker-mri
+title: napari-bruker-mri (Napari Plugin for Bruker ParaVision Datasets)
+short_name: napari-bruker-mri
+categories:
+- software
+summary: Python Napari viewer plugin enabling interactive drag-and-drop visualization
+  of Bruker ParaVision study folders and 2dseq volumes.
+research_group_ids:
+- ucl-cabi-mrmd
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- viewer
+- converter_reader
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or install tagemehta/napari-bruker-mri from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/tagemehta/napari-bruker-mri
+  reachability: public
+last_verified: '2026-12-02'

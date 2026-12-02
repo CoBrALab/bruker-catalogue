@@ -1,0 +1,46 @@
+id: bruker-pv360-isa-tsnr-template
+title: PV360 ISA Temporal SNR (tSNR) Online Calculation Template
+short_name: PV360 ISA tSNR
+categories:
+- software
+summary: Bruker ParaVision 360 Image Sequence Analysis (ISA) template shared on PCI-Community
+  topic /t/1432 for automated on-scanner temporal SNR quality control in fMRI time
+  series.
+research_group_ids:
+- bruker-official
+modalities:
+- fmri_functional
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+tags:
+- qc
+- utility_script
+- online_recon
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: Log in to Bruker PCI-Community topic /t/1432 to inspect and download
+    the PV360 ISA tSNR template.
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/1432
+  reachability: login_gated
+last_verified: '2026-12-02'

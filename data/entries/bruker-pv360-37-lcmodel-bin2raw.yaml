@@ -1,0 +1,44 @@
+id: bruker-pv360-37-lcmodel-bin2raw
+title: PV360.3.7 LCModel Export Helper (my-bin2raw.stl)
+short_name: my-bin2raw.stl
+categories:
+- software
+summary: ParaVision 360.3.7 spectroscopy helper script (my-bin2raw.stl) shared on
+  PCI-Community topic /t/1459 to convert updated PV360.3.7 binary MRS data into LCModel-compatible
+  raw files.
+research_group_ids:
+- bruker-official
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- csi_svs_spectroscopy
+tags:
+- converter_reader
+- utility_script
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.7
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: Log in to Bruker PCI-Community topic /t/1459 to obtain my-bin2raw.stl
+    for PV360.3.7 LCModel workflows.
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/1459
+  reachability: login_gated
+last_verified: '2026-12-02'

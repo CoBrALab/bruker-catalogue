@@ -1,0 +1,53 @@
+id: preclinical-pulseq-example-data
+title: Bruker Pulseq Example Data (ESMRMB 2026 Workshop Datasets)
+short_name: Zenodo 22976086
+categories:
+- reference_dataset
+summary: Four CC-BY-4.0 raw Bruker Pulseq reference datasets (Cartesian GRE, uniform
+  radial GRE, golden-angle radial GRE, and 3D MP2RAGE) acquired with the beta Bruker
+  Pulseq driver for ESMRMB 2026.
+research_group_ids:
+- pulseq-preclinical
+modalities:
+- general_multi_modality
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+nuclei:
+- 1H
+readouts:
+- pulseq_arbitrary
+- flash_gre
+- ute_radial
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+- pulseq
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Download directly from Zenodo record 22976086.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/22976086
+  reachability: public
+family_id: pulseq-bruker
+relations:
+- target_id: mcw-bruker-pulseq
+  type: validates
+last_verified: '2026-12-02'

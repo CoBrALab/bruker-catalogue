@@ -1,0 +1,40 @@
+id: bruker-bvec-bval
+title: bruker-bvec-bval (Diffusion bval/bvec Extractor for Bruker method Files)
+short_name: bruker-bvec-bval
+categories:
+- software
+summary: MIT-licensed Python utility extracting FSL-compatible diffusion bval and
+  bvec tables directly from Bruker ParaVision method parameter files.
+research_group_ids:
+- ucl-cabi-mrmd
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- converter_reader
+- utility_script
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or install bradleywilkes/bruker-bvec-bval from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/bradleywilkes/bruker-bvec-bval
+  reachability: public
+last_verified: '2026-12-02'
