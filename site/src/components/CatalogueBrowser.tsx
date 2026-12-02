@@ -295,11 +295,11 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
         </div>
       </section>
 
-      {/* Two-Column Full-Height Left Sidebar + Card Grid */}
+      {/* Two-Column Sticky Left Sidebar + Card Grid */}
       <div class="flex flex-col lg:flex-row gap-6 items-start">
         <aside
           aria-label="Catalogue facet filters"
-          class={`w-full lg:w-68 shrink-0 rounded-xl border border-border bg-panel p-4 space-y-4 ${
+          class={`w-full lg:w-68 shrink-0 rounded-xl border border-border bg-panel p-4 space-y-4 lg:sticky lg:top-[4.5rem] lg:max-h-[calc(100vh-5.5rem)] lg:overflow-y-auto lg:overscroll-contain ${
             mobileSidebarOpen ? 'block' : 'hidden lg:block'
           }`}
         >
