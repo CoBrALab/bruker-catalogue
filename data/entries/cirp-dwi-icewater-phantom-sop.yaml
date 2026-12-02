@@ -1,0 +1,82 @@
+id: cirp-dwi-icewater-phantom-sop
+title: NCI CIRP Preclinical Ice-Water DWI Phantom Preparation & Multicenter ADC QA SOP
+categories:
+- protocol
+summary: NCI Co-Clinical Imaging Research Resource Program (CIRP) standardized ice-water DWI phantom preparation
+  and multi-b-value acquisition SOP validated for ADC repeatability and reproducibility across 8 Bruker
+  scanners spanning 3 T to 14 T and ParaVision 5.1 through PV360 v3.0.
+research_group_ids:
+- cirp-nci
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+- rare_tse
+species_anatomy:
+- phantom_calibration
+tags:
+- qc
+- parameter_specification
+- xnat_dicom
+paravision_support:
+- generation: pv5
+  status: tested
+  versions:
+  - '5.1'
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+- generation: pv7
+  status: tested
+  versions:
+  - 7.0.0
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.2
+  - pv360.3.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 3.0
+  - 4.7
+  - 7.0
+  - 9.4
+  - 14.0
+  range_tesla:
+    min: 3.0
+    max: 14.0
+  hardware_notes: Validated across 8 Bruker systems (3 T, 4.7 T, 7 T, 9.4 T, 14 T) plus 1 Agilent 11.74
+    T system.
+access:
+  mode: open_download
+  instructions: Download CIRP_DWI_IceWaterPhan_PrepAndScanProcedure_20211005.pdf from the public Google
+    Drive link cited in Tomography 2023 (10.3390/tomography9010030).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+  notes: Companion Tomography 2023 publication is CC-BY-4.0; standalone SOP PDF carries no separate SPDX
+    header.
+distributions:
+- role: protocol_pdf
+  url: https://drive.google.com/file/d/1ryA_6YY3zwWOOQSKTmCbMah5fitLDS1n/view
+  reachability: public
+  notes: CIRP_DWI_IceWaterPhan_PrepAndScanProcedure_20211005.pdf verified HTTP 200.
+- role: publication_landing
+  url: https://doi.org/10.3390/tomography9010030
+  reachability: public
+  notes: Open-access Tomography 2023 multicenter validation paper (PMC9964373).
+last_verified: '2026-12-02'
+short_name: CIRP DWI Phantom SOP
+included_methods:
+- Ice-water DWI phantom assembly and thermal equilibration procedure
+- Standardized multi-b-value DWI acquisition and short-/long-term ADC QC protocol
+citations:
+- bibkey: malyarenko2023evaluation
+  role: primary_method

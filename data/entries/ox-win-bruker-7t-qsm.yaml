@@ -1,0 +1,55 @@
+id: ox-win-bruker-7t-qsm
+title: Oxford WIN Bruker 7T Ex Vivo Multi-Echo GRE QSM & R2* Pipeline
+categories:
+- software
+summary: Apache-2.0 post-processing pipeline for ex vivo rodent brain multi-echo gradient-echo (MGE) acquisitions
+  from 7 T Bruker scanners, producing quantitative susceptibility maps (QSM) and R2* relaxation rate maps.
+research_group_ids:
+- oxford-win-fmrib
+modalities:
+- t1_t2_relaxometry
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- analysis
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://git.fmrib.ox.ac.uk/preclinical-imaging/bruker-7-t-qsm-r-2-s-open-source.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://git.fmrib.ox.ac.uk/preclinical-imaging/bruker-7-t-qsm-r-2-s-open-source
+  reachability: public
+- role: archive
+  url: https://zenodo.org/records/8130910
+  reachability: public
+last_verified: '2026-12-02'
+short_name: WIN Bruker 7T QSM/R2*
+usage_notes: Built specifically for 7 T Bruker ParaVision ex vivo rodent multi-echo GRE phase and magnitude
+  data.
+citations:
+- bibkey: tisca2023quantitati
+  role: primary_method
+- bibkey: wang2020methods
+  role: primary_method

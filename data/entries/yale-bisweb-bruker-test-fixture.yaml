@@ -1,0 +1,52 @@
+id: yale-bisweb-bruker-test-fixture
+title: BioImage Suite Web Bruker ParaVision 11.7 T MSME Regression Test Fixture (bioimagesuiteweb/test)
+categories:
+- reference_dataset
+summary: Minimal regression-test fixture from BioImage Suite Web pairing a single 11.7 T Bruker ParaVision
+  6.0.1 MSME raw scan directory (TmDOTP) with gold-standard converted NIfTI images and JSON conversion
+  metadata for automated converter testing.
+research_group_ids:
+- yale-mrrc-dmi
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- validation_fixture
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+  hardware_notes: 11.7 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://github.com/bioimagesuiteweb/test.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: 'Verified against upstream repository/archive: no explicit LICENSE file present.'
+distributions:
+- role: source_repo
+  url: https://github.com/bioimagesuiteweb/test
+  reachability: public
+- role: source_repo
+  url: https://github.com/bioimagesuiteweb/test/tree/master/testdata/bruker_exp
+  reachability: public
+- role: source_repo
+  url: https://github.com/bioimagesuiteweb/bisweb
+  reachability: public
+last_verified: '2026-12-02'
+usage_notes: Single-scan software regression fixture explicitly hosted in the BioImage Suite Web test
+  repository to verify Bruker ParaVision reader and RAS orientation conversion against gold-standard outputs.

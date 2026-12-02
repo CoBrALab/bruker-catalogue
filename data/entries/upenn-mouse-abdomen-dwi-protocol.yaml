@@ -1,0 +1,54 @@
+id: upenn-mouse-abdomen-dwi-protocol
+title: Diffusion-Weighted MRI of Mouse Abdomen with Radial k-Space Sampling SOP (UPenn CIRP, PV6.0.1)
+categories:
+- protocol
+summary: University of Pennsylvania NCI CIRP protocols.io SOP covering mouse preparation, ParaVision 6.0.1
+  Mapshim calibration, TurboRARE anatomical localization, and motion-robust radial k-space DW-MRI acquisition
+  of abdominal tumors.
+research_group_ids:
+- cirp-nci
+modalities:
+- diffusion
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- ute_radial
+- rare_tse
+species_anatomy:
+- liver_abdomen
+- tumor_oncology
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Step-by-step ParaVision 6.0.1 setup for T2_TurboRARE and radial DW-MRI.
+field_strength:
+  status: unspecified
+  hardware_notes: Bruker horizontal-bore preclinical MRI system at University of Pennsylvania.
+access:
+  mode: open_download
+  instructions: Access full SOP on protocols.io (DOI 10.17504/protocols.io.kxygxp6jol8j/v1).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: protocol_page
+  url: https://www.protocols.io/view/diffusion-weighted-mri-of-mouse-abdomen-kxygxp6jol8j/v1
+  reachability: public
+  notes: Published 2021-10-14, CC-BY-4.0.
+last_verified: '2026-12-02'
+short_name: UPenn Mouse Abdomen DWI
+included_methods:
+- Mapshim
+- T2_TurboRARE_tumorsize
+- Radial k-space abdominal DW-MRI
+citations:
+- bibkey: notprovided2021diffusion
+  role: primary_method

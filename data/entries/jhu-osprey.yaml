@@ -1,0 +1,51 @@
+id: jhu-osprey
+title: Osprey (All-in-One MATLAB MRS Processing & Fitting Suite with Bruker FID Loader)
+categories:
+- software
+summary: MIT-licensed all-in-one MATLAB suite for MRS preprocessing, linear-combination spectral modeling,
+  tissue correction, and quantification, featuring a dedicated native Bruker FID loader (osp_LoadBrukerFid.m).
+research_group_ids:
+- jhu-oeltzschner
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- analysis
+- viewer
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/schorschinho/osprey.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/schorschinho/osprey
+  reachability: public
+last_verified: '2026-12-02'
+short_name: Osprey
+usage_notes: Native load/osp_LoadBrukerFid.m module reading raw Bruker ParaVision FID spectroscopy directories
+  directly into the Osprey MRSCont pipeline.
+citations:
+- bibkey: oeltzschner2020osprey
+  role: primary_method

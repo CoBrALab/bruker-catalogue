@@ -2,72 +2,81 @@ id: crmbm-ihmt
 title: CRMBM ihMT (Inhomogeneous Magnetization Transfer RAREst & RAGE)
 short_name: ihMT
 categories:
-  - pulse_sequence
-summary: Inhomogeneous magnetization transfer (ihMT) preparation module integrated into RAREst and RAGE readouts with configurable T1D-filtering saturation for myelin imaging on ParaVision 6.0.1 and PV7.
+- pulse_sequence
+summary: Inhomogeneous magnetization transfer (ihMT) preparation module integrated into RAREst and RAGE
+  readouts with configurable T1D-filtering saturation for myelin imaging on ParaVision 6.0.1 and PV7.
 research_group_ids:
-  - crmbm-marseille
+- crmbm-marseille
 included_methods:
-  - ihMT-RAREst
-  - ihMT-RAGE
+- ihMT-RAREst
+- ihMT-RAGE
 modalities:
-  - magnetization_transfer
+- magnetization_transfer
 platforms:
-  - bruker_paravision
+- bruker_paravision
 nuclei:
-  - 1H
+- 1H
 readouts:
-  - rare_tse
-  - flash_gre
+- rare_tse
+- flash_gre
 species_anatomy:
-  - mouse_brain
-  - whole_body_preclinical
+- mouse_brain
+- whole_body_preclinical
 tags:
-  - rf_shape_library
+- rf_shape_library
 paravision_support:
-  - generation: pv6
-    status: tested
-    versions:
-      - "6.0.1"
-  - generation: pv7
-    status: tested
-    versions:
-      - "7.0.0"
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+- generation: pv7
+  status: tested
+  versions:
+  - 7.0.0
 field_strength:
   status: unspecified
-  hardware_notes: Distributed as field-agnostic ParaVision methods; CRMBM CNS validation studies ran on preclinical Bruker 7 T systems.
+  hardware_notes: Distributed as field-agnostic ParaVision methods; CRMBM CNS validation studies ran on
+    preclinical Bruker 7 T systems.
 access:
   mode: request_access
-  instructions: Submit the academic EULA request form on the CRMBM Marseille ihMT resource page (name, institution, position, country, and ParaVision version); the sequence package and documentation are sent by email upon approval.
+  instructions: Submit the academic EULA request form on the CRMBM Marseille ihMT resource page (name,
+    institution, position, country, and ParaVision version); the sequence package and documentation are
+    sent by email upon approval.
   request_channels:
-    - web_form
-    - transfer_office
+  - web_form
+  - transfer_office
   delivery_method: email_archive
   requires_eula: true
 licensing:
   code_license: UNAUDITED
   sequence_terms: eula_required
-  acknowledgement_text: "This product is provided by the CRMBM (UMR 7339, Aix-Marseille Université / CNRS)."
-  notes: Academic research use requires accepting the CRMBM EULA; commercial use requires contacting Aix-Marseille Université DRV Valorisation.
+  acknowledgement_text: This product is provided by the CRMBM (UMR 7339, Aix-Marseille Université / CNRS).
+  notes: Academic research use requires accepting the CRMBM EULA; commercial use requires contacting Aix-Marseille
+    Université DRV Valorisation.
 distributions:
-  - role: documentation
-    url: https://crmbm.univ-amu.fr/resources/inhomogeneous-magnetization-transfer-ihmt/
-    reachability: public
-    notes: Public resource page and EULA request form.
-  - role: documentation
-    url: https://github.com/lsoustelle/MR_sequences
-    reachability: public
-    notes: CRMBM sequence index README.
+- role: documentation
+  url: https://crmbm.univ-amu.fr/resources/inhomogeneous-magnetization-transfer-ihmt/
+  reachability: public
+  notes: Public resource page and EULA request form.
+- role: documentation
+  url: https://github.com/lsoustelle/MR_sequences
+  reachability: public
+  notes: CRMBM sequence index README.
+- role: forum_topic
+  url: https://pci-community.com/t/1320
+  reachability: login_gated
+  notes: PCI-Community announcement thread for lsoustelle/MR_sequences.
 contact_ids:
-  - lucas-soustelle
-  - amu-drv-valorisation
+- lucas-soustelle
+- amu-drv-valorisation
 family_id: crmbm-sequences
 citations:
-  - bibkey: hertanu2022ihmt1
-    role: primary_method
-  - bibkey: hertanu2022ihmt2
-    role: primary_method
-  - bibkey: hertanu2023cuprizone
-    role: application
-  - bibkey: varma2015ihmt
-    role: background_methodology
-last_verified: "2026-12-02"
+- bibkey: hertanu2022ihmt1
+  role: primary_method
+- bibkey: hertanu2022ihmt2
+  role: primary_method
+- bibkey: hertanu2023cuprizone
+  role: application
+- bibkey: varma2015ihmt
+  role: background_methodology
+last_verified: '2026-12-02'

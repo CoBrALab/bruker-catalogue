@@ -1,0 +1,50 @@
+id: epfl-mrs4brain-steam-14t-demo
+title: MRS4Brain Live Step-by-Step 1H Single-Voxel STEAM MRS Acquisition Protocol at 14.1 T
+categories:
+- protocol
+summary: Live Bruker scanner-console walkthrough recording from EPFL CIBM demonstrating all adjustment,
+  shimming, water suppression, and acquisition calibration steps required for single-voxel 1H MRS in rat
+  hippocampus using the Bruker STEAM sequence at 14.1 T.
+research_group_ids:
+- epfl-cibm-mrs4brain
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- rat_brain
+tags:
+- parameter_specification
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Recorded directly on the EPFL CIBM 14.1 T Bruker preclinical console running the Bruker STEAM
+    sequence.
+field_strength:
+  status: verified
+  values_tesla:
+  - 14.1
+  hardware_notes: 14.1 T Bruker horizontal-bore preclinical MRI system at CIBM PCI EPFL.
+access:
+  mode: open_download
+  instructions: Download demo_CC_STEAM_15052024-2024-05-16_09.14.24.mp4 directly from Zenodo record 14808783.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/14808783
+  reachability: public
+  notes: DOI 10.5281/zenodo.14808783; CC-BY-4.0 live console acquisition protocol video.
+last_verified: '2026-12-02'
+short_name: EPFL 14.1 T STEAM Demo
+included_methods:
+- Bruker STEAM single-voxel 1H MRS in rat hippocampus
+citations:
+- bibkey: cudalbu2025live
+  role: primary_method

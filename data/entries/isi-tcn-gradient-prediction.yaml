@@ -1,0 +1,52 @@
+id: isi-tcn-gradient-prediction
+title: ISI-NMR TCN & GIRF Gradient Pulse Shape Prediction Framework (TCN_Paper2026)
+categories:
+- framework_template
+- software
+summary: Python and C++ gradient-system characterization, GIRF/B0 eddy-current correction, and Temporal
+  Convolutional Network (TCN) gradient waveform prediction framework from ISI-NMR Brno. Includes C++ spiral/test
+  waveform generators (waveform_generation/) and GradientCorrectorML reading Bruker ParaVision method/acqp
+  files directly.
+research_group_ids:
+- isi-brno
+modalities:
+- b0_b1_calibration
+- ute_zte_short_t2
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- spiral
+- ute_radial
+- pulseq_arbitrary
+tags:
+- python
+- cpp_c
+- deep_learning
+- waveform_design
+- reconstruction
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: utils/BrukerMRI.py and GradientCorrectorML read Bruker ParaVision method/acqp parameter files
+    and raw data to generate GIRF and TCN-corrected trajectories.
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Clone isi-nmr/TCN_Paper2026 from GitHub and follow README.md to train or evaluate TCN/GIRF
+    gradient predictors on Bruker acquisitions.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+  notes: No explicit LICENSE file detected in repository.
+distributions:
+- role: source_repo
+  url: https://github.com/isi-nmr/TCN_Paper2026
+  reachability: public
+last_verified: '2026-12-02'
+short_name: TCN_Paper2026 (ISI-NMR)
+citations:
+- bibkey: vitou2026optimizati
+  role: primary_method

@@ -1,0 +1,40 @@
+id: kloiber-bruker-girf
+title: Bruker-GIRF (Julia Bruker Gradient Shape Loader & GIRF Computation Module)
+categories:
+- framework_template
+- software
+summary: Julia package (BrukerGIRF.jl) for loading measured k-space trajectories and gradient waveforms
+  from Bruker JCAMP files, constructing nominal gradient trapezoids, and estimating raised-cosine-filtered
+  Gradient Impulse Response Functions (GIRFs) for trajectory prediction.
+research_group_ids:
+- independent-contributors
+modalities:
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+readouts:
+- pulseq_arbitrary
+tags:
+- julia
+- waveform_design
+paravision_support:
+- generation: unspecified
+  status: experimental
+  notes: Loads Bruker JCAMP trajectory files and ParaVision method files (resources/SQ1/method, resources/SQ2/method)
+    to compute GIRFs.
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Clone ju-kloiber/Bruker-GIRF from GitHub and run examples/girf.jl with Julia.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+  notes: No explicit LICENSE file detected in repository.
+distributions:
+- role: source_repo
+  url: https://github.com/ju-kloiber/Bruker-GIRF
+  reachability: public
+last_verified: '2026-12-02'
+short_name: Bruker-GIRF

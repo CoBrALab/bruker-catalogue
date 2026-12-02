@@ -1,0 +1,50 @@
+id: aind-uw-14t-structural-mouse-protocol
+title: Structural Mouse Brain MRI Protocol on a 14 T Vertical-Bore Bruker Scanner (Allen Institute / UW)
+categories:
+- protocol
+summary: Detailed nine-section protocols.io SOP from the Allen Institute for Neural Dynamics describing
+  pre-insertion structural mouse brain RARE and FLASH imaging on the University of Washington 14 T vertical-bore
+  Bruker MRI for electrophysiology targeting.
+research_group_ids:
+- aind-uw
+modalities:
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+- flash_gre
+species_anatomy:
+- mouse_brain
+tags:
+- parameter_specification
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Step-by-step console SOP for Bruker 14 T vertical-bore microimaging scanner.
+field_strength:
+  status: verified
+  values_tesla:
+  - 14.0
+  hardware_notes: University of Washington 14 T vertical-bore Bruker MRI system.
+access:
+  mode: open_download
+  instructions: Access full protocol on protocols.io (DOI 10.17504/protocols.io.3byl4j8p2lo5/v1).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: protocol_page
+  url: https://www.protocols.io/view/structural-mri-using-the-university-of-washington-3byl4j8p2lo5/v1
+  reachability: public
+  notes: Published 2023-03-26, 9 sections, CC-BY-4.0.
+last_verified: '2026-12-02'
+short_name: AIND 14 T Vertical-Bore MRI
+included_methods:
+- High-resolution RARE and FLASH structural mouse brain scans
+citations:
+- bibkey: browning2023structural
+  role: primary_method

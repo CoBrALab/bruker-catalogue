@@ -1,0 +1,70 @@
+id: methodsx-jhu-mouse-cmro2-noncontrast
+title: Non-Contrast Mouse Brain CMRO2 Protocol (FSE Volumetry, TRUST OEF & PC-MRI CBF, 11.7 T)
+categories:
+- protocol
+- software
+- reference_dataset
+summary: Johns Hopkins MethodsX acquisition protocol and MIT-licensed MATLAB package with sample data
+  for non-contrast cerebral metabolic rate of oxygen (CMRO2) quantification in mice at 11.7 T on a Bruker
+  BioSpec combining FSE brain volumetry, TRUST OEF, and phase-contrast CBF.
+research_group_ids:
+- jhu-lu-wei
+modalities:
+- perfusion_asl
+- t1_t2_relaxometry
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+- epi
+- flash_gre
+species_anatomy:
+- mouse_brain
+tags:
+- parameter_specification
+- analysis
+- matlab
+- validation_fixture
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Tested on 11.7 T Bruker BioSpec horizontal-bore system (adaptable to 7 T and 9.4 T).
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+  range_tesla:
+    min: 7.0
+    max: 11.7
+  hardware_notes: 11.7 T Bruker BioSpec (0.74 T/m gradients, 72 mm quadrature volume resonator).
+access:
+  mode: open_download
+  instructions: Read open-access protocol via DOI 10.1016/j.mex.2025.103175 and download MouseCMRO2_SampleData.zip
+    plus MATLAB processing archives from zyliamwei/MouseCMRO2 on GitHub.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: not_applicable
+  notes: GitHub repo zyliamwei/MouseCMRO2 is MIT; MethodsX paper is CC-BY-NC-4.0.
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.1016/j.mex.2025.103175
+  reachability: public
+  notes: MethodsX (2025), PMC11795811.
+- role: source_repo
+  url: https://github.com/zyliamwei/MouseCMRO2
+  reachability: public
+  notes: MIT-licensed repo with Proc1_FSE_BrainVolume.zip, Proc2_TRUST_OEF.zip, Proc3_PC_BF.zip, and MouseCMRO2_SampleData.zip.
+last_verified: '2026-12-02'
+short_name: MouseCMRO2 Protocol
+included_methods:
+- FSE whole-brain volumetry
+- TRUST venous T2/OEF protocol
+- Phase-contrast global CBF protocol
+- Sample data & MATLAB processing zips
+citations:
+- bibkey: yang2025quantitati
+  role: primary_method

@@ -1,0 +1,48 @@
+id: benhibou-sa2rage-processing
+title: SA2RAGE_processing (Offline Bruker PV6 SA2RAGE B1+ Field Mapping)
+categories:
+- software
+summary: Offline C and Python reconstruction and B1+ transmit-field fitting scripts for Bruker ParaVision
+  6 SA2RAGE acquisitions, serving as the B1+ calibration companion to MP2RAGE_processing.
+research_group_ids:
+- independent-contributors
+modalities:
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- reconstruction
+- analysis
+- python
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/benhibou/SA2RAGE_processing.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/benhibou/SA2RAGE_processing
+  reachability: public
+last_verified: '2026-12-02'
+short_name: SA2RAGE_processing
+usage_notes: Directly parses Bruker ParaVision 6 SA2RAGE data to reconstruct 3D transmit B1+ maps (companion
+  sequence code unshared upstream).
+relations:
+- target_id: benhibou-mp2rage-processing
+  type: calibrates_for
+  notes: Companion PV6 SA2RAGE B1+ transmit-field mapping tool.

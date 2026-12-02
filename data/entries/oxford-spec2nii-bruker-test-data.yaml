@@ -1,0 +1,66 @@
+id: oxford-spec2nii-bruker-test-data
+title: spec2nii Multi-Version Bruker ParaVision MRS/MRSI Test Fixtures (spec2nii_test_data/bruker)
+categories:
+- reference_dataset
+summary: Continuous-integration test-fixture repository for spec2nii containing native Bruker ParaVision
+  6.0.1 (9.4 T lego_rod phantom CSI and SVS), ParaVision 360.1.1 (7 T), and ParaVision 360.3.5 (7 T dMRS)
+  spectroscopy studies with raw fid, 2dseq, method, acqp, and visu_pars files.
+research_group_ids:
+- oxford-win-fmrib
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+- qc
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.5
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  - 9.4
+  hardware_notes: 7.0 T, 9.4 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://git.fmrib.ox.ac.uk/wclarke/spec2nii_test_data.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: 'Verified against upstream repository/archive: no explicit LICENSE file present.'
+distributions:
+- role: source_repo
+  url: https://git.fmrib.ox.ac.uk/wclarke/spec2nii_test_data
+  reachability: public
+- role: source_repo
+  url: https://git.fmrib.ox.ac.uk/wclarke/spec2nii_test_data/-/tree/master/bruker
+  reachability: public
+- role: source_repo
+  url: https://github.com/wtclarke/spec2nii
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: clarke2022nifti
+  role: primary_method
+usage_notes: Official automated unit-test fixture suite (Git submodule of wtclarke/spec2nii) specifically
+  curated to verify Bruker ParaVision fid and 2dseq conversion to NIfTI-MRS across ParaVision 6 and ParaVision
+  360.
+relations:
+- target_id: ox-spec2nii
+  type: validates
+  notes: Official multi-version Bruker MRS/MRSI CI test suite for spec2nii.

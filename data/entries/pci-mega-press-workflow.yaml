@@ -1,0 +1,46 @@
+id: pci-mega-press-workflow
+title: Bruker MEGA-PRESS Edited MRS Acquisition Workflow Guide (PCI-Community)
+short_name: MEGA-PRESS Workflow PDF
+categories:
+- protocol
+summary: PCI-Community step-by-step PDF workflow guide (MEGA_PRESS.pdf) detailing setup, editing-pulse
+  placement, shimming, and acquisition parameters for MEGA-PRESS J-difference edited MR spectroscopy on
+  Bruker scanners.
+research_group_ids:
+- independent-contributors
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- rodent_brain
+tags:
+- parameter_specification
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Bruker ParaVision MRS workflow guide attached on PCI-Community.
+field_strength:
+  status: unspecified
+access:
+  mode: login_gated_forum
+  instructions: 'Sign in to Bruker PCI-Community and download the attached MEGA_PRESS.pdf workflow guide
+    from topic #877.'
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: NONE
+  sequence_terms: bruker_pci
+  notes: Shared under Bruker PCI-Community forum terms.
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/877
+  reachability: login_gated
+  notes: PCI-Community topic hosting MEGA_PRESS.pdf.
+last_verified: '2026-12-02'

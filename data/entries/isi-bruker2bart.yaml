@@ -1,0 +1,60 @@
+id: isi-bruker2bart
+title: bruker2bart (Python Bruker Raw k-Space to BART Converter)
+categories:
+- software
+summary: MIT-licensed Python package converting Cartesian and non-Cartesian Bruker ParaVision raw fid
+  k-space datasets directly into Berkeley Advanced Reconstruction Toolbox (BART) .cfl/.hdr arrays.
+research_group_ids:
+- isi-brno
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- converter_reader
+- reconstruction
+- ismrmrd
+- python
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/isi-nmr/bruker2bart.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/isi-nmr/bruker2bart
+  reachability: public
+- role: package_registry
+  url: https://pypi.org/project/bruker2bart/
+  reachability: public
+- role: archive
+  url: https://zenodo.org/records/3900113
+  reachability: public
+last_verified: '2026-12-02'
+short_name: bruker2bart
+usage_notes: Built on brukerapi-python to export Bruker ParaVision raw k-space and trajectory data into
+  BART reconstruction workflows.
+citations:
+- bibkey: tomporn2020bruker2bar
+  role: primary_method

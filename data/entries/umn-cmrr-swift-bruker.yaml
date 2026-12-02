@@ -1,0 +1,87 @@
+id: umn-cmrr-swift-bruker
+title: CMRR SWIFT & MB-SWIFT Software for Bruker MRI Systems
+short_name: CMRR SWIFT / MB-SWIFT
+categories:
+- pulse_sequence
+- software
+summary: Swept-RF zero-echo-time SWIFT and Multi-Band SWIFT (MB-SWIFT) pulse sequence package for Bruker
+  ParaVision 360 v3.5 with Look-Locker T1/T1rho/B1 mapping, MB-SWIFT fMRI protocols, and integrated C/C++
+  local and remote reconstruction.
+research_group_ids:
+- umn-cmrr
+included_methods:
+- SWIFT
+- MB-SWIFT
+modalities:
+- ute_zte_short_t2
+- fmri_functional
+- t1_t2_relaxometry
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- ute_radial
+species_anatomy:
+- rat_brain
+- spinal_cord
+- whole_body_preclinical
+tags:
+- reconstruction
+- cpp_c
+- online_recon
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.5
+  notes: UMN Technology No. 2024-240 specifies the SWIFT method is written for ParaVision 360 v3.5 with
+    C/C++ reconstruction in the OpenVnmrJ environment.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: Validated for simultaneous 9.4 T rat brain and spinal cord MB-SWIFT fMRI in Laakso et
+    al. (MRM 2025) and used across preclinical Bruker field strengths.
+access:
+  mode: open_with_agreement
+  instructions: Complete the free non-commercial academic or US government express click-through license
+    for Technology No. 2024-240 on the University of Minnesota Office for Technology Commercialization
+    portal to receive CMRR download credentials.
+  request_channels:
+  - transfer_office
+  - web_form
+  delivery_method: direct_archive
+  requires_eula: true
+licensing:
+  code_license: custom
+  sequence_terms: eula_required
+  notes: Copyrighted and patent-covered by the Regents of the University of Minnesota (Technology No.
+    2024-240). Free express academic license for non-profit institutions and US government agencies only;
+    commercial use requires a separate license.
+usage_notes: Supports magnetization-preparation modules, single-shot Look-Locker T1, T1rho, and B1 mapping
+  with automatic post-acquisition fitting, and quiet, motion-resistant MB-SWIFT fMRI.
+known_upstream_caveats:
+- Academic express license restricts use to non-profit institutions and US government agencies and grants
+  no patent rights beyond research use.
+- Integrated reconstruction relies on C/C++ components built in the OpenVnmrJ environment.
+distributions:
+- role: license_portal
+  url: https://license.umn.edu/product/swift-software-for-bruker-mri-systems
+  reachability: network_restricted_403
+  notes: University of Minnesota Technology No. 2024-240 express academic licensing page for ParaVision
+    360 v3.5 SWIFT/MB-SWIFT package.
+- role: documentation
+  url: https://downloads.cmrr.umn.edu/software/package/swift/
+  reachability: network_restricted_403
+  notes: CMRR SWIFT software overview, licensing workflow, and download instructions (canonical redirect
+    from cmrr.umn.edu/swift/).
+citations:
+- bibkey: idiyatullin2006fast
+  role: background_methodology
+- bibkey: idiyatullin2015multi
+  role: primary_method
+- bibkey: laakso2025simultaneo
+  role: application
+last_verified: '2026-12-02'

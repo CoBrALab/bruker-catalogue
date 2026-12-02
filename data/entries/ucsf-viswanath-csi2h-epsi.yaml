@@ -1,0 +1,60 @@
+id: ucsf-viswanath-csi2h-epsi
+title: ViswanathLab CSI_2H & EPSI (Bruker 2H-CSI & Hyperpolarized 13C-EPSI Toolkits)
+categories:
+- software
+summary: MATLAB analysis codebases from UCSF for processing Bruker ParaVision 2H-CSI deuterium metabolic
+  imaging (CSI_2H) and hyperpolarized 13C 2D echo-planar spectroscopic imaging (EPSI) in preclinical brain
+  tumor studies.
+research_group_ids:
+- ucsf-hmtrc
+modalities:
+- metabolic_dmi_hp
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 2H
+- 13C
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- analysis
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/ViswanathLab/CSI_2H.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/ViswanathLab/CSI_2H
+  reachability: public
+- role: archive
+  url: https://zenodo.org/records/17181791
+  reachability: public
+- role: source_repo
+  url: https://github.com/ViswanathLab/EPSI
+  reachability: public
+last_verified: '2026-12-02'
+short_name: ViswanathLab CSI_2H / EPSI
+usage_notes: Directly reads Bruker ParaVision 2H-CSI and 13C-EPSI raw acquisitions for spectroscopic quantification;
+  CSI_2H archived on Zenodo (v1.0, 2025).
+citations:
+- bibkey: viswanathlab2025viswanathl
+  role: primary_method
+- bibkey: batsios2021imaging
+  role: primary_method

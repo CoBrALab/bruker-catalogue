@@ -22,6 +22,7 @@ export const PV360_CONCRETE_SUBVERSIONS = [
   'pv360.3.1',
   'pv360.3.2',
   'pv360.3.3',
+  'pv360.3.4',
   'pv360.3.5',
   'pv360.3.6',
   'pv360.3.7',

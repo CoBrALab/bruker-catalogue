@@ -1,0 +1,53 @@
+id: ucsf-spsp-rf-design
+title: Spectral-Spatial-RF-Pulse-Design (MATLAB Multiband SPSP RF Designer with Bruker .exc Export)
+categories:
+- framework_template
+- software
+summary: MATLAB framework from UCSF and Stanford for designing multidimensional spectral-spatial (SPSP)
+  RF excitation and refocusing pulses, widely used for hyperpolarized 13C MRI and MRSI. Explicitly exports
+  Bruker ParaVision JCAMP-DX 5.00 .exc shape files via ss_save.m and ss_save_dyn.m.
+research_group_ids:
+- ucsf-hmtrc
+modalities:
+- metabolic_dmi_hp
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+- varian_agilent
+readouts:
+- spiral
+- epi
+- csi_svs_spectroscopy
+tags:
+- matlab
+- rf_shape_library
+- waveform_design
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: ss_save.m ('Bruker' format option) writes standard ParaVision JCAMP-DX 5.00 .exc RF shapes (SHAPE_EXMODE,
+    SHAPE_TOTROT, SHAPE_BWFAC, SHAPE_INTEGFAC, SHAPE_REPHFAC).
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone LarsonLab/Spectral-Spatial-RF-Pulse-Design from GitHub (also bundled inside LarsonLab/hyperpolarized-mri-toolbox).
+    Requires MATLAB Signal Processing and Optimization Toolboxes.
+  delivery_method: public_repo
+licensing:
+  code_license: BSD-3-Clause
+  sequence_terms: open_source
+  notes: BSD-3-Clause verified via GitHub API.
+distributions:
+- role: source_repo
+  url: https://github.com/LarsonLab/Spectral-Spatial-RF-Pulse-Design
+  reachability: public
+- role: companion_suite
+  url: https://github.com/LarsonLab/hyperpolarized-mri-toolbox
+  reachability: public
+  notes: Broader UCSF hyperpolarized MRI toolbox (Zenodo DOI 10.5281/zenodo.10915690) bundling Spectral-Spatial-RF-Pulse-Design.
+last_verified: '2026-12-02'
+short_name: Spectral-Spatial-RF-Pulse-Design
+citations:
+- bibkey: larson2008multiband
+  role: primary_method

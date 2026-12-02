@@ -1,0 +1,51 @@
+id: mircen-sammba-mri
+title: Sammba-MRI (SmAll-MaMmal BrAin MRI Preprocessing & Bruker Conversion Library)
+categories:
+- software
+summary: CeCILL-2.0 Python library for small-mammal (mouse, rat, mouse lemur) brain MRI featuring Bruker
+  DICOM-to-NIfTI conversion, bias-field correction, template registration, resting-state fMRI preprocessing,
+  and perfusion analysis.
+research_group_ids:
+- mircen-sammba
+modalities:
+- structural_anatomical
+- fmri_functional
+- perfusion_asl
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- converter_reader
+- analysis
+- python
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/sammba-mri/sammba-mri.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No explicit LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/sammba-mri/sammba-mri
+  reachability: public
+last_verified: '2026-12-02'
+short_name: Sammba-MRI
+usage_notes: Dedicated sammba/io_conversions/bruker_dicom.py module converting Bruker ParaVision DICOM
+  hierarchies into NIfTI with small-animal metadata preservation.
+citations:
+- bibkey: celestine2020sammba
+  role: primary_method

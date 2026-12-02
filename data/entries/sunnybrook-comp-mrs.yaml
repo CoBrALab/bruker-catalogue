@@ -1,0 +1,53 @@
+id: sunnybrook-comp-mrs
+title: CoMP-MRS (Multi-Site Preclinical Bruker MRS Harmonized Processing Toolkit)
+categories:
+- software
+- framework_template
+summary: MIT-licensed MATLAB processing code for multi-site preclinical Bruker MRS harmonization, implementing
+  uncombined PVM_RefScan eddy-current correction before multi-channel coil combination, frequency/phase
+  alignment, and online-vs-offline validation.
+research_group_ids:
+- sunnybrook-near-fida
+- epfl-cibm-mrs4brain
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- whole_body_preclinical
+tags:
+- analysis
+- qc
+- matlab
+- simulator
+- rf_shape_library
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/jamienear/CoMP-MRS.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/jamienear/CoMP-MRS
+  reachability: public
+last_verified: '2026-12-02'
+short_name: CoMP-MRS
+usage_notes: Built specifically for Bruker ParaVision multi-channel preclinical MRS datasets, parsing
+  PVM_RefScan and ParaVision method parameters across sites.

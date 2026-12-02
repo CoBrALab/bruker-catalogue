@@ -1,0 +1,46 @@
+id: ismrmrd-bruker-to-ismrmrd
+title: ISMRMRD bruker_to_ismrmrd (Official C++ Bruker Raw-to-ISMRMRD Converter)
+categories:
+- software
+summary: Official C++ converter maintained under the ISMRMRD organization that translates raw Bruker ParaVision
+  k-space acquisition files and headers into the vendor-neutral ISMRMRD HDF5 standard for Gadgetron and
+  offline reconstruction.
+research_group_ids:
+- ismrmrd-consortium
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- converter_reader
+- ismrmrd
+- cpp_c
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/ismrmrd/bruker_to_ismrmrd.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No explicit LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/ismrmrd/bruker_to_ismrmrd
+  reachability: public
+last_verified: '2026-12-02'
+short_name: bruker_to_ismrmrd (C++)
+usage_notes: Parses native Bruker ParaVision parameter headers and binary fid k-space streams directly
+  into ISMRMRD acquisition packets.

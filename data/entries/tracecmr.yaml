@@ -1,0 +1,51 @@
+id: tracecmr
+title: TraceCMR (Open-Source Mouse Cardiac Cine MRI Analyzer for Bruker ParaVision)
+categories:
+- software
+summary: MIT-licensed offline desktop application for quantifying mouse left-ventricular function from
+  cardiac cine MRI (EDV, ESV, stroke volume, ejection fraction, LV mass, and regional wall thickness)
+  with automated contour drafting and slice-by-slice editing.
+research_group_ids:
+- independent-contributors
+modalities:
+- ssfp_cardiac_motion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- analysis
+- viewer
+- deep_learning
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/jairam09/TraceCMR.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/jairam09/TraceCMR
+  reachability: public
+last_verified: '2026-12-02'
+short_name: TraceCMR
+usage_notes: Opens Bruker ParaVision study folders directly (2dseq + visu_pars with no export step) as
+  well as Bruker classic and enhanced multi-frame DICOM cines; automatically stacks single-slice-per-series
+  short-axis scans by position.

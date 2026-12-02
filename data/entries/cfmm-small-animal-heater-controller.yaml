@@ -1,0 +1,48 @@
+id: cfmm-small-animal-heater-controller
+title: CFMM 9.4 T Small-Animal MRI Negative-Feedback Heating Blanket Controller (CAD, Schematic & PCB)
+categories:
+- hardware_cad
+summary: SolidWorks enclosure and connector parts (.SLDPRT, .SLDDRW), Mastercam files, circuit schematic
+  (.sch), PCB layout (.pcb), and build report for a negative-feedback temperature controller driving an
+  MR-compatible small-animal heating blanket via an SA Instruments Model 1025 system.
+research_group_ids:
+- cfmm-western
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- rat_body_holder
+tags:
+- cad_model
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Physical CAD/hardware model independent of ParaVision software version.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T (CFMM Bruker BioSpec 9.4 T with SA Instruments Model 1025 monitoring/gating system)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://gitlab.com/cfmm/datasets/small-animal-heater.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://gitlab.com/cfmm/datasets/small-animal-heater
+  reachability: public
+- role: documentation
+  url: https://cfmm.uwo.ca/resources/open_source_projects/Open_Source_Hardware.html
+  reachability: public
+last_verified: '2026-12-02'
+usage_notes: Public CFMM GitLab hardware repository built specifically for CFMM's 9.4 T Bruker preclinical
+  MRI environment.

@@ -1,0 +1,60 @@
+id: amire-aidaqc-multisite-qc-benchmark
+title: AMIRE / AIDAqc Multi-Site Preclinical MRI Quality Control Benchmark Dataset (2023_Kalantari_AIDAqc)
+categories:
+- reference_dataset
+summary: CC-BY-NC-SA-4.0 multi-site preclinical MRI quality-control benchmark archive (5.2 GB) spanning
+  23 Bruker datasets across 7 T, 9.4 T, 11.7 T, and 16.4 T scanners from 8 countries. Pairs raw Bruker
+  study zip archives with AIDAqc reference quality metrics, outlier votes, and evaluation scripts.
+research_group_ids:
+- cologne-aswendt
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- validation_fixture
+- qc
+paravision_support:
+- generation: unspecified
+  status: unknown
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  - 9.4
+  - 11.7
+  - 16.4
+  hardware_notes: 7.0 T, 9.4 T, 11.7 T, 16.4 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://gin.g-node.org/Aswendt_Lab/2023_Kalantari_AIDAqc.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-NC-SA-4.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://gin.g-node.org/Aswendt_Lab/2023_Kalantari_AIDAqc
+  reachability: public
+- role: archive
+  url: https://doi.gin.g-node.org/10.12751/g-node.q82cjj
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: kalantari2024automated
+  role: primary_method
+- bibkey: kalantari2024automated2
+  role: dataset
+usage_notes: Curated multi-center Bruker quality-control validation corpus explicitly assembled to develop,
+  train, and benchmark automated preclinical MRI outlier detection in AIDAqc rather than to test a biological
+  hypothesis.
+relations:
+- target_id: aswendt-aidaqc
+  type: validates
+  notes: 23-site QC benchmark for AIDAqc.

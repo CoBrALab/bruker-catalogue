@@ -1,0 +1,57 @@
+id: brkraw-viewer
+title: BrkRaw Viewer (brkraw-viewer Interactive GUI Plugin for Bruker ParaVision)
+categories:
+- software
+summary: Official MIT-licensed interactive GUI viewer plugin for the BrkRaw CLI enabling rapid visual
+  inspection of Bruker ParaVision studies, scan metadata, and extensible modality tabs (DTI, fMRI).
+research_group_ids:
+- unc-camri-brkraw
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- viewer
+- python
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/BrkRaw/brkraw-viewer.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/BrkRaw/brkraw-viewer
+  reachability: public
+- role: package_registry
+  url: https://pypi.org/project/brkraw-viewer/
+  reachability: public
+last_verified: '2026-12-02'
+short_name: brkraw-viewer
+usage_notes: Extends the BrkRaw core ParaVision reader with a desktop GUI plugin published on PyPI as
+  brkraw-viewer v0.4.2.
+relations:
+- target_id: brkraw
+  type: processes
+  notes: Official interactive GUI dataset viewer extension for BrkRaw.

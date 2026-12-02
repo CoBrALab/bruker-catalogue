@@ -1,0 +1,45 @@
+id: openreadout-medical
+title: OpenReadout (openreadout-medical Pure-Rust Bruker ParaVision Reader Crate)
+categories:
+- software
+summary: Apache-2.0 pure-Rust scientific file-reader workspace whose openreadout-medical crate provides
+  native zero-vendor-software parsing of Bruker ParaVision MRI datasets via Rust, CLI, Python, and R bindings.
+research_group_ids:
+- independent-contributors
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- converter_reader
+- python
+- rust
+paravision_support:
+- generation: unspecified
+  status: unknown
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/openreadout/openreadout.
+  delivery_method: public_repo
+licensing:
+  code_license: Apache-2.0
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/openreadout/openreadout
+  reachability: public
+- role: package_registry
+  url: https://crates.io/crates/openreadout
+  reachability: public
+last_verified: '2026-12-02'
+short_name: openreadout-medical
+usage_notes: Dedicated Rust module crates/openreadout-medical/src/paravision/ (dataset.rs, params.rs,
+  mod.rs) published on crates.io as openreadout-medical v0.4.0.

@@ -1,0 +1,50 @@
+id: chuang-sms-epi
+title: Chuang Lab SMS-EPI (Multiband Slice-GRAPPA EPI Reconstruction for Bruker PV6)
+categories:
+- software
+summary: MATLAB offline reconstruction and NIfTI conversion scripts (Bruker2nifti_smsEPI.m and Bruker2nifti_smsEPI_sliceGrappa.m)
+  for 2-to-4-fold simultaneous multi-slice (SMS) multiband rodent fMRI and DTI EPI acquired on Bruker
+  BioSpec 9.4 T ParaVision 6.0.1.
+research_group_ids:
+- uq-chuang-lab
+modalities:
+- fmri_functional
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- reconstruction
+- converter_reader
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/ChuangMRILab/SMS-EPI.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/ChuangMRILab/SMS-EPI
+  reachability: public
+last_verified: '2026-12-02'
+short_name: Chuang SMS-EPI
+usage_notes: Directly reads Bruker ParaVision 6.0.1 multiband EPI outputs and reconstructs unaliased slices
+  using Slice-GRAPPA or single-coil multiband separation into NIfTI.
+citations:
+- bibkey: lee2019ultrafast
+  role: primary_method
+- bibkey: lee2021optimizing
+  role: primary_method

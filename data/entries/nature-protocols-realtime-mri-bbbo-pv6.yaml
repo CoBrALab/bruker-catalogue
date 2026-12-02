@@ -1,0 +1,67 @@
+id: nature-protocols-realtime-mri-bbbo-pv6
+title: Real-Time MRI-Guided Hyperosmolar Blood-Brain Barrier Opening in Mice (Nature Protocols 2022, PV6.0.1)
+categories:
+- protocol
+- software
+summary: Nature Protocols workflow detailing dynamic T2*-weighted EPI perfusion guidance and T1w/T2w RARE
+  validation of intra-arterial mannitol blood-brain barrier opening in mice on 11.7 T (or 7 T / 9.4 T)
+  Bruker BioSpec running ParaVision 6.0.1, paired with a GPL-3.0 MATLAB processing toolbox.
+research_group_ids:
+- umd-walczak
+modalities:
+- dce_dsc_contrast
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+- rare_tse
+species_anatomy:
+- mouse_brain
+tags:
+- parameter_specification
+- analysis
+- matlab
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Verified on Bruker BioSpec running ParaVision 6.0.1.
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+  range_tesla:
+    min: 7.0
+    max: 11.7
+  hardware_notes: Established on 11.7 T Bruker BioSpec; paper states suitability across 7 T, 9.4 T, and
+    11.7 T Bruker scanners.
+access:
+  mode: open_download
+  instructions: Access Nature Protocols paper via DOI 10.1038/s41596-021-00634-x (PMC9844550) and download
+    MATLAB demonstration/processing tools from dychuchengyan/ChengyanMRI on GitHub.
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: not_applicable
+  notes: Companion GitHub repository dychuchengyan/ChengyanMRI is GPL-3.0-only.
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.1038/s41596-021-00634-x
+  reachability: public
+  notes: Nature Protocols (2022), PMC9844550.
+- role: source_repo
+  url: https://github.com/dychuchengyan/ChengyanMRI
+  reachability: public
+  notes: GPL-3.0 MATLAB processing toolbox and Demonstration.zip.
+last_verified: '2026-12-02'
+short_name: Real-Time MRI BBBO (PV6)
+included_methods:
+- Real-time dynamic T2*-EPI perfusion tracking
+- Post-BBBO Gd-T1w and T2w RARE evaluation
+citations:
+- bibkey: chu2022hyperosmol
+  role: primary_method

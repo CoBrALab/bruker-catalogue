@@ -1,0 +1,72 @@
+id: baron-dti-epi-free-shapes
+title: dtiEpiFreeShapes (ParaVision 360 Freely Defined Diffusion Gradient Waveforms)
+short_name: dtiEpiFreeShapes
+categories:
+- pulse_sequence
+summary: ParaVision 360 diffusion EPI pulse sequence from the Corey Baron Lab supporting freely defined
+  arbitrary diffusion gradient waveforms for OGSE and tensor-valued diffusion encoding, available upon
+  request.
+research_group_ids:
+- western-baron-lab
+included_methods:
+- dtiEpiFreeShapes
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- rodent_brain
+- non_human_primate_lemur
+tags:
+- waveform_design
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+  notes: Listed on the Baron Lab Open Science page as a ParaVision 360 pulse sequence for freely defined
+    diffusion gradient waveforms.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: Used on Western University's 9.4 T Bruker system for OGSE and tensor-valued diffusion
+    MRI (Santini et al., MRM 2025).
+access:
+  mode: request_access
+  instructions: Request access directly from the Corey Baron Lab at Western University as listed on the
+    Baron Lab Open Science page (baronlab.ca/openscience/).
+  request_channels:
+  - direct
+  delivery_method: email_archive
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+  notes: Distributed directly on reasonable request; exact license terms are provided upon author transfer.
+usage_notes: Companion open-source utility baron-lab/bruk_dcm_prep converts Enhanced DICOM exports from
+  dtiEpiFreeShapes acquisitions to NIfTI with diffusion metadata.
+known_upstream_caveats:
+- Not downloadable publicly; requires direct request to the Baron Lab.
+distributions:
+- role: lab_portal
+  url: https://baronlab.ca/openscience/
+  reachability: public
+  notes: Official Baron Lab Open Science page listing dtiEpiFreeShapes as available upon reasonable request
+    (canonical redirect from baron-lab.github.io/openscience/).
+family_id: baron-diffusion-epi
+relations:
+- target_id: baron-dti-epi-osf
+  type: supersedes
+  notes: Newer ParaVision 360 arbitrary-waveform diffusion EPI method succeeding the earlier OSF dWEpi_Baron
+    and dtiEpiBaron binaries.
+- target_id: baron-bruk-dcm-prep
+  type: processes
+  notes: Companion Enhanced DICOM-to-NIfTI preparation tool for Baron Lab ParaVision 360 diffusion acquisitions.
+citations:
+- bibkey: santini2025investigat
+  role: application
+last_verified: '2026-12-02'

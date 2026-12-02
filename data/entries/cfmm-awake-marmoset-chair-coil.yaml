@@ -1,0 +1,51 @@
+id: cfmm-awake-marmoset-chair-coil
+title: CFMM Everling Lab Awake Marmoset Restraint Chair and Integrated RF Array CAD
+categories:
+- hardware_cad
+summary: CC0-licensed IGES CAD files (Awake_marmoset_assembly.IGS, Awake_marmoset_anesthesia_attachment.IGS,
+  chamber_grid.IGS) for a head-stabilized awake marmoset chair with an integrated receive RF coil housing.
+research_group_ids:
+- cfmm-western
+modalities:
+- fmri_functional
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- rat_body_holder
+- non_human_primate_lemur
+tags:
+- cad_model
+- rf_coil
+- animal_holder
+paravision_support:
+- generation: pv6
+  status: tested
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T (Bruker BioSpec Avance III console, 31 cm bore)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://web.gin.g-node.org/everling_lab_marmosets/awake_marmoset_fMRI_hardware.
+  delivery_method: public_repo
+licensing:
+  code_license: CC0-1.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://web.gin.g-node.org/everling_lab_marmosets/awake_marmoset_fMRI_hardware
+  reachability: public
+- role: documentation
+  url: https://cfmm.uwo.ca/resources/open_source_projects/Open_Source_Hardware.html
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: schaeffer2019integrated
+  role: primary_method
+usage_notes: Public GIN G-Node CAD archive from CFMM validated on their 9.4 T Bruker BioSpec Avance III
+  preclinical system.

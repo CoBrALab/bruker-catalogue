@@ -1,0 +1,59 @@
+id: nauerth-intragator-extragator
+title: IntraGator & ExtraGator (Real-Time and Retrospective Bruker IntraGate Self-Gating Suite)
+short_name: IntraGator / ExtraGator
+categories:
+- software
+summary: 'Free companion tools by Arno Nauerth for Bruker IntraGate and PolyGate self-gated cardiac/respiratory
+  acquisitions on ParaVision 6, 7, and 360: IntraGator monitors real-time navigator FIDs and physiological
+  rates, while ExtraGator retrospectively optimizes navigator gating and rejects rigid-body motion.'
+research_group_ids:
+- nauerth-intragator
+modalities:
+- ssfp_cardiac_motion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+- bssfp_fisp
+species_anatomy:
+- heart_cardiac
+- whole_body_preclinical
+tags:
+- physio_monitoring
+- motion_correction
+- reconstruction
+- viewer
+paravision_support:
+- generation: pv6
+  status: tested
+- generation: pv7
+  status: tested
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: request_access
+  instructions: 'IntraGators.com closed in January 2025, but the author confirmed free distribution continues
+    via direct request to @IntraGator on PCI-Community topics #316 and #337.'
+  request_channels:
+  - pci_forum
+  requires_pci_account: true
+licensing:
+  code_license: custom
+  sequence_terms: evaluation_only
+  notes: Free software distributed directly by author Arno Nauerth.
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/316
+  reachability: login_gated
+  notes: IntraGator real-time self-gating monitor announcement and distribution notice.
+- role: forum_topic
+  url: https://pci-community.com/t/337
+  reachability: login_gated
+  notes: ExtraGator retrospective self-gating optimization tool announcement.
+last_verified: '2026-12-02'

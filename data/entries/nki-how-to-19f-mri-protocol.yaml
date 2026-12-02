@@ -1,0 +1,60 @@
+id: nki-how-to-19f-mri-protocol
+title: 'How to 19F MRI: Supplemental Bruker ParaVision 6.0.1 Acquisition Protocol (7 T)'
+categories:
+- protocol
+summary: Step-by-step protocols.io SOP for setting up, calibrating, and acquiring in vivo 1H/19F MRI and
+  reference spectroscopy on a 7 T Bruker BioSpec 70/20 running ParaVision 6.0.1 with a dual-tuned 40 mm
+  volume coil.
+research_group_ids:
+- nki-amsterdam
+modalities:
+- general_multi_modality
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 19F
+- 1H
+readouts:
+- rare_tse
+- csi_svs_spectroscopy
+species_anatomy:
+- whole_body_preclinical
+- tumor_oncology
+- phantom_calibration
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Explicitly written for Bruker BioSpec 70/20 running ParaVision 6.0.1.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T Bruker BioSpec 70/20 with 40 mm 1H/19F transmit-receive volume coil.
+access:
+  mode: open_download
+  instructions: Access full protocol on protocols.io (DOI 10.17504/protocols.io.j8nlkw7kdl5r/v1).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: protocol_page
+  url: https://www.protocols.io/view/how-to-19f-mri-supplemental-protocol-j8nlkw7kdl5r/v1
+  reachability: public
+  notes: Supplemental protocol accompanying BJR|Open 2023 review (10.1259/bjro.20230019).
+last_verified: '2026-12-02'
+short_name: How to 19F MRI Protocol
+included_methods:
+- 1H anatomical localization
+- 19F reference phantom setup and frequency calibration
+- 19F MRI acquisition
+citations:
+- bibkey: maxouri2023supplement
+  role: primary_method
+- bibkey: maxouri2023applicatio
+  role: background_methodology

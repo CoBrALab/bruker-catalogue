@@ -3,8 +3,8 @@ title: Public C/C++ Bruker Pulseq Interpreter Core (aTrotier/bruker_pulseq)
 short_name: aTrotier/bruker_pulseq
 categories:
 - framework_template
-summary: Public C/C++ Pulseq ExternalSequence parser and PPG bridge designed to link
-  hardware-independent .seq files directly into native ParaVision methods.
+summary: Public C/C++ Pulseq ExternalSequence parser and PPG bridge designed to link hardware-independent
+  .seq files directly into native ParaVision methods.
 research_group_ids:
 - crmsb-bordeaux
 - pulseq-preclinical
@@ -29,8 +29,8 @@ field_strength:
   status: universal
 access:
   mode: open_download
-  instructions: Clone the public GitHub repository aTrotier/bruker_pulseq (full compiled
-    ParaVision method lives in private collaborative repos).
+  instructions: Clone the public GitHub repository aTrotier/bruker_pulseq (full compiled ParaVision method
+    lives in private collaborative repos).
   request_channels:
   - direct
   delivery_method: public_repo
@@ -52,3 +52,5 @@ citations:
 - bibkey: layton2017pulseq
   role: background_methodology
 last_verified: '2026-12-02'
+usage_notes: Includes October 2026 PyPulseq additions for Bruker MRE (GRE_MRE_PB.py, RARE_MRE_PB.py) and
+  AT_MP2RAGE.py.

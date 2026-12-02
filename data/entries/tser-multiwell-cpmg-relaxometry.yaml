@@ -1,0 +1,58 @@
+id: tser-multiwell-cpmg-relaxometry
+title: 'TSER (Turbo Spin Echo Relaxometry for 96-Well Plates: ParaVision & Pulseq Protocol)'
+categories:
+- protocol
+- pulse_sequence
+- software
+summary: Open GitHub protocol, custom Bruker ParaVision CPMG methods (cpmg_1d and cpmg_multislice), Pulseq
+  .seq generators, and reconstruction notebooks for rapid high-sensitivity T2 relaxometry across 96-well
+  plates in under two minutes.
+research_group_ids:
+- caltech-shapiro
+modalities:
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+nuclei:
+- 1H
+readouts:
+- mese_msme
+- pulseq_arbitrary
+species_anatomy:
+- phantom_calibration
+tags:
+- pulseq
+- reconstruction
+- python
+- matlab
+- cpp_c
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Provides ParaVision/methods/src/cpmg_1d and cpmg_multislice with env.sh compile instructions
+    plus Pulseq Python/MATLAB scripts.
+field_strength:
+  status: unspecified
+  hardware_notes: Designed for 96-well plate relaxometry on Bruker ParaVision or Pulseq-compatible MRI
+    scanners.
+access:
+  mode: open_download
+  instructions: Clone hansgaensbauer/TSER on GitHub and follow README instructions for ParaVision method
+    compilation or Pulseq .seq generation.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+  notes: No LICENSE file present in GitHub repository.
+distributions:
+- role: source_repo
+  url: https://github.com/hansgaensbauer/TSER
+  reachability: public
+  notes: Contains ParaVision/methods/src/{cpmg_1d,cpmg_multislice}, ParaVision/Recon, and Pulseq/{Python,MATLAB,Recon}.
+last_verified: '2026-12-02'
+short_name: TSER Multi-Well Relaxometry
+included_methods:
+- cpmg_1d and cpmg_multislice ParaVision methods
+- Pulseq cpmg_1d_multislice.py .seq generator
+- T2 reconstruction notebooks

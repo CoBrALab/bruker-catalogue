@@ -1,0 +1,74 @@
+id: amire-aidaqc-phantom-benchmark
+title: AMIRE / AIDAqc Multi-Site Longitudinal Preclinical MRI Phantom QA/QC Benchmark Dataset
+categories:
+- reference_dataset
+summary: CC-BY-NC-SA-4.0 longitudinal preclinical MRI phantom benchmark (152 GiB) collected across 21
+  international imaging centers under the AMIRE standardization initiative. Contains unaltered native
+  Bruker ParaVision raw phantom study folders (PV 6.0.1, PV 360.3.5, PV 360.3.6, and .PvDatasets archives),
+  BIDS-formatted NIfTI conversions, standardized phantom SOP documentation, and AIDAqc quality-control
+  reference outputs.
+research_group_ids:
+- cologne-aswendt
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+- qc
+- bids
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  - 9.4
+  hardware_notes: 7.0 T, 9.4 T (verified across sampled sites; 21-center multi-field benchmark)
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://gin.g-node.org/Aswendt_Lab/2026_Yague_AIDAqc_Phantom.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-NC-SA-4.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://gin.g-node.org/Aswendt_Lab/2026_Yague_AIDAqc_Phantom
+  reachability: public
+- role: archive
+  url: https://doi.gin.g-node.org/10.12751/g-node.s9ezrq
+  reachability: public
+- role: source_repo
+  url: https://github.com/Aswendt-Lab/MRI_Standardization_AIDAqc
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: kalantari2024automated
+  role: primary_method
+- bibkey: yage2026standard
+  role: dataset
+usage_notes: Explicit multi-site physical phantom quality-assurance and quality-control benchmark containing
+  longitudinal phantom acquisitions (no animal disease cohort) with native Bruker ParaVision folders (acqp,
+  method, visu_pars, 2dseq, subject) and reference SNR/tSNR/ghosting QC derivatives.
+relations:
+- target_id: amire-phantom-qa-protocol
+  type: validates
+  notes: Multi-site raw Bruker phantom dataset acquired with the AMIRE Phantom QA SOP.
+- target_id: aswendt-aidaqc
+  type: validates
+  notes: Reference phantom dataset processed with AIDAqc.

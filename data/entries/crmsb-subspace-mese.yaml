@@ -4,9 +4,8 @@ short_name: PAPER_subspace_MESE
 categories:
 - pulse_sequence
 - software
-summary: Accelerated 3D multi-echo spin-echo (MESE) pulse sequence binaries for ParaVision
-  6.0.1 and PV360.3.5/3.6 paired with Julia MRIReco.jl subspace-constrained T2 reconstruction
-  and CS6/CS8/CS10 protocols.
+summary: Accelerated 3D multi-echo spin-echo (MESE) pulse sequence binaries for ParaVision 6.0.1 and PV360.3.5/3.6
+  paired with Julia MRIReco.jl subspace-constrained T2 reconstruction and CS6/CS8/CS10 protocols.
 research_group_ids:
 - crmsb-bordeaux
 included_methods:
@@ -43,9 +42,9 @@ field_strength:
   - 4.7
 access:
   mode: open_with_agreement
-  instructions: Pre-compiled PV6.0.1 and PV360 binaries and Julia reconstruction scripts
-    are public on GitHub. Contact Aurélien Trotier at CRMSB Bordeaux to sign the sequence
-    transfer agreement for publication use or private source access.
+  instructions: Pre-compiled PV6.0.1 and PV360 binaries and Julia reconstruction scripts are public on
+    GitHub. Contact Aurélien Trotier at CRMSB Bordeaux to sign the sequence transfer agreement for publication
+    use or private source access.
   request_channels:
   - direct
   - email
@@ -53,12 +52,16 @@ access:
 licensing:
   code_license: MIT
   sequence_terms: transfer_agreement_required
-  notes: MIT LICENSE covers the Julia reconstruction package; CRMSB requires signing
-    a transfer agreement for publication use of the compiled Bruker sequences.
+  notes: MIT LICENSE covers the Julia reconstruction package; CRMSB requires signing a transfer agreement
+    for publication use of the compiled Bruker sequences.
 distributions:
 - role: binary_download
   url: https://github.com/CRMSB/PAPER_subspace_MESE
   reachability: public
+- role: forum_topic
+  url: https://pci-community.com/t/1060
+  reachability: login_gated
+  notes: PCI-Community announcement thread.
 contact_ids:
 - aurelien-trotier
 - nadege-corbin

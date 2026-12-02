@@ -1,0 +1,54 @@
+id: jove-multianimal-pancreatic-tumor-pv360
+title: Multi-Animal MRI Protocol for Pancreatic Tumor Measurements in Mice (JoVE 2026, PV360)
+categories:
+- protocol
+summary: JoVE step-by-step video and text protocol for simultaneous multi-mouse abdominal RARE and FLASH
+  tumor volumetry on a Bruker BioSpec running ParaVision 360 with a 72 mm ID volume coil and medium rat
+  multimodality cradle.
+research_group_ids:
+- msu-iq
+modalities:
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+- flash_gre
+species_anatomy:
+- tumor_oncology
+- liver_abdomen
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+  notes: Explicitly uses Bruker ParaVision 360 with Bruker T20209V3 72 mm coil and T151629 cradle.
+field_strength:
+  status: unspecified
+  hardware_notes: Bruker BioSpec with 72 mm ID coil (T20209V3), bed adapter (T150743), and medium rat
+    cradle (T151629).
+access:
+  mode: open_download
+  instructions: Access JoVE protocol via DOI 10.3791/69927 (full text available in PMC12993768).
+  delivery_method: direct_archive
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: Published in JoVE; author manuscript archived in PMC12993768.
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.3791/69927
+  reachability: network_restricted_403
+  notes: JoVE (2026), PMC12993768.
+last_verified: '2026-12-02'
+short_name: Multi-Animal Tumor MRI (PV360)
+included_methods:
+- Simultaneous multi-mouse positioning & respiratory monitoring
+- Abdominal RARE & FLASH tumor volumetry
+citations:
+- bibkey: kempinska2026multianima
+  role: primary_method

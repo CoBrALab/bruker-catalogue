@@ -1,0 +1,64 @@
+id: bioprotocol-mouse-3dciss-csf-volumetry
+title: Non-Contrast 3D-CISS Mouse Brain CSF Volumetry & Cisternography Protocol (Bio-protocol 2025, 9.4
+  T)
+categories:
+- protocol
+- software
+summary: Open-access Bio-protocol acquisition and automated MATLAB segmentation workflow for non-contrast
+  mouse brain CSF volumetry and cisternography using 3D-CISS on a 9.4 T Bruker BioSpec 94/30 USR with
+  CryoProbe.
+research_group_ids:
+- copenhagen-ctn
+modalities:
+- structural_anatomical
+- ssfp_cardiac_motion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- bssfp_fisp
+- flash_gre
+- rare_tse
+species_anatomy:
+- mouse_brain
+tags:
+- parameter_specification
+- analysis
+- matlab
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Verified on 9.4 T Bruker BioSpec 94/30 USR (BGA-12S 240 mT/m gradient, quadrature Tx/Rx CryoProbe).
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T Bruker BioSpec 94/30 USR with BGA-12S gradient and cryogenically cooled Tx/Rx
+    quadrature probe.
+access:
+  mode: open_download
+  instructions: Read open-access protocol via DOI 10.21769/bioprotoc.5148 (PMC11717714) and download MATLAB
+    segmentation code from RSG1UCPH/CSF-space-segmentation-in-3D-CISS on GitHub.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: Bio-protocol paper is CC-BY-4.0; GitHub repo has no LICENSE file.
+distributions:
+- role: publication_landing
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11717714/
+  reachability: public
+  notes: Open-access PubMed Central full-text protocol (Bio-protocol WAF blocks automated bots).
+- role: source_repo
+  url: https://github.com/RSG1UCPH/CSF-space-segmentation-in-3D-CISS
+  reachability: public
+  notes: MATLAB GUI, segmentation scripts, and test NIfTI volume.
+last_verified: '2026-12-02'
+short_name: Mouse 3D-CISS CSF Protocol
+included_methods:
+- 3D-CISS non-contrast cisternography acquisition
+- Automated MATLAB CSF volumetry GUI & SNR tools
+citations:
+- bibkey: gomolka2025automatic
+  role: primary_method

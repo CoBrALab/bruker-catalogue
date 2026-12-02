@@ -2,71 +2,81 @@ id: mcw-dw-epi-wave-v7
 title: DWEpiWave v7 (Arbitrary Gradient-Waveform Diffusion EPI)
 short_name: mcw_DWEpiWavev7
 categories:
-  - pulse_sequence
-summary: Diffusion-weighted EPI method supporting arbitrary user-supplied gradient waveforms (b-tensor, qMAS, OGSE) with per-shape amplitude and rotation across ParaVision 6.0.1, 7, and PV360.
+- pulse_sequence
+summary: Diffusion-weighted EPI method supporting arbitrary user-supplied gradient waveforms (b-tensor,
+  qMAS, OGSE) with per-shape amplitude and rotation across ParaVision 6.0.1, 7, and PV360.
 research_group_ids:
-  - mcw-budde
+- mcw-budde
 included_methods:
-  - mcw_DWEpiWavev7
+- mcw_DWEpiWavev7
 modalities:
-  - diffusion
+- diffusion
 platforms:
-  - bruker_paravision
+- bruker_paravision
 nuclei:
-  - 1H
+- 1H
 readouts:
-  - epi
+- epi
 species_anatomy:
-  - rat_brain
-  - spinal_cord
-  - whole_body_preclinical
+- rat_brain
+- spinal_cord
+- whole_body_preclinical
 tags:
-  - waveform_design
-  - cpp_c
+- waveform_design
+- cpp_c
 paravision_support:
-  - generation: pv6
-    status: tested
-    versions:
-      - "6.0.1"
-  - generation: pv7
-    status: tested
-    versions:
-      - "7.0.0"
-  - generation: pv360
-    status: partial
-    subversions:
-      - pv360.1
-      - pv360.3.6
-      - pv360.3.7
-    notes: PV360.1.1 tested; PV360.3.6 and PV360.3.7 (added 2026-11-20) compile upstream but are noted as not yet fully verified.
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+- generation: pv7
+  status: tested
+  versions:
+  - 7.0.0
+- generation: pv360
+  status: partial
+  subversions:
+  - pv360.1
+  - pv360.3.6
+  - pv360.3.7
+  notes: PV360.1.1 tested; PV360.3.6 and PV360.3.7 (added 2026-11-20) compile upstream but are noted as
+    not yet fully verified.
 field_strength:
   status: inferred
   values_tesla:
-    - 9.4
-  hardware_notes: Developed on the MCW 9.4 T Bruker BioSpec (~660 mT/m gradients); waveform amplitude scales to host scanner limits.
+  - 9.4
+  hardware_notes: Developed on the MCW 9.4 T Bruker BioSpec (~660 mT/m gradients); waveform amplitude
+    scales to host scanner limits.
 access:
   mode: request_access
-  instructions: Private Bruker user-method source repositories are granted upon request. Post your GitHub username, sequence name, and ParaVision version in Discussion #1 on mdbudde/mcw_Preclinical_MRIsequences or contact Matthew Budde.
+  instructions: Private Bruker user-method source repositories are granted upon request. Post your GitHub
+    username, sequence name, and ParaVision version in Discussion
   request_channels:
-    - github_discussion
-    - email
+  - github_discussion
+  - email
   delivery_method: private_github_repo
 licensing:
   code_license: UNAUDITED
   sequence_terms: bruker_pci
-  notes: Source code is kept in private repositories to comply with the Bruker PCI user-method sharing policy.
+  notes: Source code is kept in private repositories to comply with the Bruker PCI user-method sharing
+    policy.
 strengths:
-  - Supports up to 5 custom gradient waveforms per scan with distinct pre- and post-refocus shapes.
-  - Supports respiratory gating and widespread multi-site adoption across PV6, PV7, and PV360.
+- Supports up to 5 custom gradient waveforms per scan with distinct pre- and post-refocus shapes.
+- Supports respiratory gating and widespread multi-site adoption across PV6, PV7, and PV360.
 known_upstream_caveats:
-  - PV360.3.6 and PV360.3.7 ports compile but are documented upstream as not fully tested/verified.
-install_notes: Once granted GitHub access, clone the matching ParaVision version repository directly into .../ParaVision/methods/src/ and compile inside Workspace Explorer.
+- PV360.3.6 and PV360.3.7 ports compile but are documented upstream as not fully tested/verified.
+install_notes: Once granted GitHub access, clone the matching ParaVision version repository directly into
+  .../ParaVision/methods/src/ and compile inside Workspace Explorer.
 distributions:
-  - role: documentation
-    url: https://github.com/mdbudde/mcw_Preclinical_MRIsequences
-    reachability: public
-    notes: Public index and GitHub Discussion #1 access-request portal for all MCW sequences.
+- role: documentation
+  url: https://github.com/mdbudde/mcw_Preclinical_MRIsequences
+  reachability: public
+  notes: Public index and GitHub Discussion
+- role: forum_topic
+  url: https://pci-community.com/t/115
+  reachability: login_gated
+  notes: PCI-Community thread referencing OSF rFOV_DWIEpi.
 contact_ids:
-  - matt-budde
+- matt-budde
 family_id: mcw-diffusion-wave
-last_verified: "2026-12-02"
+last_verified: '2026-12-02'

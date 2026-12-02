@@ -1,0 +1,53 @@
+id: pitt-spic3d-exvivo-cat-spinal-cord-117t-protocol
+title: SpIC3D Ex Vivo Ultra-High-Resolution Cat Spinal Cord MRI Protocol (11.7 T Bruker AV3 HD)
+categories:
+- protocol
+summary: University of Pittsburgh protocols.io SOP detailing ex vivo tissue preparation and ultra-high-resolution
+  structural MRI of cat spinal cord on an 11.7 T Bruker AVANCE AV3 HD MicroImaging system supporting the
+  SpIC3D workflow.
+research_group_ids:
+- pitt-neuroimaging
+modalities:
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+- rare_tse
+species_anatomy:
+- spinal_cord
+- ex_vivo_tissue
+tags:
+- parameter_specification
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Acquired on 11.7 T Bruker AVANCE AV3 HD MicroImaging system.
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+  hardware_notes: 11.7 T Bruker AVANCE AV3 HD MicroImaging system.
+access:
+  mode: open_download
+  instructions: Access full protocol on protocols.io (DOI 10.17504/protocols.io.dm6gp3d68vzp/v1).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: protocol_page
+  url: https://www.protocols.io/view/ultra-high-resolution-imaging-of-the-cat-spinal-co-dm6gp3d68vzp/v1
+  reachability: public
+  notes: Published 2023-09-28, CC-BY-4.0.
+last_verified: '2026-12-02'
+short_name: SpIC3D 11.7 T Spinal Cord
+included_methods:
+- Ex vivo cat spinal cord preparation and 11.7 T microimaging acquisition
+citations:
+- bibkey: liang2023ultra
+  role: primary_method
+- bibkey: liang2025spic3d
+  role: application

@@ -1,0 +1,58 @@
+id: bham-spant
+title: spant (CRAN R Package for MRS Analysis with Native ParaVision Reader)
+categories:
+- software
+summary: GPL-3.0 CRAN R package for reading, visualizing, simulating, and quantifying MR spectroscopy
+  data using ABfit and TARQUIN-style modeling, featuring a native Bruker ParaVision raw reader (mrs_read_paravis.R).
+research_group_ids:
+- bham-wilson-spant
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- analysis
+- converter_reader
+- simulator
+- r_lang
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/martin3141/spant.
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+  notes: 'Upstream license: GPL-3.0'
+distributions:
+- role: source_repo
+  url: https://github.com/martin3141/spant
+  reachability: public
+- role: package_registry
+  url: https://cran.r-project.org/package=spant
+  reachability: public
+last_verified: '2026-12-02'
+short_name: spant
+usage_notes: Dedicated R/mrs_read_paravis.R module parsing Bruker method headers (PVM_NRepetitions, PVM_NAverages,
+  PVM_DigNp, PVM_DigSw) and binary FIDs; CRAN v4.5.0.
+citations:
+- bibkey: wilson2021spant
+  role: primary_method
+- bibkey: wilson2017spant
+  role: primary_method

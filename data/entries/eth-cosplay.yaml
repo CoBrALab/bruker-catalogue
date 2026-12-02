@@ -1,0 +1,55 @@
+id: eth-cosplay
+title: COSplay (Contrast Optimized Stimulation Player for Preclinical fMRI Triggers)
+categories:
+- software
+summary: GPL-3.0 Python and MicroPython software package (with companion open hardware schematic) for
+  delivering scanner-synchronized stimulus trains in preclinical rodent stimulus-evoked Bruker fMRI experiments.
+research_group_ids:
+- eth-samri
+modalities:
+- fmri_functional
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- physio_monitoring
+- trigger_rig
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: hardware_independent
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/IBT-FMI/COSplay.
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+  notes: 'Upstream license: GPL-3.0'
+distributions:
+- role: source_repo
+  url: https://github.com/IBT-FMI/COSplay
+  reachability: public
+- role: archive
+  url: https://zenodo.org/records/3338391
+  reachability: public
+last_verified: '2026-12-02'
+short_name: COSplay
+usage_notes: Developed as part of the ETH IBT-FMI Bruker preclinical fMRI ecosystem alongside SAMRI to
+  coordinate TTL-triggered optogenetic and sensory stimulation with ParaVision EPI scans.
+citations:
+- bibkey: aymanns2019cosplay
+  role: primary_method
+relations:
+- target_id: eth-samri
+  type: calibrates_for
+  notes: Scanner-synchronized stimulus controller designed alongside SAMRI.

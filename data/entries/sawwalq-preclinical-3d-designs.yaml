@@ -1,0 +1,49 @@
+id: sawwalq-preclinical-3d-designs
+title: Preclinical-3D-Designs (Bruker 2x2 Rat Coil Mockup Sled, Stereotaxic Bed, Phantom Holders & Isoflurane
+  Connectors)
+categories:
+- hardware_cad
+summary: Nineteen MIT-licensed 3D-printable STL designs including a 2x2 rat surface-coil mockup sled (5
+  mm offset), modified mouse stereotaxic bed, extended sled, isoflurane tubing connectors, nosecones,
+  and MRI specimen/phantom container holders.
+research_group_ids:
+- independent-contributors
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+- rat_body_holder
+- phantom_calibration
+tags:
+- cad_model
+- rf_coil
+- animal_holder
+- qc
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Physical CAD/hardware model independent of ParaVision software version.
+field_strength:
+  status: unspecified
+  hardware_notes: unspecified (preclinical Bruker MRI 2x2 rat surface array coil and phantom holders)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://github.com/sawwalq/Preclinical-3D-Designs.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/sawwalq/Preclinical-3D-Designs
+  reachability: public
+last_verified: '2026-12-02'
+usage_notes: MIT-licensed GitHub STL collection from the author of the catalogued Bruker-MRI-Brain-Holder
+  and Bruker-MRI-Surface-Coil-Holder repositories, adding Bruker 2x2 rat coil sled and MRI phantom holder
+  STLs.

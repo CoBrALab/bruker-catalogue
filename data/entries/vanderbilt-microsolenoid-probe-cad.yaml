@@ -1,0 +1,70 @@
+id: vanderbilt-microsolenoid-probe-cad
+title: Vanderbilt VUIIS 15.2 T Horizontal-Bore MR Microscopy Micro-Solenoid Probe CAD and Optimizer
+categories:
+- hardware_cad
+- software
+- protocol
+summary: Six SolidWorks (.SLDPRT) probe housing, Fomblin sample well, PCB, circuit holder, and tuning
+  cover models paired with a MATLAB micro-solenoid geometry optimization package for 15 µm isotropic MR
+  microscopy on a 15.2 T Bruker Avance III scanner.
+research_group_ids:
+- remmi-vanderbilt
+modalities:
+- general_multi_modality
+- structural_anatomical
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+species_anatomy:
+- whole_body_preclinical
+- ex_vivo_tissue
+- phantom_calibration
+tags:
+- cad_model
+- rf_coil
+- animal_holder
+- parameter_specification
+- matlab
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 15.2
+  hardware_notes: 15.2 T (Bruker Avance III 15.2 T horizontal bore, 110 mm bore, 60 mm ID triaxial gradients)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://github.com/BibekDhakal977/microSolenoidGeometryOptimizer.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/BibekDhakal977/microSolenoidGeometryOptimizer
+  reachability: public
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12658110/
+  reachability: public
+- role: publication_landing
+  url: https://doi.org/10.1038/s44303-025-00129-4
+  reachability: public
+  notes: npj Imaging (2025), PMC12658110.
+last_verified: '2026-12-02'
+citations:
+- bibkey: dhakal2025practical
+  role: primary_method
+usage_notes: Peer-reviewed npj Imaging open-source RF micro-coil CAD and optimizer validated on a 15.2
+  T Bruker Avance III ParaVision 6.0.1 horizontal-bore scanner.
+included_methods:
+- Micro-solenoid probe optimization & SolidWorks CAD
+- B1 RF field mapping
+- 15.2 T horizontal-bore MR microscopy FLASH protocol

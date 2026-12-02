@@ -1,0 +1,49 @@
+id: pci-durable-mouse-head-phantom
+title: Durable Fixed Mouse Head Phantom Preparation Protocol (PCI-Community)
+short_name: Durable Mouse Head Phantom
+categories:
+- protocol
+- hardware_cad
+summary: Complete perfusion-fixation and Fomblin-embedding protocol shared on PCI-Community (and referenced
+  by Bruker applications staff) for fabricating a long-lived fixed mouse head phantom used for scanner
+  hardware QA, protocol validation, and MR microscopy.
+research_group_ids:
+- independent-contributors
+modalities:
+- structural_anatomical
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- mouse_head_cranium
+- ex_vivo_tissue
+- phantom_calibration
+tags:
+- qc
+- parameter_specification
+paravision_support:
+- generation: hardware_independent
+  status: tested
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: 'Sign in to Bruker PCI-Community to read the complete inline sample-preparation protocol
+    in topic #157.'
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: NONE
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/157
+  reachability: login_gated
+  notes: PCI-Community protocol shared by Jan Klohs.
+last_verified: '2026-12-02'

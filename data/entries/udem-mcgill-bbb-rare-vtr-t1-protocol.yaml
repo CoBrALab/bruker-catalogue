@@ -1,0 +1,51 @@
+id: udem-mcgill-bbb-rare-vtr-t1-protocol
+title: In Vivo T1 Mapping of Mouse Blood-Brain Barrier Leakage Using Gd-Enhanced RARE-VTR (7 T PharmaScan)
+categories:
+- protocol
+summary: Ten-section protocols.io SOP for in vivo mouse blood-brain barrier permeability mapping via pre-
+  and post-gadolinium RARE-VTR T1 relaxometry on a 7 T Bruker PharmaScan, including tail-vein cannulation,
+  Bruker2Nifti conversion, and DiPy/MATLAB fitting.
+research_group_ids:
+- mcgill-mni
+modalities:
+- t1_t2_relaxometry
+- dce_dsc_contrast
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+species_anatomy:
+- mouse_brain
+tags:
+- parameter_specification
+- analysis
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Uses Bruker PharmaScan 7 T RARE-VTR T1 mapping and Bruker2Nifti export.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: Bruker PharmaScan 7 T preclinical MRI system with mouse brain RF coil.
+access:
+  mode: open_download
+  instructions: Access full v2 protocol on protocols.io (DOI 10.17504/protocols.io.bp2l6j5nkvqe/v2).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: protocol_page
+  url: https://www.protocols.io/view/in-vivo-t1-mapping-of-blood-brain-barrier-leakage-bp2l6j5nkvqe/v2
+  reachability: public
+  notes: Version 2 (2026), 10 sections, CC-BY-4.0.
+last_verified: '2026-12-02'
+short_name: BBB RARE-VTR T1 Mapping
+included_methods:
+- Pre- and post-Gd RARE-VTR T1 mapping
+citations:
+- bibkey: grouza2026vivo
+  role: primary_method

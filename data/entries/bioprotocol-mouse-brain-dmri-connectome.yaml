@@ -1,0 +1,53 @@
+id: bioprotocol-mouse-brain-dmri-connectome
+title: Macroscopic Structural & Connectome Mapping of Mouse Brain via Diffusion MRI (Bio-protocol 2021,
+  7 T)
+categories:
+- protocol
+summary: Open-access Bio-protocol step-by-step SOP for mouse brain diffusion MRI and macroscopic structural
+  connectome mapping on a 7 T horizontal Bruker BioSpec with 4-channel CryoProbe and 72 mm Tx volume coil
+  using Bruker Localizer, MapShim, and DW-EPI.
+research_group_ids:
+- nyu-cbi
+modalities:
+- diffusion
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- mouse_brain
+- ex_vivo_tissue
+tags:
+- parameter_specification
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Uses Bruker ParaVision Localizer, MapShim, and DW-EPI diffusion imaging setup.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T horizontal Bruker BioSpec, 72 mm volume Tx coil, 4-channel receive-only CryoProbe.
+access:
+  mode: open_download
+  instructions: Read open-access protocol directly via DOI 10.21769/bioprotoc.4221 (PMC8635841).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: publication_landing
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8635841/
+  reachability: public
+  notes: Open-access PubMed Central full-text protocol (Bio-protocol WAF blocks automated bots).
+last_verified: '2026-12-02'
+short_name: Mouse dMRI Connectome Protocol
+included_methods:
+- Bruker Localizer & MapShim
+- Multi-direction DW-EPI connectome acquisition
+citations:
+- bibkey: arefin2021macroscopi
+  role: primary_method

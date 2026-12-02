@@ -1,0 +1,58 @@
+id: nyu-rodent-mri-conditioning-platform
+title: NYU Modular 3D-Printed Rodent Conditioning Platform for Awake and Anesthetized Preclinical MRI
+categories:
+- hardware_cad
+summary: Forty-two 3D-printable STL files and assembly manual for a modular mouse and rat MRI conditioning
+  bed with jointed base rails, preamp extension, cable holders, head-fixation clamps, restrainers, and
+  visual/olfactory stimulus mounts.
+research_group_ids:
+- nyu-cbi
+modalities:
+- fmri_functional
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- mouse_head_cranium
+- rat_body_holder
+tags:
+- cad_model
+- animal_holder
+- trigger_rig
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - '6.1'
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T (Bruker 7 T small-animal scanner; also includes Siemens Inveon PET/CT transfer sled)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://github.com/omidyaghmazadeh/3D_Print_Designs.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/omidyaghmazadeh/3D_Print_Designs
+  reachability: public
+- role: source_repo
+  url: https://github.com/omidyaghmazadeh/3D_Print_Designs/tree/main/3D_Print_Platform_for_In_Vivo_MRI_in_Mice_and_Rats
+  reachability: public
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11095950/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: benyouss2024open
+  role: primary_method
+usage_notes: Peer-reviewed Lab Animal open-source hardware suite validated on a 7 T Bruker ParaVision
+  6.1 scanner with 42 publicly downloadable STL files on GitHub.

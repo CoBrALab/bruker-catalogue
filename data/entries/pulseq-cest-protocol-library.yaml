@@ -1,0 +1,76 @@
+id: pulseq-cest-protocol-library
+title: Pulseq-CEST Standardized Open-Source CEST Protocol Library (7 T & 9.4 T Preclinical + 3 T)
+categories:
+- protocol
+- framework_template
+summary: Community-curated library of standardized, vendor-independent Pulseq-CEST .seq saturation preparation
+  protocols—including 7 T and 9.4 T preclinical brain/tumor APTw, DGE, GluCEST, MultiPool, WASABI B0/B1,
+  and CEST-MRF protocols—executable on Bruker scanners via the Pulseq Bruker interpreter.
+research_group_ids:
+- mpibc-tuebingen-cest
+modalities:
+- cest
+- magnetization_transfer
+- mrf_fingerprinting
+- b0_b1_calibration
+platforms:
+- pulseq_hardware_independent
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- pulseq_arbitrary
+species_anatomy:
+- rodent_brain
+- tumor_oncology
+- phantom_calibration
+- human_reference
+tags:
+- pulseq
+- waveform_design
+- matlab
+- python
+- simulator
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Open .seq CEST preparation protocols run on Bruker scanners via pulseq/bruker_interpreter or
+    cdhakan/pulseq_bruker_cest.
+field_strength:
+  status: verified
+  values_tesla:
+  - 3.0
+  - 7.0
+  - 9.4
+  hardware_notes: Includes dedicated 7 T and 9.4 T preclinical protocols (e.g., MultiPool_9p4T_001, DGE_7T_001,
+    Glu_7T_001, WASABI_7T_001) alongside 3 T clinical protocols.
+access:
+  mode: open_download
+  instructions: Download .seq files and MATLAB/Python generation scripts from kherz/pulseq-cest-library
+    on GitHub; optional phantom reference DICOM data available on Zenodo record 15053086.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+  notes: No LICENSE file in kherz/pulseq-cest-library; companion kherz/pulseq-cest repo is MIT and companion
+    Zenodo phantom dataset 15053086 is CC-BY-4.0.
+distributions:
+- role: source_repo
+  url: https://github.com/kherz/pulseq-cest-library
+  reachability: public
+  notes: Contains seq-library/, sim-library/, and eval-examples/.
+- role: zenodo_record
+  url: https://zenodo.org/records/15053086
+  reachability: public
+  notes: MAGMA 2025 Pulseq-CEST hybrid GRE WASABI and APTw phantom validation datasets (CC-BY-4.0).
+last_verified: '2026-12-02'
+short_name: Pulseq-CEST Library
+included_methods:
+- MultiPool_9p4T_001_multiB1sat_34Gauss_DC50_3p4s_brain
+- DGE_7T_001_1uT_32SincGauss_DC66_2375ms_braintumor
+- Glu_7T_001_3uT_8Hannning_DC99_800ms
+- WASABI_7T_001 / WASABI_3T_001 B0/B1 mapping
+- APTw, MRF_CEST, and MRF_MT schedules
+citations:
+- bibkey: herz2021pulseq
+  role: primary_method

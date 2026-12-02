@@ -1,0 +1,73 @@
+id: cebsit-heap-metric
+title: HEAP-METRIC Phase-Contrast CSF Flow MRI (pcHeapMetric)
+short_name: pcHeapMetric
+categories:
+- pulse_sequence
+- software
+- reference_dataset
+summary: Generalized Hadamard-encoded 18-band excitation phase-contrast MRI binary method (pcHeapMetric)
+  for Bruker ParaVision 6.0.1, distributed with RF excitation waveforms, installation and reconstruction
+  manuals, reconstruction tools, and an example mouse brain raw dataset.
+research_group_ids:
+- cebsit-liang-lab
+included_methods:
+- pcHeapMetric
+modalities:
+- ssfp_cardiac_motion
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+species_anatomy:
+- mouse_brain
+tags:
+- reconstruction
+- rf_shape_library
+- validation_fixture
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Ships PulseSequence/pcHeapMetric_6.0.1.PvUserBinMethod and 18 multi-band Hadamard RF excitation
+    waveforms (MB18x2RF01.exc to MB18x2RF18.exc).
+field_strength:
+  status: unspecified
+  hardware_notes: Designed for high-field preclinical mouse brain low-velocity CSF flow phase-contrast
+    MRI (Li et al., MRM 2022).
+access:
+  mode: open_download
+  instructions: Download pcHeapMetric_6.0.1.PvUserBinMethod, 18 Hadamard RF shape files, manuals, reconstruction
+    tools, and example raw Bruker data directly from ZhifengLiangLab/HEAP-METRIC on GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: bruker_pci
+  notes: No LICENSE file is present in the repository. Distributes a pre-compiled ParaVision 6.0.1 .PvUserBinMethod
+    binary directly on GitHub.
+install_notes: '1. Follow ''Pulse Sequence pcHeapMetric Installation Manual.pdf'' to import PulseSequence/pcHeapMetric_6.0.1.PvUserBinMethod
+  into ParaVision 6.0.1.
+
+  2. Copy the 18 multi-band RF shape files (MB18x2RF*.exc) into the ParaVision RF wave directory.
+
+  3. Use the tools in ReconTools/ per ''Reconstruction Tools Manual.pdf'' to decode Hadamard bands and
+  compute velocity maps.'
+known_upstream_caveats:
+- No LICENSE file is present in the repository.
+- Ships a compiled ParaVision 6.0.1 .PvUserBinMethod binary only; method source code is not included.
+- Bundled reconstruction package uses a compiled Windows executable rather than open-source scripts.
+distributions:
+- role: binary_download
+  url: https://github.com/ZhifengLiangLab/HEAP-METRIC
+  reachability: public
+  notes: Public GitHub repository (pushed 2022-08-15) with PV6.0.1 binary method, 18 RF shapes, PDF manuals,
+    reconstruction tools, and example Bruker raw scan.
+citations:
+- bibkey: li2022whole
+  role: primary_method
+last_verified: '2026-12-02'

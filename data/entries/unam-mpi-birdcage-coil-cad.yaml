@@ -1,0 +1,56 @@
+id: unam-mpi-birdcage-coil-cad
+title: UNAM / MPI-IS Preclinical Birdcage RF Volume Coil CAD Models (4 T, 7 T, and 15.2 T)
+categories:
+- hardware_cad
+summary: Five CC-BY-4.0 STL CAD files (birdcage assembly, coil support, external shield base, and coil
+  caps) plus bill of materials for custom high- and ultra-high-field preclinical birdcage volume coils
+  validated against Bruker 7 T and 15.2 T birdcage coils.
+research_group_ids:
+- unam-mpi-coils
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- cad_model
+- rf_coil
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Physical CAD/hardware model independent of ParaVision software version.
+field_strength:
+  status: verified
+  values_tesla:
+  - 4.0
+  - 7.0
+  - 15.2
+  hardware_notes: 4 T, 7 T, and 15.2 T (validated on Bruker BioSpin 7 T/30 cm and 15.2 T/11 cm scanners)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://zenodo.org/records/14963089.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://zenodo.org/records/14963089
+  reachability: public
+- role: publication
+  url: https://doi.org/10.5281/zenodo.14963089
+  reachability: public
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12857266/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: villarreal2026method
+  role: primary_method
+usage_notes: Peer-reviewed HardwareX Zenodo STL release experimentally validated on Bruker BioSpin 7 T/30
+  cm and 15.2 T/11 cm preclinical scanners.

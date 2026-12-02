@@ -1,0 +1,59 @@
+id: ucb-vandsburger-cardiac-cest-sample
+title: Preclinical Cardiac Radial FLASH CEST-MRI Sample Raw Bruker Dataset (cestsegCSUTE Validation Data)
+categories:
+- reference_dataset
+summary: CC-BY-4.0 single-session raw Bruker ParaVision sample dataset (1.13 GB) containing five radial
+  FLASH cardiac CEST acquisitions (ECG-gated at 1.1 uT and ungated at 1.1, 1.8, 2.4, and 3.1 uT) published
+  explicitly to test and reproduce the cestsegCSUTE_scripts reconstruction pipeline.
+research_group_ids:
+- uc-berkeley-vandsburger
+modalities:
+- cest
+- ssfp_cardiac_motion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- validation_fixture
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7.0 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://figshare.com/articles/dataset/Sample_dataset_associated_with_the_manuscript_Ungated_plug-and-play_preclinical_cardiac_CEST-MRI_using_radial_FLASH_with_segmented_saturation_/26112346.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://figshare.com/articles/dataset/Sample_dataset_associated_with_the_manuscript_Ungated_plug-and-play_preclinical_cardiac_CEST-MRI_using_radial_FLASH_with_segmented_saturation_/26112346
+  reachability: public
+- role: publication
+  url: https://doi.org/10.6084/m9.figshare.26112346.v1
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: weigandwhittier2025cardiaccest
+  role: primary_method
+- bibkey: weigandwhittie2024sample
+  role: dataset
+usage_notes: Single-session 5-scan software tutorial and validation dataset (not a multi-animal biological
+  cohort) linked directly from vandsburger-cestsegcsute-scripts and Pre-CAT for validating BART radial
+  CEST reconstruction from raw Bruker study folders.
+relations:
+- target_id: vandsburger-cardiac-cest
+  type: validates
+  notes: 7 T PV6.0.1 validation dataset for cestsegCSUTE cardiac CEST.

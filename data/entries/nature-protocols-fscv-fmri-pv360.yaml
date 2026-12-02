@@ -1,0 +1,68 @@
+id: nature-protocols-fscv-fmri-pv360
+title: Simultaneous Fast-Scan Cyclic Voltammetry & BOLD fMRI Protocol (Nature Protocols 2026, 9.4 T PV360)
+categories:
+- protocol
+- software
+summary: UNC Chapel Hill Nature Protocols workflow for synchronized fast-scan cyclic voltammetry and GE-EPI
+  BOLD fMRI on a 9.4 T Bruker BioSpec controlled via ParaVision 360 with an implant-compatible open-loop
+  surface coil, paired with Jupyter analysis notebooks on GitHub.
+research_group_ids:
+- unc-camri-brkraw
+modalities:
+- fmri_functional
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+- rare_tse
+species_anatomy:
+- rat_brain
+- rodent_brain
+tags:
+- parameter_specification
+- analysis
+- python
+- physio_monitoring
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+  notes: Verified on 9.4 T Bruker BioSpec running ParaVision 360.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T Bruker BioSpec with open-loop surface coil compatible with carbon-fiber microelectrode
+    implants.
+access:
+  mode: open_download
+  instructions: Access Nature Protocols paper via DOI 10.1038/s41596-025-01250-9 (PMC13317387) and analysis
+    notebooks from waltonlr/FSCV-fMRI_analysis_stats on GitHub.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: GitHub repo waltonlr/FSCV-fMRI_analysis_stats has no LICENSE file.
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.1038/s41596-025-01250-9
+  reachability: public
+  notes: Nature Protocols (2026), PMC13317387.
+- role: source_repo
+  url: https://github.com/waltonlr/FSCV-fMRI_analysis_stats
+  reachability: public
+  notes: Companion phantom fieldmap and BOLD-FSCV correlation Jupyter notebooks.
+last_verified: '2026-12-02'
+short_name: FSCV-fMRI Protocol (PV360)
+included_methods:
+- FSCV-MRI trigger synchronization
+- GE-EPI BOLD fMRI
+- RARE anatomical
+- Phantom fieldmap & GLM correlation notebooks
+citations:
+- bibkey: shnitko2026measuremen
+  role: primary_method

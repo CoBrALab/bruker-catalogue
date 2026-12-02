@@ -1,0 +1,55 @@
+id: dmrai-dmipy-design-sim
+title: dmipy-design & dmipy-sim (Hardware-Constrained Diffusion Waveform Optimizer & JAX Simulator with
+  Bruker Presets)
+categories:
+- framework_template
+- software
+summary: 'Python/JAX diffusion-MRI gradient-waveform optimization (NOW: LTE/PTE/STE/OGSE/PGSTE with SAFE
+  PNS checks) and GPU Monte-Carlo replay simulation suite. Includes cited preclinical Bruker hardware
+  constraint presets (preclinical_bruker, bruker_bga_s, micro_insert, extreme_insert) and bidirectional
+  Pulseq (.seq) export/import.'
+research_group_ids:
+- dmrai-lab
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+readouts:
+- pulseq_arbitrary
+tags:
+- python
+- pulseq
+- waveform_design
+- simulator
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: dmipy-replay defines Bruker preclinical gradient presets (preclinical_bruker, bruker_bga_s, micro_insert,
+    extreme_insert) and exports hardware-verified Pulseq .seq files via design_to_pulseq / to_pulseq.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone dmrai-lab/dmipy-design and dmrai-lab/dmipy-sim from GitHub and install with pip
+    install -e '.[pulseq]' (AGPL-3.0 open-source or commercial dual license).
+  delivery_method: public_repo
+licensing:
+  code_license: AGPL-3.0-only
+  sequence_terms: open_source
+  notes: 'Dual-licensed: AGPL-3.0-only for open-source use or commercial license (verified in pyproject.toml).'
+distributions:
+- role: source_repo
+  url: https://github.com/dmrai-lab/dmipy-design
+  reachability: public
+  notes: Gradient-waveform optimizer and Pulseq exporter.
+- role: companion_simulator
+  url: https://github.com/dmrai-lab/dmipy-sim
+  reachability: public
+  notes: JAX GPU Monte-Carlo forward simulator with Pulseq interop.
+- role: hardware_presets
+  url: https://github.com/dmrai-lab/dmipy-replay
+  reachability: public
+  notes: Scanner limit presets including preclinical_bruker, bruker_bga_s, micro_insert, extreme_insert.
+last_verified: '2026-12-02'
+short_name: dmipy-design / dmipy-sim

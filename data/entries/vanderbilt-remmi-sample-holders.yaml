@@ -1,0 +1,53 @@
+id: vanderbilt-remmi-sample-holders
+title: Vanderbilt REMMI Multi-Brain Ex Vivo Mouse Sample Holders (20 mm to 40 mm Volume Coils)
+categories:
+- hardware_cad
+summary: Eighty-six SolidWorks (.SLDPRT) and STL files plus an illustrated assembly manual for sealed
+  Fomblin-compatible 1-, 4-, and 6-mouse-brain ex vivo holders sized to 20, 25, 35, 38, and 40 mm inner-diameter
+  preclinical volume coils.
+research_group_ids:
+- remmi-vanderbilt
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- mouse_head_cranium
+- rat_body_holder
+- ex_vivo_tissue
+tags:
+- cad_model
+- rf_coil
+- animal_holder
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Physical CAD/hardware model independent of ParaVision software version.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  - 15.2
+  hardware_notes: 7 T to 15.2 T (preclinical 20, 25, 35, 38, and 40 mm ID volume RF coils)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://github.com/remmi-toolbox/sample-holders.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/remmi-toolbox/sample-holders
+  reachability: public
+- role: source_repo
+  url: https://github.com/remmi-toolbox/documentation
+  reachability: public
+last_verified: '2026-12-02'
+usage_notes: Public hardware companion repository of the catalogued Vanderbilt REMMI Bruker preclinical
+  MRI suite, matching standard Bruker volume coil inner diameters.

@@ -1,0 +1,68 @@
+id: cfmm-awake-marmoset-task-rf-coil
+title: CFMM Awake Marmoset Task-Based fMRI 8-Channel RF Coil, Restraint, and Anesthesia Mask CAD
+categories:
+- hardware_cad
+- protocol
+- software
+summary: CC0-licensed CAD archive (CAD.zip) and coil performance benchmarks for an 8-channel receive RF
+  coil and unobstructed visual/auditory restraint system for task-based awake marmoset fMRI, paired with
+  MarmosetAnesthesiaMask.IGS on Zenodo (8045220) and STAR Protocols.
+research_group_ids:
+- cfmm-western
+modalities:
+- fmri_functional
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- non_human_primate_lemur
+tags:
+- cad_model
+- rf_coil
+- animal_holder
+- parameter_specification
+- analysis
+paravision_support:
+- generation: pv7
+  status: tested
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T (Bruker BioSpec Avance III HD console, 31 cm bore, 15 cm gradient insert)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://osf.io/vtqep/.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC0-1.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://osf.io/vtqep/
+  reachability: public
+- role: archive
+  url: https://doi.org/10.17605/OSF.IO/VTQEP
+  reachability: public
+- role: archive
+  url: https://zenodo.org/records/8045220
+  reachability: public
+- role: publication
+  url: https://doi.org/10.1016/j.xpro.2023.102586
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: gilbert2023radiofrequ
+  role: primary_method
+- bibkey: zanini2023vivo
+  role: primary_method
+usage_notes: Public OSF and Zenodo CAD releases for an RF coil and awake marmoset holder validated on
+  a 9.4 T Bruker BioSpec Avance III HD console running ParaVision 7.
+included_methods:
+- Awake habituation & restraint
+- MAPSHIM
+- 8-channel GE-EPI task fMRI
+- Preprocessing/ANOVA scripts & anesthesia mask CAD

@@ -1,0 +1,72 @@
+id: unc-camri-sordino
+title: SORDINO (Silent Zero-TE fMRI Sequence for Awake Behaving Mice)
+short_name: SORDINO
+categories:
+- pulse_sequence
+summary: Silent, susceptibility-artifact-resistant zero-echo-time fMRI user method developed at UNC CAMRI
+  for awake, behaving mouse functional imaging on Bruker ParaVision 360 v3.1 to v3.6.
+research_group_ids:
+- unc-camri-brkraw
+included_methods:
+- SORDINO
+modalities:
+- ute_zte_short_t2
+- fmri_functional
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- ute_radial
+species_anatomy:
+- mouse_brain
+tags:
+- motion_correction
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.1
+  - pv360.3.2
+  - pv360.3.3
+  - pv360.3.5
+  - pv360.3.6
+  notes: Official CAMRI request portal states SORDINO is tested exclusively on and available only for
+    ParaVision 360 versions 3.1 through 3.6.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: Demonstrated at 9.4 T for awake behaving mouse fMRI in MacKinnon et al. (Nature Neuroscience
+    2026).
+access:
+  mode: request_access
+  instructions: Submit the official SORDINO MRI Sequence Request web form at camri.org/sordino/ for individual
+    approval and delivery. Direct download links are not permitted under Bruker distribution rules.
+  request_channels:
+  - web_form
+  delivery_method: email_archive
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+  notes: User-modified Bruker ParaVision method distributed individually upon request form approval; supplied
+    as-is without Bruker warranty.
+usage_notes: Eliminates EPI acoustic noise and susceptibility dropout for awake mouse functional MRI.
+  Companion open preprocessing pipeline (SORDINOPrep) and datasets are published separately by the authors.
+known_upstream_caveats:
+- Available strictly for ParaVision 360 versions 3.1 to 3.6; older ParaVision 6 or 7 consoles are not
+  supported.
+- Requires individual web-form approval and site safety verification before scanner use.
+distributions:
+- role: request_form
+  url: https://camri.org/sordino/
+  reachability: public
+  notes: Official UNC CAMRI SORDINO sequence compatibility notice and request web form.
+relations:
+- target_id: umn-cmrr-swift-bruker
+  type: alternative_to
+  notes: Alternative quiet zero-echo-time fMRI sequence for preclinical Bruker ParaVision 360 scanners.
+citations:
+- bibkey: mackinnon2026sordino
+  role: primary_method
+last_verified: '2026-12-02'

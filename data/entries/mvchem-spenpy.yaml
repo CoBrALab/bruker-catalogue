@@ -1,0 +1,43 @@
+id: mvchem-spenpy
+title: SPENPy (PyTorch Differentiable SPEN180 & xSPEN Simulator and Recon with Bruker ParaVision I/O)
+categories:
+- framework_template
+- software
+summary: PyTorch framework for complex-valued forward simulation, differentiable modeling, and reconstruction
+  of Spatiotemporally Encoded MRI (SPEN180, cross-term xSPEN, and Hybrid SPEN-Diff2). Natively extracts
+  SPEN acquisition parameters and raw data from Bruker ParaVision directories via spenpy/io/bruker.py.
+research_group_ids:
+- independent-contributors
+modalities:
+- general_multi_modality
+- diffusion
+platforms:
+- bruker_paravision
+- siemens_reference
+readouts:
+- spen_raser
+tags:
+- python
+- simulator
+- reconstruction
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: spenpy/io/bruker.py reads ParaVision Method, NSegments, PVM_Matrix, and PVM_Fov to instantiate
+    SPEN180Protocol simulations and reconstructions.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone MVChem/spenpy from GitHub and install with pip install -e '.[io,recon]'.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+  notes: MIT license verified in pyproject.toml and LICENSE.
+distributions:
+- role: source_repo
+  url: https://github.com/MVChem/spenpy
+  reachability: public
+last_verified: '2026-12-02'
+short_name: SPENPy

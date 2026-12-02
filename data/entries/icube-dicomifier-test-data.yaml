@@ -1,0 +1,60 @@
+id: icube-dicomifier-test-data
+title: Dicomifier Bruker ParaVision Validation Test Data (fli-iam/dicomifier-data)
+categories:
+- reference_dataset
+summary: Official converter validation archive (480 MB on GitHub plus active ICube Nextcloud mirror) created
+  to test Dicomifier Bruker-to-DICOM and NIfTI conversions. Includes native Bruker ParaVision 5.1 (4.7
+  T orientation test scans) and ParaVision 6.0.1 (7 T noodle phantom) study directories.
+research_group_ids:
+- strasbourg-icube
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+- qc
+paravision_support:
+- generation: pv5
+  status: tested
+  versions:
+  - '5.1'
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 4.7
+  - 7.0
+  hardware_notes: 4.7 T, 7.0 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://github.com/fli-iam/dicomifier-data.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: 'Verified against upstream repository/archive: no explicit LICENSE file present.'
+distributions:
+- role: source_repo
+  url: https://github.com/fli-iam/dicomifier-data
+  reachability: public
+- role: documentation
+  url: https://iris.icube.unistra.fr/nextcloud/s/i3qr65kmB5zEZMZ
+  reachability: public
+last_verified: '2026-12-02'
+usage_notes: Converter validation fixture repository specifically built to test orientation, metadata,
+  and DICOM/NIfTI conversion fidelity in Dicomifier using orientation test scans (test_irm) and a physical
+  phantom (fantome-nouille).
+relations:
+- target_id: icube-dicomifier
+  type: validates
+  notes: Official PV5.1/PV6.0.1 validation corpus for dicomifier.

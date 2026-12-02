@@ -1,0 +1,56 @@
+id: mcgill-exvivo-brain-holder-pipeline
+title: McGill MNI Ex Vivo Container- and Brain-Specific 3D-Printed Holder OpenSCAD Files and Pipeline
+categories:
+- hardware_cad
+- software
+summary: Sixty-one OpenSCAD (.scad) and STL CAD files (including BrukerContainerHolder_V8, extension arms,
+  and specimen molds for macaque, marmoset, and rat brains) plus a Python pipeline to generate custom
+  3D-printed ex vivo holders that control roll and optimize coil sensitivity.
+research_group_ids:
+- mcgill-mni
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- rat_body_holder
+- non_human_primate_lemur
+- ex_vivo_tissue
+tags:
+- cad_model
+- rf_coil
+- animal_holder
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Physical CAD/hardware model independent of ParaVision software version.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T (Bruker BioSpec 70/30 with BGA-12S gradient insert)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://github.com/AS-Lab/Boopathy-et-al-MRM-2026-Optimization-of-Ex-Vivo-MRI.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/AS-Lab/Boopathy-et-al-MRM-2026-Optimization-of-Ex-Vivo-MRI
+  reachability: public
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13746076/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: boopathyjegath2027optimizing
+  role: primary_method
+usage_notes: Peer-reviewed MRM hardware and software release explicitly designed and validated for a Bruker
+  7 T BioSpec 70/30 BGA-12S scanner.

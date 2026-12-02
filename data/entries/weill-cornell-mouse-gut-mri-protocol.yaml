@@ -1,0 +1,50 @@
+id: weill-cornell-mouse-gut-mri-protocol
+title: Dynamic Gut Peristalsis MRI Protocol in Mice Using Gd-Enhanced DietGel (7 T BioSpec 70/30)
+categories:
+- protocol
+summary: Weill Cornell Medicine protocols.io SOP for non-invasive upper gastrointestinal peristalsis imaging
+  in mice using oral Gd-DTPA DietGel contrast and dynamic FLASH acquisitions on a 7 T Bruker BioSpec 70/30.
+research_group_ids:
+- wcm-cancer-imaging
+modalities:
+- dce_dsc_contrast
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+species_anatomy:
+- liver_abdomen
+tags:
+- parameter_specification
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Tested on 7 T Bruker BioSpec 70/30 rodent MRI using FLASH sequences.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T Bruker BioSpec 70/30 rodent MRI system.
+access:
+  mode: open_download
+  instructions: Access full protocol on protocols.io (DOI 10.17504/protocols.io.x54v9pwd4g3e/v1).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: protocol_page
+  url: https://www.protocols.io/view/mri-imaging-of-the-gut-x54v9pwd4g3e/v1
+  reachability: public
+  notes: Published 2023-11-07, CC-BY-4.0.
+last_verified: '2026-12-02'
+short_name: Mouse Gut Peristalsis MRI
+included_methods:
+- Oral Gd-DTPA DietGel dosing
+- Dynamic FLASH gut peristalsis MRI
+citations:
+- bibkey: unda2023imaging
+  role: primary_method

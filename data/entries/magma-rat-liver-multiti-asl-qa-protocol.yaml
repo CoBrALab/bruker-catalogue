@@ -1,0 +1,57 @@
+id: magma-rat-liver-multiti-asl-qa-protocol
+title: Quality Assurance Protocol for Multi-TI FAIR ASL Perfusion Imaging in Rat Liver (MAGMA 2025, 9.4
+  T PV6.0.1)
+categories:
+- protocol
+summary: Open-access MAGMA quality assurance and reproducibility protocol for respiratory-triggered multi-TI
+  FAIR arterial spin labeling liver perfusion MRI on a 9.4 T Bruker BioSpec 94/20 running ParaVision 6.0.1
+  with an 86 mm rat whole-body coil.
+research_group_ids:
+- jena-reichenbach
+modalities:
+- perfusion_asl
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+- rare_tse
+species_anatomy:
+- liver_abdomen
+tags:
+- qc
+- parameter_specification
+- physio_monitoring
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Verified on 9.4 T Bruker BioSpec 94/20 (BGS-12 0.7 T/m gradient) running ParaVision 6.0.1.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T Bruker BioSpec 94/20, BGS-12 0.7 T/m gradient, 86 mm rat whole-body quadrature
+    coil.
+access:
+  mode: open_download
+  instructions: Read open-access protocol directly via DOI 10.1007/s10334-024-01223-1 (PMC12255561).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.1007/s10334-024-01223-1
+  reachability: public
+  notes: MAGMA (2025), CC-BY-4.0, PMC12255561.
+last_verified: '2026-12-02'
+short_name: Rat Liver Multi-TI ASL QA
+included_methods:
+- Respiratory stabilization & physiological QA
+- Multi-TI FAIR ASL rat liver perfusion protocol
+citations:
+- bibkey: zhao2025quality
+  role: primary_method

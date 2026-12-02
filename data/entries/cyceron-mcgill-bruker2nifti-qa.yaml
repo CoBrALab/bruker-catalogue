@@ -1,0 +1,46 @@
+id: cyceron-mcgill-bruker2nifti-qa
+title: bruker2nifti_qa (CYCERON Lego Phantom & McGill Orientation Bruker-to-NIfTI QA Dataset)
+categories:
+- reference_dataset
+summary: Dedicated raw Bruker ParaVision benchmark dataset containing CYCERON Lego phantom DWI and multi-echo
+  scans (CC-BY-4.0) plus McGill spatial-orientation validation scans (public domain). Widely used to validate
+  Bruker-to-NIfTI converters including bruker2nifti, Bru2Nii, and pvraw.
+research_group_ids:
+- cyceron-caen
+- douglas-cic
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+- qc
+paravision_support:
+- generation: unspecified
+  status: unknown
+field_strength:
+  status: unspecified
+  hardware_notes: unspecified
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://gitlab.com/naveau/bruker2nifti_qa.
+  delivery_method: public_repo
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://gitlab.com/naveau/bruker2nifti_qa
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: ferraris2017bruker2nif
+  role: primary_method
+usage_notes: Purpose-built physical phantom and orientation calibration benchmark created solely to test
+  Bruker ParaVision-to-NIfTI conversion accuracy and affine orientation matrices.

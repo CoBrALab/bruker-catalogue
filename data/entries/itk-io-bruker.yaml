@@ -1,0 +1,51 @@
+id: itk-io-bruker
+title: ITKIOBruker (ITK / SimpleITK / 3D Slicer Native Bruker 2dseq ImageIO)
+categories:
+- software
+summary: Official Insight Toolkit (ITK) C++ ImageIO module (itkBruker2dseqImageIO) that natively reads
+  Bruker ParaVision 2dseq image volumes and visu_pars headers across C++, Python (SimpleITK), ANTs, and
+  3D Slicer.
+research_group_ids:
+- itk-isc
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- converter_reader
+- cpp_c
+- python
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/InsightSoftwareConsortium/ITK/tree/main/Modules/IO/Bruker.
+  delivery_method: public_repo
+licensing:
+  code_license: Apache-2.0
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/InsightSoftwareConsortium/ITK/tree/main/Modules/IO/Bruker
+  reachability: public
+- role: source_repo
+  url: https://github.com/InsightSoftwareConsortium/ITK
+  reachability: public
+- role: documentation
+  url: http://hdl.handle.net/1926/1381
+  reachability: public
+last_verified: '2026-12-02'
+short_name: ITKIOBruker
+usage_notes: Core ITK factory ImageIO::Bruker2dseq under Modules/IO/Bruker/ supporting ParaVision 5 and
+  6 2dseq volumes directly in ITK-based applications and 3D Slicer.

@@ -1,0 +1,63 @@
+id: charite-2dg-cesl-rodent-brain-protocol
+title: 2-Deoxy-D-Glucose CESL MRI of the Rodent Brain (7 T BioSpec PV6.0.1)
+categories:
+- protocol
+summary: Peer-reviewed protocols.io step-by-step protocol for 2-deoxy-D-glucose chemical exchange-sensitive
+  spin-lock (CESL) MRI of cerebral glucose metabolism in rats on a 7 T Bruker BioSpec 70/20 USR running
+  ParaVision 6.0.1, paired with a Zenodo open dataset.
+research_group_ids:
+- charite-boehmsturm
+modalities:
+- cest
+- diffusion
+- perfusion_asl
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+- rare_tse
+species_anatomy:
+- rat_brain
+- rodent_brain
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Tested on Bruker BioSpec 70/20 USR with Avance III HD electronics running ParaVision 6.0.1.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T Bruker BioSpec 70/20 USR, 86 mm Tx volume coil + phased-array rat brain Rx surface
+    coil.
+access:
+  mode: open_download
+  instructions: Read or export PDF/XML protocol from protocols.io (DOI 10.17504/protocols.io.n92ldnoz8v5b/v1).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: protocol_page
+  url: https://www.protocols.io/view/2-deoxy-d-glucose-chemical-exchange-sensitive-spin-n92ldnoz8v5b/v1
+  reachability: public
+  notes: Peer-reviewed protocols.io entry (10 sections, CC-BY-4.0).
+- role: zenodo_record
+  url: https://zenodo.org/records/14526091
+  reachability: public
+  notes: Companion open dataset cited inside the protocol.
+last_verified: '2026-12-02'
+short_name: Charité 2-DG CESL Protocol
+included_methods:
+- CESL spin-lock EPI
+- RARE anatomical
+- FAIR perfusion
+- DWI
+citations:
+- bibkey: boehmsturm2025peer
+  role: primary_method

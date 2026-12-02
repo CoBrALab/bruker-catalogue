@@ -1,0 +1,56 @@
+id: star-protocols-exvivo-mouse-dmri-pv360
+title: Ex Vivo Mouse Brain Diffusion MRI & Tractography Protocol (STAR Protocols 2026, 9.4 T PV360)
+categories:
+- protocol
+summary: Open-access STAR Protocols step-by-step workflow for mouse brain fixation, storage, ex vivo 9.4
+  T Bruker BioSpec 94/20 scanning under ParaVision 360 (TurboRARE and DW-EPI), and diffusion tensor/tractography
+  analysis.
+research_group_ids:
+- independent-contributors
+modalities:
+- diffusion
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+- rare_tse
+species_anatomy:
+- mouse_brain
+- ex_vivo_tissue
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+  notes: Tested on Bruker BioSpec 94/20 running ParaVision 360.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T Bruker BioSpec 94/20 horizontal-bore scanner.
+access:
+  mode: open_download
+  instructions: Read open-access protocol directly via DOI 10.1016/j.xpro.2026.104667 (PMC13343143).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.1016/j.xpro.2026.104667
+  reachability: public
+  notes: STAR Protocols (2026), CC-BY-4.0, PMC13343143.
+last_verified: '2026-12-02'
+short_name: Ex Vivo Mouse dMRI (PV360)
+included_methods:
+- Ex vivo brain fixation/storage
+- TurboRARE anatomical
+- Multi-direction DW-EPI tractography
+citations:
+- bibkey: cottam2026protocol
+  role: primary_method

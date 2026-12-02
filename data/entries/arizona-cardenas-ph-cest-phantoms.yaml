@@ -1,0 +1,50 @@
+id: arizona-cardenas-ph-cest-phantoms
+title: University of Arizona Multi-Agent acidoCEST pH Phantom Raw Bruker Dataset (Imaging_of_pH)
+categories:
+- reference_dataset
+summary: MIT-licensed 7 T Bruker ParaVision 5.1 raw acidoCEST phantom dataset covering three pH-sensitive
+  contrast agents (Salicylic Acid, Isovue/iopamidol, and Oxilan/ioxilan plus PBS controls) across eight
+  calibrated pH values (6.02 to 8.00) and multiple B1 saturation powers (0.5 to 5.0 uT).
+research_group_ids:
+- arizona-cardenas
+modalities:
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+- qc
+paravision_support:
+- generation: pv5
+  status: tested
+  versions:
+  - '5.1'
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7.0 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://github.com/JCardenasRdz/Machine-Learning-4-MRI.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/JCardenasRdz/Machine-Learning-4-MRI
+  reachability: public
+- role: source_repo
+  url: https://github.com/JCardenasRdz/Machine-Learning-4-MRI/tree/master/Imaging_of_pH
+  reachability: public
+last_verified: '2026-12-02'
+usage_notes: Pure calibrated chemical-phantom dataset (salicylic acid, Isovue, Oxilan, PBS vials spanning
+  pH 6.02-8.00) in native Bruker ParaVision 5.1 directory format built to train and validate CEST pH quantification
+  algorithms.

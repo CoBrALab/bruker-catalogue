@@ -1,0 +1,56 @@
+id: cfmm-awake-rat-restraint-system
+title: CFMM Open-Source Awake Rat MRI Restraint and Headpost Assembly (OSF)
+categories:
+- hardware_cad
+summary: 3D IGES CAD assembly (AwakeRatAssembly_V2.IGS) for a modular awake rat MRI restraint system that
+  replaces ear and bite bars with SLA-printed headposts and PEEK/nylon clamping hardware to minimize framewise
+  displacement.
+research_group_ids:
+- cfmm-western
+modalities:
+- fmri_functional
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- rat_body_holder
+tags:
+- cad_model
+- animal_holder
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.3
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T (Bruker BioSpec Avance NEO console, 6 cm Magnex HD gradient insert)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://osf.io/jq6ks/.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: archive
+  url: https://osf.io/jq6ks/
+  reachability: public
+- role: archive
+  url: https://doi.org/10.17605/OSF.IO/JQ6KS
+  reachability: public
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12954438/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: quansahamissah2026open
+  role: primary_method
+usage_notes: Peer-reviewed eNeuro open-source CAD design validated on a 9.4 T Bruker BioSpec Avance NEO
+  scanner running ParaVision 360 v3.3.

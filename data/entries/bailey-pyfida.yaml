@@ -1,0 +1,49 @@
+id: bailey-pyfida
+title: pyFidA (Python Port of FID-A MRS & RF Bloch Simulator with Bruker RF/MRS I/O)
+categories:
+- framework_template
+- software
+summary: Python translation of the FID-A MRS simulation and processing framework implementing RF Bloch
+  simulation (BlochSimulator.py), sequence/basis-set simulation (sim_sequences.py, sim_makebasis.py),
+  and native Bruker JCAMP-DX 5.00 RF pulse import/export (io_readRFBruk, io_writeRFbruk) alongside Bruker
+  PRESS data processing.
+research_group_ids:
+- independent-contributors
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+- siemens_reference
+readouts:
+- csi_svs_spectroscopy
+tags:
+- python
+- simulator
+- rf_shape_library
+- analysis
+- converter_reader
+paravision_support:
+- generation: unspecified
+  status: experimental
+  notes: pyFidA/fidA_io/io_rf.py implements io_readRFBruk() and io_writeRFbruk() (JCAMP-DX 5.00); includes
+    exampleData/bruker/ PRESS dataset and run_pressproc_brukAuto.py.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone bailey-co/pyFidA from GitHub and install in Python. Note upstream flags the package
+    as work-in-progress.
+  delivery_method: public_repo
+licensing:
+  code_license: BSD-3-Clause
+  sequence_terms: open_source
+  notes: BSD-3-Clause verified via GitHub API.
+distributions:
+- role: source_repo
+  url: https://github.com/bailey-co/pyFidA
+  reachability: public
+last_verified: '2026-12-02'
+short_name: pyFidA
+citations:
+- bibkey: simpson2017advanced
+  role: background_methodology

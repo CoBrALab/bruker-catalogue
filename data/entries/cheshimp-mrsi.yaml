@@ -1,0 +1,56 @@
+id: cheshimp-mrsi
+title: CheShImP (Automated Bruker ParaVision 360 Chemical Shift Imaging Processor)
+categories:
+- software
+summary: GPL-3.0 Python and Jupyter platform that automatically processes Bruker ParaVision 360 Chemical
+  Shift Imaging (CSI/MRSI) FID files, performs magnitude or manual/automatic phase-corrected reconstruction,
+  and overlays metabolic maps onto anatomical proton DICOM images.
+research_group_ids:
+- ibec-barcelona
+modalities:
+- spectroscopy_mrsi
+- metabolic_dmi_hp
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- reconstruction
+- analysis
+- viewer
+- python
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/DavidGomezCabeza/CheShImP.
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+  notes: 'Upstream license: GPL-3.0'
+distributions:
+- role: source_repo
+  url: https://github.com/DavidGomezCabeza/CheShImP
+  reachability: public
+- role: archive
+  url: https://zenodo.org/records/24144876
+  reachability: public
+last_verified: '2026-12-02'
+short_name: CheShImP
+usage_notes: Developed and validated directly on Bruker ParaVision 360 raw CSI FID datasets with automated
+  overlay export.
+citations:
+- bibkey: gomezcabeza2026cheshimp
+  role: primary_method
+- bibkey: gomezcabeza2026deployable
+  role: primary_method

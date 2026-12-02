@@ -1,0 +1,58 @@
+id: bremen-7t-3dprinted-birdcage-coil
+title: University of Bremen Tailored 3D-Printed Inductively Coupled 7 T Birdcage Resonator
+categories:
+- hardware_cad
+summary: CC-BY-4.0 Autodesk Fusion 360 (.f3d) and STL files for a 3D-printed inductively coupled 300 MHz
+  linear birdcage resonator (endplates, endrings, pickup loop, and trimmer variants) validated on a Bruker
+  BioSpec 70/20 7 T scanner, paired with pyBirdcagebuilder.
+research_group_ids:
+- bremen-mr
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- cad_model
+- rf_coil
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T (Bruker BioSpec 70/20 with BGA12S2 gradient insert, 300 MHz 1H)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://osf.io/29a8t/.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://osf.io/29a8t/
+  reachability: public
+- role: archive
+  url: https://doi.org/10.17605/OSF.IO/29A8T
+  reachability: public
+- role: source_repo
+  url: https://github.com/dwelting/pyBirdcagebuilder
+  reachability: public
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9204735/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: kemper2022tailored
+  role: primary_method
+usage_notes: Peer-reviewed HardwareX open RF coil CAD release explicitly built and experimentally validated
+  in a Bruker BioSpec 70/20 7 T ParaVision 6.0.1 scanner.

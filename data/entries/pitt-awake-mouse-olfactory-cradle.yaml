@@ -1,0 +1,58 @@
+id: pitt-awake-mouse-olfactory-cradle
+title: University of Pittsburgh 3D-Printed Awake Mouse Olfactory fMRI Cradle for Bruker Rat Base
+categories:
+- hardware_cad
+summary: SketchUp (.skp) and STL files for awake mouse olfactory fMRI cradle nose tips (for 1.25 in and
+  1.50 in body tubes), headplate holder arm, and arm cover designed to bolt onto Bruker's standard rat
+  cradle base with integrated odor delivery and vacuum ports.
+research_group_ids:
+- pitt-neuroimaging
+modalities:
+- fmri_functional
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- mouse_head_cranium
+- rat_body_holder
+tags:
+- cad_model
+- animal_holder
+- trigger_rig
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T (Bruker 9.4 T scanner; attaches directly to standard Bruker rat cradle base)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://github.com/neuroimlabpitt/Olfactory-fMRI.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/neuroimlabpitt/Olfactory-fMRI
+  reachability: public
+- role: publication
+  url: https://doi.org/10.1162/imag_a_00406
+  reachability: network_restricted_403
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10240534/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: poplawsky2023odor
+  role: primary_method
+usage_notes: Public GitHub CAD/STL release explicitly engineered to interface with Bruker's standard rat
+  cradle base on a 9.4 T ParaVision 6.0.1 scanner.

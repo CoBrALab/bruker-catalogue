@@ -1,0 +1,66 @@
+id: yale-mrrc-dmi-bruker
+title: Yale MRRC Deuterium Metabolic Imaging (2H DMI) Pulse Sequence for Bruker
+short_name: Yale 2H DMI (Bruker)
+categories:
+- pulse_sequence
+summary: 3D pulse-acquire phase-encoded deuterium (2H) MRSI pulse sequence for Bruker ParaVision developed
+  by the Yale MRRC DMI group (de Graaf and De Feyter) for dynamic metabolic mapping of [6,6-2H2]-glucose
+  and 2H-labeled substrates, offered via the official Yale DMI software request form.
+research_group_ids:
+- yale-mrrc-dmi
+modalities:
+- metabolic_dmi_hp
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 2H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- rat_brain
+- tumor_oncology
+- liver_abdomen
+paravision_support:
+- generation: unspecified
+  status: unknown
+  notes: Official Yale DMI request form explicitly lists 'DMI pulse sequence for Bruker' without specifying
+    exact ParaVision generation numbers on the form.
+field_strength:
+  status: unspecified
+  hardware_notes: Requires broadband 2H RF transmit/receive hardware and a 2H-tuned surface or volume
+    coil.
+access:
+  mode: request_access
+  instructions: Download and complete the official Software & Data Request Form from the Yale DMI Lab
+    Software Resources page (medicine.yale.edu/lab/dmi/resources/software/), check 'DMI pulse sequence
+    for Bruker', and return the form to the Yale DMI Lab PIs.
+  request_channels:
+  - web_form
+  - email
+  delivery_method: email_archive
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: transfer_agreement_required
+  notes: Distributed directly by Yale MRRC upon submission of the institutional request form; companion
+    processing GUI DMIWizard is open source on GitHub (radegraaf/DMIWizard).
+usage_notes: Pairs with the open-source DMIWizard MATLAB GUI (github.com/radegraaf/DMIWizard) for 2H spectral
+  fitting and metabolic ratio mapping.
+known_upstream_caveats:
+- Exact supported ParaVision versions (PV6 vs PV360) are not specified on the public request form and
+  must be confirmed with the Yale DMI group.
+distributions:
+- role: request_portal
+  url: https://medicine.yale.edu/lab/dmi/resources/software/
+  reachability: network_restricted_403
+  notes: Official Yale DMI Lab software page hosting the downloadable PDF request form with an explicit
+    checkbox for 'DMI pulse sequence for Bruker'.
+relations:
+- target_id: frydman-dmi-ssfp
+  type: alternative_to
+  notes: Standard 3D phase-encoded pulse-acquire 2H MRSI alternative to Weizmann ME-SSFP/CSI-SSFP deuterium
+    metabolic imaging.
+citations:
+- bibkey: defeyter2018deuterium
+  role: primary_method
+last_verified: '2026-12-02'

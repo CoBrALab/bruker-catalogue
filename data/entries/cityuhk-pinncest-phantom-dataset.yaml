@@ -1,0 +1,50 @@
+id: cityuhk-pinncest-phantom-dataset
+title: PINNCEST 3 T Bruker Creatine/BSA CEST Phantom Raw Validation Dataset
+categories:
+- reference_dataset
+summary: MIT-licensed 3 T Bruker ParaVision 6.0.1 raw CEST-MRI phantom validation dataset (creatine and
+  bovine serum albumin phantom crbsa_116) paired with physics-informed neural network Bloch-McConnell
+  quantification code and simulation benchmarks.
+research_group_ids:
+- cityuhk-bme
+modalities:
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+- qc
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 3.0
+  hardware_notes: 3.0 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://github.com/Lillian-kawally/PINNCEST.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/Lillian-kawally/PINNCEST
+  reachability: public
+- role: source_repo
+  url: https://github.com/Lillian-kawally/PINNCEST/tree/main/scan%20data/crbsa_116
+  reachability: public
+last_verified: '2026-12-02'
+usage_notes: Contains native Bruker ParaVision 6.0.1 raw acquisition folders of a labeled physical phantom
+  (SUBJECT_name <Phantom>, crbsa_116) plus a single validation scan specifically bundled to benchmark
+  multi-pool Z-spectrum fitting.

@@ -1,364 +1,817 @@
-# Research Groups, organizations, and consortia represented in the Catalogue.
-# Unaffiliated solo contributors attach to 'independent-contributors'.
-
 groups:
-  - id: jhu-xu
-    name: Jiadi Xu Lab (F.M. Kirby Research Center)
-    short_name: JHU Xu Lab
-    institution: Kennedy Krieger Institute & Johns Hopkins University
-    city: Baltimore
-    country: US
-    homepage_url: https://pages.jh.edu/jxu37/resource.html
-    notes: Preclinical CEST, saturation transfer, onVDMP-DGE, and SPIL ASL sequences for 11.7 T BioSpec systems.
-    background_bibkeys:
-      - sui2021amide
-
-  - id: jhu-van-zijl-zeng
-    name: Peter van Zijl & Hanwei Zeng Group
-    short_name: JHU van Zijl / Zeng
-    institution: Kennedy Krieger Institute & Johns Hopkins University
-    city: Baltimore
-    country: US
-    portal_url: https://github.com/zenghf
-    notes: JHU CEST, heteronuclear 15N CEST, and compressed-sensing RARE method family.
-
-  - id: xiamen-lin-chen
-    name: Lin Chen Lab
-    short_name: Lin Chen (Xiamen / JHU)
-    institution: Xiamen University (formerly Kennedy Krieger Institute / JHU)
-    city: Xiamen
-    country: CN
-    portal_url: https://github.com/LinChenMRI
-    notes: CEST post-processing, ANNCEST, MLSVD-CEST, AD-OnVDMP, and FOCUS frequency-offset optimization tools.
-
-  - id: kki-mohanta
-    name: Zinia Mohanta (Kennedy Krieger Institute)
-    short_name: KKI / Mohanta
-    institution: Kennedy Krieger Institute
-    city: Baltimore
-    country: US
-    portal_url: https://github.com/ZiniaM
-    notes: Browser-based CEST and WASSR utilities for Bruker ParaVision acquisitions.
-
-  - id: crmsb-bordeaux
-    name: CRMSB Bordeaux (Trotier / Corbin / Ribot / Miraux)
-    short_name: CRMSB Bordeaux
-    institution: Centre de Résonance Magnétique des Systèmes Biologiques (UMR 5536 CNRS / Université de Bordeaux)
-    city: Bordeaux
-    country: FR
-    portal_url: https://github.com/CRMSB
-    notes: Distinct from CRMBM Marseille. Develops CS-MP2RAGE, Subspace MESE/DWI, SG-BSSFP, radial MESE, and muscle MRI methods.
-
-  - id: crmbm-marseille
-    name: CRMBM Marseille (Soustelle / Duhamel / Girard CNS Team)
-    short_name: CRMBM Marseille
-    institution: Centre de Résonance Magnétique Biologique et Médicale (UMR 7339 Aix-Marseille Université & CNRS)
-    city: Marseille
-    country: FR
-    homepage_url: https://crmbm.univ-amu.fr/resources/
-    portal_url: https://github.com/lsoustelle/MR_sequences
-    notes: Distinct from CRMSB Bordeaux. Request-by-form + EULA sequences (DW-frEPI, frEPI, ihMT, MT-SPGR, AFI) and open processing packages.
-
-  - id: mcw-budde
-    name: Matt Budde Lab
-    short_name: MCW Budde Lab
-    institution: Department of Biophysics, Medical College of Wisconsin
-    city: Milwaukee
-    country: US
-    portal_url: https://github.com/mdbudde/mcw_Preclinical_MRIsequences
-    notes: Arbitrary-waveform diffusion MRI (DWEpiWave, DWWaveStan, DWBIR-RARE), vfaRARE, pCASL, Pulseq-on-Bruker, and PVRecordPhysio.
-
-  - id: frydman-weizmann
-    name: Lucio Frydman Group
-    short_name: Weizmann Frydman
-    institution: Department of Chemical and Biological Physics, Weizmann Institute of Science
-    city: Rehovot
-    country: IL
-    portal_url: https://www.weizmann.ac.il/chembiophys/Frydman_group/software
-    notes: Originators of Spatiotemporal Encoding (SPEN) MRI and sensitivity-enhanced Deuterium Metabolic Imaging (DMI) SSFP methods.
-
-  - id: sjtu-zhang
-    name: Zhiyong Zhang Group
-    short_name: SJTU Zhang Group
-    institution: Shanghai Jiao Tong University
-    city: Shanghai
-    country: CN
-    portal_url: https://github.com/ZZhangMRI
-    notes: SPEN and xSPEN reconstruction demos and low-field SPEN reconstruction packages.
-
-  - id: mda-mrsl
-    name: MD Anderson Magnetic Resonance Systems Laboratory (Bankson Lab)
-    short_name: MD Anderson MRSL
-    institution: Department of Imaging Physics, The University of Texas MD Anderson Cancer Center
-    city: Houston
-    country: US
-    portal_url: https://github.com/mda-mrsl
-    notes: Hyperpolarized 13C/129Xe ParaVision 6 methods (PV6-HPMR, PV-BSXmit) and RF coil CAD development.
-
-  - id: mda-pagel-camel
-    name: Mark D. Pagel Lab (CAMEL)
-    short_name: Pagel CAMEL
-    institution: The University of Texas MD Anderson Cancer Center (formerly University of Arizona)
-    city: Houston
-    country: US
-    portal_url: https://github.com/CAMEL-MartyPagel
-    notes: acidoCEST tumor extracellular pH mapping sequences (CEST-FISP, CEST-RARE, CEST-uTE) and MATLAB analysis.
-
-  - id: pulseq-preclinical
-    name: Pulseq & PreclinicalPulseq Consortium
-    short_name: Pulseq / PreclinicalPulseq
-    institution: University of Freiburg, PTB Berlin, CRMSB Bordeaux, and MCW Collaborators
-    city: Berlin
-    country: DE
-    homepage_url: https://pulseq.github.io/
-    portal_url: https://github.com/PreclinicalPulseq
-    notes: Open hardware-independent Pulseq-to-Bruker converters, PyPulseq test suites, RF shape libraries, and reference datasets.
-
-  - id: jena-reichenbach
-    name: Medical Physics Group (Reichenbach / Herrmann Lab)
-    short_name: Jena Reichenbach
-    institution: Institute of Diagnostic Radiology, Jena University Hospital
-    city: Jena
-    country: DE
-    notes: Variable-flip-angle RARE Extended Sequence (kh_varFlipRARE_ES and MT variant) for 9.4 T high-resolution mouse brain MRI.
-
-  - id: douglas-cic
-    name: Douglas Cerebral Imaging Centre (CoBrALab & Preclinical MRI Unit)
-    short_name: Douglas CIC
-    institution: Douglas Mental Health University Institute, McGill University
-    city: Montreal
-    country: CA
-    portal_url: https://github.com/CoBrALab
-    notes: Preclinical MRI acquisition, reversed-phase-encode DTI-EPI, raw Bruker reconstruction, and pvraw BIDS/NIfTI conversion.
-
-  - id: remmi-vanderbilt
-    name: REMMI Toolbox Team (Harkins / Does Lab)
-    short_name: Vanderbilt REMMI
-    institution: Vanderbilt University Institute of Imaging Science
-    city: Nashville
-    country: US
-    homepage_url: https://remmi-toolbox.github.io/
-    portal_url: https://github.com/remmi-toolbox
-    notes: NIH EB019980 Resource for Experimental Magnetic Resonance Microstructure Imaging (REMMI-Bruker and REMMI-Matlab).
-
-  - id: mgh-martinos-cest
-    name: MGH Martinos CEST & MRF Group (Farrar / Cohen / Korenchan / Dhakan)
-    short_name: MGH Martinos CEST
-    institution: Athinoula A. Martinos Center for Biomedical Imaging, Massachusetts General Hospital / Harvard Medical School
-    city: Boston
-    country: US
-    notes: CEST/CESL MR Fingerprinting sequences, OCEAN processing toolbox, and Pulseq-to-PV360 CEST/WASABI integration.
-
-  - id: tau-momentum
-    name: Momentum Laboratory (Or Perlman)
-    short_name: Tel Aviv Momentum Lab
-    institution: Department of Biomedical Engineering, Tel Aviv University
-    city: Tel Aviv
-    country: IL
-    portal_url: https://github.com/momentum-laboratory
-    notes: Deep-learning CEST/MTC MR Fingerprinting frameworks (cest-mrf, molecular-mrf / open-py-cest-mrf).
-
-  - id: uc-berkeley-vandsburger
-    name: Moriel Vandsburger Lab
-    short_name: UC Berkeley Vandsburger
-    institution: Department of Bioengineering, University of California, Berkeley
-    city: Berkeley
-    country: US
-    notes: Ungated cardiac CEST radial FLASH sequence and Pre-CAT preclinical CEST-MRI analysis software.
-
-  - id: mgh-martinos-tnnc
-    name: Translational Neuroimaging and Neural Control Lab (Xin Yu)
-    short_name: MGH Martinos TNNC
-    institution: Athinoula A. Martinos Center for Biomedical Imaging, Massachusetts General Hospital
-    city: Boston
-    country: US
-    homepage_url: https://tnnc.mgh.harvard.edu/method/
-    notes: High-spatiotemporal-resolution 1D and 2D cortical laminar line-scanning fMRI methods for PV6 and PV360.
-
-  - id: duke-qial
-    name: Quantitative Imaging and Analysis Lab (QIAL / Anderson)
-    short_name: Duke QIAL
-    institution: Duke University
-    city: Durham
-    country: US
-    portal_url: https://github.com/andersonion
-    notes: Custom arbitrary-trajectory and golden-angle 3D UTE methods and BART/CuPy radial reconstruction for ParaVision 6.
-
-  - id: cchmc-cpir
-    name: Center for Pulmonary Imaging Research (CPIR / Niedbalski)
-    short_name: CCHMC CPIR
-    institution: Cincinnati Children's Hospital Medical Center (and University of Kansas Medical Center)
-    city: Cincinnati
-    country: US
-    portal_url: https://github.com/cchmc-cpir
-    notes: Preclinical 3D radial and multi-TE UTE source methods and spiral/radial UTE reconstruction for 1H and HP 129Xe.
-
-  - id: lund-topgaard-yon
-    name: Topgaard / Szczepankiewicz / Yon Multidimensional Diffusion Group
-    short_name: Lund md-dmri / Yon
-    institution: Lund University (and collaborations with Weizmann / UEF)
-    city: Lund
-    country: SE
-    notes: Multidimensional diffusion-relaxation MRI (my_DtiEpi, MMD, Bruker_EPI_Reco) and ResQ restriction-weighted QTI.
-
-  - id: nifm-gin
-    name: Grenoble Institut des Neurosciences (Functional Neuroimaging & Brain Perfusion)
-    short_name: GIN Grenoble (nifm-gin)
-    institution: Grenoble Institut des Neurosciences (INSERM U1216 / Université Grenoble Alpes)
-    city: Grenoble
-    country: FR
-    portal_url: https://github.com/nifm-gin
-    notes: ParaVision 7 MR Fingerprinting (Bruker-MRF), Grenoble pCASL EPI, and the MP3 multiparametric image processing platform.
-
-  - id: epfl-cibm-mrs4brain
-    name: EPFL CIBM PCI (MRS4Brain / Cudalbu Group)
-    short_name: EPFL CIBM / MRS4Brain
-    institution: CIBM Center for Biomedical Imaging, EPFL
-    city: Lausanne
-    country: CH
-    portal_url: https://github.com/MRS4Brain
-    notes: Preclinical 1H/2H MRSI, SVS, and diffusion-weighted SPECIAL (dMRS) processing, protocols, and methods on PV360 and 14.1 T systems.
-
-  - id: tum-schilling
-    name: Franz Schilling Lab (Hyperpolarized MRI & Bloch Simulation)
-    short_name: TUM Schilling Lab
-    institution: Technical University of Munich (TUM)
-    city: Munich
-    country: DE
-    portal_url: https://github.com/LucaNagel
-    notes: HyperMRI Bruker-first hyperpolarized 13C/CSI analysis package and BlochSimulator with PV7/PV360.3 synthetic dataset export.
-
-  - id: uab-ciber-bbn
-    name: UAB / CIBER-BBN Preclinical MRSI Group
-    short_name: UAB / CIBER-BBN
-    institution: Universitat Autònoma de Barcelona & CIBER-BBN
-    city: Barcelona
-    country: ES
-    notes: ParaVision 5.1 MRSI semiLASER sequence patch and glioma validation datasets.
-
-  - id: radboud-multirat
-    name: MultiRat Consortium (Joanes Grandjean Lab)
-    short_name: Radboudumc / MultiRat
-    institution: Radboud University Medical Center & Donders Institute
-    city: Nijmegen
-    country: NL
-    portal_url: https://github.com/grandjeanlab
-    notes: StandardRat consensus rat resting-state fMRI acquisition protocol for preclinical Bruker scanners.
-
-  - id: imi2-tristan
-    name: IMI2 TRISTAN Consortium WP2 & QIB Sheffield
-    short_name: IMI2 TRISTAN / Sheffield
-    institution: University of Sheffield & IMI2 TRISTAN Consortium
-    city: Sheffield
-    country: GB
-    portal_url: https://github.com/QIB-Sheffield
-    notes: Harmonized rat hepatobiliary DCE-MRI and 3D T1-mapping ParaVision 6.0.1 protocols and analysis pipelines.
-
-  - id: csic-biomedical-mr
-    name: Biomedical-MR Lab (IIB Sols-Morreale, CSIC/UAM)
-    short_name: CSIC Biomedical-MR
-    institution: Instituto de Investigaciones Biomédicas Sols-Morreale (CSIC-UAM)
-    city: Madrid
-    country: ES
-    portal_url: https://github.com/Biomedical-MR
-    notes: Resomapper unified preclinical quantitative MRI Python pipeline (T1, T2, T2*, MTI, DTI).
-
-  - id: cologne-aswendt
-    name: Markus Aswendt Lab (AG Neuroimaging & Neuroengineering)
-    short_name: Cologne Aswendt Lab
-    institution: University Hospital Cologne
-    city: Cologne
-    country: DE
-    portal_url: https://github.com/Aswendt-Lab
-    notes: AIDAmri automated mouse MRI processing pipeline, AIDAqc quality control software, and phantom standardization protocols.
-
-  - id: isi-brno
-    name: Institute of Scientific Instruments (ISI-NMR)
-    short_name: ISI Brno (isi-nmr)
-    institution: Institute of Scientific Instruments of the Czech Academy of Sciences
-    city: Brno
-    country: CZ
-    portal_url: https://github.com/isi-nmr
-    notes: brukerapi-python raw reader, SimView pulse-sequence schematic viewer, and multi-version BrukerAPI test data.
-
-  - id: unc-camri-brkraw
-    name: UNC Center for Animal MRI (BrkRaw Team)
-    short_name: UNC CAMRI / BrkRaw
-    institution: University of North Carolina at Chapel Hill
-    city: Chapel Hill
-    country: US
-    portal_url: https://github.com/BrkRaw
-    notes: BrkRaw Bruker-to-NIfTI/BIDS converter, brkraw-mrs, brkraw-recon, and multi-version unit-test datasets.
-
-  - id: eth-samri
-    name: SAMRI / ETH Zurich & MIRCen Contributors
-    short_name: ETH / SAMRI
-    institution: ETH Zurich & CEA MIRCen
-    city: Zurich
-    country: CH
-    notes: Small Animal Magnetic Resonance Imaging (SAMRI) multi-species ParaVision reference test data.
-
-  - id: bruker-official
-    name: Bruker BioSpin Applications & PCI-Community Staff
-    short_name: Bruker BioSpin Staff
-    institution: Bruker BioSpin MRI GmbH
-    city: Ettlingen
-    country: DE
-    homepage_url: https://pci-community.com/
-    notes: Official Bruker ParaVision 360 protocols, standard reference datasets, ISA templates, and LCModel utility scripts shared on PCI-Community.
-
-  - id: charite-boehmsturm
-    name: Philipp Boehm-Sturm Lab (Charité 7T Experimental MRIs)
-    short_name: Charité / Boehm-Sturm
-    institution: Charité – Universitätsmedizin Berlin
-    city: Berlin
-    country: DE
-    notes: Preclinical perfusion FAIR-RARE protocols and small-animal MRI sharing on PCI-Community.
-
-  - id: unam-merlin-fair
-    name: UNAM Preclinical EPI Reconstruction (merlin-fair)
-    short_name: UNAM (merlin-fair)
-    institution: Universidad Nacional Autónoma de México (Instituto de Neurobiología)
-    city: Querétaro
-    country: MX
-    notes: Offline MATLAB reconstruction for custom ParaVision 7 multishot EPI (sequence source unshared upstream).
-
-  - id: western-baron-lab
-    name: Corey Baron Lab
-    short_name: Western Baron Lab
-    institution: Robarts Research Institute, Western University
-    city: London
-    country: CA
-    portal_url: https://github.com/baron-lab
-    notes: Enhanced DICOM-to-NIfTI preparation utilities for custom Bruker acquisitions.
-
-  - id: strasbourg-icube
-    name: ICube Strasbourg (Julien Lamy / Dicomifier)
-    short_name: ICube / Dicomifier
-    institution: ICube Laboratory, Université de Strasbourg & CNRS
-    city: Strasbourg
-    country: FR
-    portal_url: https://github.com/lamyj
-    notes: Dicomifier Bruker-to-DICOM and DICOM-to-NIfTI conversion suite.
-
-  - id: torino-cim
-    name: Molecular Imaging Center Torino (XNAT-PIC)
-    short_name: Torino CIM (XNAT-PIC)
-    institution: University of Torino
-    city: Torino
-    country: IT
-    notes: XNAT-PIC preclinical imaging archiving and Bruker-to-DICOM/XNAT upload toolkit.
-
-  - id: ucl-cabi-mrmd
-    name: Preclinical Converter & Reader Maintainers (UCL / South Carolina / Zurich / ShanghaiTech)
-    short_name: Bruker I/O Community
-    institution: Multi-Institution Preclinical MRI Community
-    country: INTL
-    notes: Academic groups maintaining open Bruker ParaVision converters, readers, viewers, and log utilities.
-
-  - id: independent-contributors
-    name: Independent Contributors
-    short_name: Independent Contributors
-    institution: Unaffiliated & Individual Academic Contributors
-    country: INTL
-    notes: Individual sequence developers, hardware designers, and PCI-Community forum contributors not grouped under a dedicated lab record.
+- id: jhu-xu
+  name: Jiadi Xu Lab (F.M. Kirby Research Center)
+  short_name: JHU Xu Lab
+  institution: Kennedy Krieger Institute & Johns Hopkins University
+  city: Baltimore
+  country: US
+  homepage_url: https://pages.jh.edu/jxu37/resource.html
+  notes: Preclinical CEST, saturation transfer, onVDMP-DGE, and SPIL ASL sequences for 11.7 T BioSpec
+    systems.
+  background_bibkeys:
+  - sui2021amide
+- id: jhu-van-zijl-zeng
+  name: Peter van Zijl & Hanwei Zeng Group
+  short_name: JHU van Zijl / Zeng
+  institution: Kennedy Krieger Institute & Johns Hopkins University
+  city: Baltimore
+  country: US
+  portal_url: https://github.com/zenghf
+  notes: JHU CEST, heteronuclear 15N CEST, and compressed-sensing RARE method family.
+- id: xiamen-lin-chen
+  name: Lin Chen Lab
+  short_name: Lin Chen (Xiamen / JHU)
+  institution: Xiamen University (formerly Kennedy Krieger Institute / JHU)
+  city: Xiamen
+  country: CN
+  portal_url: https://github.com/LinChenMRI
+  notes: CEST post-processing, ANNCEST, MLSVD-CEST, AD-OnVDMP, and FOCUS frequency-offset optimization
+    tools.
+- id: kki-mohanta
+  name: Zinia Mohanta (Kennedy Krieger Institute)
+  short_name: KKI / Mohanta
+  institution: Kennedy Krieger Institute
+  city: Baltimore
+  country: US
+  portal_url: https://github.com/ZiniaM
+  notes: Browser-based CEST and WASSR utilities for Bruker ParaVision acquisitions.
+- id: crmsb-bordeaux
+  name: CRMSB Bordeaux (Trotier / Corbin / Ribot / Miraux)
+  short_name: CRMSB Bordeaux
+  institution: Centre de Résonance Magnétique des Systèmes Biologiques (UMR 5536 CNRS / Université de
+    Bordeaux)
+  city: Bordeaux
+  country: FR
+  portal_url: https://github.com/CRMSB
+  notes: Distinct from CRMBM Marseille. Develops CS-MP2RAGE, Subspace MESE/DWI, SG-BSSFP, radial MESE,
+    and muscle MRI methods.
+- id: crmbm-marseille
+  name: CRMBM Marseille (Soustelle / Duhamel / Girard CNS Team)
+  short_name: CRMBM Marseille
+  institution: Centre de Résonance Magnétique Biologique et Médicale (UMR 7339 Aix-Marseille Université
+    & CNRS)
+  city: Marseille
+  country: FR
+  homepage_url: https://crmbm.univ-amu.fr/resources/
+  portal_url: https://github.com/lsoustelle/MR_sequences
+  notes: Distinct from CRMSB Bordeaux. Request-by-form + EULA sequences (DW-frEPI, frEPI, ihMT, MT-SPGR,
+    AFI) and open processing packages.
+- id: mcw-budde
+  name: Matt Budde Lab
+  short_name: MCW Budde Lab
+  institution: Department of Biophysics, Medical College of Wisconsin
+  city: Milwaukee
+  country: US
+  portal_url: https://github.com/mdbudde/mcw_Preclinical_MRIsequences
+  notes: Arbitrary-waveform diffusion MRI (DWEpiWave, DWWaveStan, DWBIR-RARE), vfaRARE, pCASL, Pulseq-on-Bruker,
+    and PVRecordPhysio.
+- id: frydman-weizmann
+  name: Lucio Frydman Group
+  short_name: Weizmann Frydman
+  institution: Department of Chemical and Biological Physics, Weizmann Institute of Science
+  city: Rehovot
+  country: IL
+  portal_url: https://www.weizmann.ac.il/chembiophys/Frydman_group/software
+  notes: Originators of Spatiotemporal Encoding (SPEN) MRI and sensitivity-enhanced Deuterium Metabolic
+    Imaging (DMI) SSFP methods.
+- id: sjtu-zhang
+  name: Zhiyong Zhang Group
+  short_name: SJTU Zhang Group
+  institution: Shanghai Jiao Tong University
+  city: Shanghai
+  country: CN
+  portal_url: https://github.com/ZZhangMRI
+  notes: SPEN and xSPEN reconstruction demos and low-field SPEN reconstruction packages.
+- id: mda-mrsl
+  name: MD Anderson Magnetic Resonance Systems Laboratory (Bankson Lab)
+  short_name: MD Anderson MRSL
+  institution: Department of Imaging Physics, The University of Texas MD Anderson Cancer Center
+  city: Houston
+  country: US
+  portal_url: https://github.com/mda-mrsl
+  notes: Hyperpolarized 13C/129Xe ParaVision 6 methods (PV6-HPMR, PV-BSXmit) and RF coil CAD development.
+- id: mda-pagel-camel
+  name: Mark D. Pagel Lab (CAMEL)
+  short_name: Pagel CAMEL
+  institution: The University of Texas MD Anderson Cancer Center (formerly University of Arizona)
+  city: Houston
+  country: US
+  portal_url: https://github.com/CAMEL-MartyPagel
+  notes: acidoCEST tumor extracellular pH mapping sequences (CEST-FISP, CEST-RARE, CEST-uTE) and MATLAB
+    analysis.
+- id: pulseq-preclinical
+  name: Pulseq & PreclinicalPulseq Consortium
+  short_name: Pulseq / PreclinicalPulseq
+  institution: University of Freiburg, PTB Berlin, CRMSB Bordeaux, and MCW Collaborators
+  city: Berlin
+  country: DE
+  homepage_url: https://pulseq.github.io/
+  portal_url: https://github.com/PreclinicalPulseq
+  notes: Open hardware-independent Pulseq-to-Bruker converters, PyPulseq test suites, RF shape libraries,
+    and reference datasets.
+- id: jena-reichenbach
+  name: Medical Physics Group (Reichenbach / Herrmann Lab)
+  short_name: Jena Reichenbach
+  institution: Institute of Diagnostic Radiology, Jena University Hospital
+  city: Jena
+  country: DE
+  notes: Variable-flip-angle RARE Extended Sequence (kh_varFlipRARE_ES and MT variant) for 9.4 T high-resolution
+    mouse brain MRI.
+- id: douglas-cic
+  name: Douglas Cerebral Imaging Centre (CoBrALab & Preclinical MRI Unit)
+  short_name: Douglas CIC
+  institution: Douglas Mental Health University Institute, McGill University
+  city: Montreal
+  country: CA
+  portal_url: https://github.com/CoBrALab
+  notes: Preclinical MRI acquisition, reversed-phase-encode DTI-EPI, raw Bruker reconstruction, and pvraw
+    BIDS/NIfTI conversion.
+- id: remmi-vanderbilt
+  name: REMMI Toolbox Team (Harkins / Does Lab)
+  short_name: Vanderbilt REMMI
+  institution: Vanderbilt University Institute of Imaging Science
+  city: Nashville
+  country: US
+  homepage_url: https://remmi-toolbox.github.io/
+  portal_url: https://github.com/remmi-toolbox
+  notes: NIH EB019980 Resource for Experimental Magnetic Resonance Microstructure Imaging (REMMI-Bruker
+    and REMMI-Matlab).
+- id: mgh-martinos-cest
+  name: MGH Martinos CEST & MRF Group (Farrar / Cohen / Korenchan / Dhakan)
+  short_name: MGH Martinos CEST
+  institution: Athinoula A. Martinos Center for Biomedical Imaging, Massachusetts General Hospital / Harvard
+    Medical School
+  city: Boston
+  country: US
+  notes: CEST/CESL MR Fingerprinting sequences, OCEAN processing toolbox, and Pulseq-to-PV360 CEST/WASABI
+    integration.
+- id: tau-momentum
+  name: Momentum Laboratory (Or Perlman)
+  short_name: Tel Aviv Momentum Lab
+  institution: Department of Biomedical Engineering, Tel Aviv University
+  city: Tel Aviv
+  country: IL
+  portal_url: https://github.com/momentum-laboratory
+  notes: Deep-learning CEST/MTC MR Fingerprinting frameworks (cest-mrf, molecular-mrf / open-py-cest-mrf).
+- id: uc-berkeley-vandsburger
+  name: Moriel Vandsburger Lab
+  short_name: UC Berkeley Vandsburger
+  institution: Department of Bioengineering, University of California, Berkeley
+  city: Berkeley
+  country: US
+  notes: Ungated cardiac CEST radial FLASH sequence and Pre-CAT preclinical CEST-MRI analysis software.
+- id: mgh-martinos-tnnc
+  name: Translational Neuroimaging and Neural Control Lab (Xin Yu)
+  short_name: MGH Martinos TNNC
+  institution: Athinoula A. Martinos Center for Biomedical Imaging, Massachusetts General Hospital
+  city: Boston
+  country: US
+  homepage_url: https://tnnc.mgh.harvard.edu/method/
+  notes: High-spatiotemporal-resolution 1D and 2D cortical laminar line-scanning fMRI methods for PV6
+    and PV360.
+- id: duke-qial
+  name: Quantitative Imaging and Analysis Lab (QIAL / Anderson)
+  short_name: Duke QIAL
+  institution: Duke University
+  city: Durham
+  country: US
+  portal_url: https://github.com/andersonion
+  notes: Custom arbitrary-trajectory and golden-angle 3D UTE methods and BART/CuPy radial reconstruction
+    for ParaVision 6.
+- id: cchmc-cpir
+  name: Center for Pulmonary Imaging Research (CPIR / Niedbalski)
+  short_name: CCHMC CPIR
+  institution: Cincinnati Children's Hospital Medical Center (and University of Kansas Medical Center)
+  city: Cincinnati
+  country: US
+  portal_url: https://github.com/cchmc-cpir
+  notes: Preclinical 3D radial and multi-TE UTE source methods and spiral/radial UTE reconstruction for
+    1H and HP 129Xe.
+- id: lund-topgaard-yon
+  name: Topgaard / Szczepankiewicz / Yon Multidimensional Diffusion Group
+  short_name: Lund md-dmri / Yon
+  institution: Lund University (and collaborations with Weizmann / UEF)
+  city: Lund
+  country: SE
+  notes: Multidimensional diffusion-relaxation MRI (my_DtiEpi, MMD, Bruker_EPI_Reco) and ResQ restriction-weighted
+    QTI.
+- id: nifm-gin
+  name: Grenoble Institut des Neurosciences (Functional Neuroimaging & Brain Perfusion)
+  short_name: GIN Grenoble (nifm-gin)
+  institution: Grenoble Institut des Neurosciences (INSERM U1216 / Université Grenoble Alpes)
+  city: Grenoble
+  country: FR
+  portal_url: https://github.com/nifm-gin
+  notes: ParaVision 7 MR Fingerprinting (Bruker-MRF), Grenoble pCASL EPI, and the MP3 multiparametric
+    image processing platform.
+- id: epfl-cibm-mrs4brain
+  name: EPFL CIBM PCI (MRS4Brain / Cudalbu Group)
+  short_name: EPFL CIBM / MRS4Brain
+  institution: CIBM Center for Biomedical Imaging, EPFL
+  city: Lausanne
+  country: CH
+  portal_url: https://github.com/MRS4Brain
+  notes: Preclinical 1H/2H MRSI, SVS, and diffusion-weighted SPECIAL (dMRS) processing, protocols, and
+    methods on PV360 and 14.1 T systems.
+- id: tum-schilling
+  name: Franz Schilling Lab (Hyperpolarized MRI & Bloch Simulation)
+  short_name: TUM Schilling Lab
+  institution: Technical University of Munich (TUM)
+  city: Munich
+  country: DE
+  portal_url: https://github.com/LucaNagel
+  notes: HyperMRI Bruker-first hyperpolarized 13C/CSI analysis package and BlochSimulator with PV7/PV360.3
+    synthetic dataset export.
+- id: uab-ciber-bbn
+  name: UAB / CIBER-BBN Preclinical MRSI Group
+  short_name: UAB / CIBER-BBN
+  institution: Universitat Autònoma de Barcelona & CIBER-BBN
+  city: Barcelona
+  country: ES
+  notes: ParaVision 5.1 MRSI semiLASER sequence patch and glioma validation datasets.
+- id: radboud-multirat
+  name: MultiRat Consortium (Joanes Grandjean Lab)
+  short_name: Radboudumc / MultiRat
+  institution: Radboud University Medical Center & Donders Institute
+  city: Nijmegen
+  country: NL
+  portal_url: https://github.com/grandjeanlab
+  notes: StandardRat consensus rat resting-state fMRI acquisition protocol for preclinical Bruker scanners.
+- id: imi2-tristan
+  name: IMI2 TRISTAN Consortium WP2 & QIB Sheffield
+  short_name: IMI2 TRISTAN / Sheffield
+  institution: University of Sheffield & IMI2 TRISTAN Consortium
+  city: Sheffield
+  country: GB
+  portal_url: https://github.com/QIB-Sheffield
+  notes: Harmonized rat hepatobiliary DCE-MRI and 3D T1-mapping ParaVision 6.0.1 protocols and analysis
+    pipelines.
+- id: csic-biomedical-mr
+  name: Biomedical-MR Lab (IIB Sols-Morreale, CSIC/UAM)
+  short_name: CSIC Biomedical-MR
+  institution: Instituto de Investigaciones Biomédicas Sols-Morreale (CSIC-UAM)
+  city: Madrid
+  country: ES
+  portal_url: https://github.com/Biomedical-MR
+  notes: Resomapper unified preclinical quantitative MRI Python pipeline (T1, T2, T2*, MTI, DTI).
+- id: cologne-aswendt
+  name: Markus Aswendt Lab (AG Neuroimaging & Neuroengineering)
+  short_name: Cologne Aswendt Lab
+  institution: University Hospital Cologne
+  city: Cologne
+  country: DE
+  portal_url: https://github.com/Aswendt-Lab
+  notes: AIDAmri automated mouse MRI processing pipeline, AIDAqc quality control software, and phantom
+    standardization protocols.
+- id: isi-brno
+  name: Institute of Scientific Instruments (ISI-NMR)
+  short_name: ISI Brno (isi-nmr)
+  institution: Institute of Scientific Instruments of the Czech Academy of Sciences
+  city: Brno
+  country: CZ
+  portal_url: https://github.com/isi-nmr
+  notes: brukerapi-python raw reader, SimView pulse-sequence schematic viewer, and multi-version BrukerAPI
+    test data.
+- id: unc-camri-brkraw
+  name: UNC Center for Animal MRI (BrkRaw Team)
+  short_name: UNC CAMRI / BrkRaw
+  institution: University of North Carolina at Chapel Hill
+  city: Chapel Hill
+  country: US
+  portal_url: https://github.com/BrkRaw
+  notes: BrkRaw Bruker-to-NIfTI/BIDS converter, brkraw-mrs, brkraw-recon, and multi-version unit-test
+    datasets.
+  homepage_url: https://camri.org/
+- id: eth-samri
+  name: SAMRI / ETH Zurich & MIRCen Contributors
+  short_name: ETH / SAMRI
+  institution: ETH Zurich & CEA MIRCen
+  city: Zurich
+  country: CH
+  notes: Small Animal Magnetic Resonance Imaging (SAMRI) multi-species ParaVision reference test data.
+- id: bruker-official
+  name: Bruker BioSpin Applications & PCI-Community Staff
+  short_name: Bruker BioSpin Staff
+  institution: Bruker BioSpin MRI GmbH
+  city: Ettlingen
+  country: DE
+  homepage_url: https://pci-community.com/
+  notes: Official Bruker ParaVision 360 protocols, standard reference datasets, ISA templates, and LCModel
+    utility scripts shared on PCI-Community.
+- id: charite-boehmsturm
+  name: Philipp Boehm-Sturm Lab (Charité 7T Experimental MRIs)
+  short_name: Charité / Boehm-Sturm
+  institution: Charité – Universitätsmedizin Berlin
+  city: Berlin
+  country: DE
+  notes: Preclinical perfusion FAIR-RARE protocols and small-animal MRI sharing on PCI-Community.
+- id: unam-merlin-fair
+  name: UNAM Preclinical EPI Reconstruction (merlin-fair)
+  short_name: UNAM (merlin-fair)
+  institution: Universidad Nacional Autónoma de México (Instituto de Neurobiología)
+  city: Querétaro
+  country: MX
+  notes: Offline MATLAB reconstruction for custom ParaVision 7 multishot EPI (sequence source unshared
+    upstream).
+- id: western-baron-lab
+  name: Corey Baron Lab
+  short_name: Western Baron Lab
+  institution: Robarts Research Institute, Western University
+  city: London
+  country: CA
+  portal_url: https://github.com/baron-lab
+  notes: Enhanced DICOM-to-NIfTI preparation utilities for custom Bruker acquisitions.
+  homepage_url: https://baronlab.ca/openscience/
+- id: strasbourg-icube
+  name: ICube Strasbourg (Julien Lamy / Dicomifier)
+  short_name: ICube / Dicomifier
+  institution: ICube Laboratory, Université de Strasbourg & CNRS
+  city: Strasbourg
+  country: FR
+  portal_url: https://github.com/lamyj
+  notes: Dicomifier Bruker-to-DICOM and DICOM-to-NIfTI conversion suite.
+- id: torino-cim
+  name: Molecular Imaging Center Torino (XNAT-PIC)
+  short_name: Torino CIM (XNAT-PIC)
+  institution: University of Torino
+  city: Torino
+  country: IT
+  notes: XNAT-PIC preclinical imaging archiving and Bruker-to-DICOM/XNAT upload toolkit.
+  homepage_url: https://www.cim.unito.it/website/research/research_MRI_seq.php
+- id: ucl-cabi-mrmd
+  name: Preclinical Converter & Reader Maintainers (UCL / South Carolina / Zurich / ShanghaiTech)
+  short_name: Bruker I/O Community
+  institution: Multi-Institution Preclinical MRI Community
+  country: INTL
+  notes: Academic groups maintaining open Bruker ParaVision converters, readers, viewers, and log utilities.
+- id: independent-contributors
+  name: Independent Contributors
+  short_name: Independent Contributors
+  institution: Unaffiliated & Individual Academic Contributors
+  country: INTL
+  notes: Individual sequence developers, hardware designers, and PCI-Community forum contributors not
+    grouped under a dedicated lab record.
+- id: cfin-aarhus
+  name: Center of Functionally Integrative Neuroscience (CFIN)
+  short_name: CFIN Aarhus
+  institution: Aarhus University
+  city: Aarhus
+  country: DK
+  portal_url: https://github.com/CFIN-High-Field-MRI
+  notes: High-field 9.4 T Bruker BioSpec awake rodent MRI cradles, habituation rigs, and 1H/31P hardware
+    designs.
+- id: neurospin-cea
+  name: NeuroSpin (CEA Saclay)
+  short_name: CEA NeuroSpin
+  institution: CEA Saclay / Université Paris-Saclay
+  city: Gif-sur-Yvette
+  country: FR
+  portal_url: https://github.com/neurospin
+  notes: Ultra-high-field preclinical MRI hardware (17.2 T), ex vivo 11.7 T reconstruction (phcp-reco),
+    and diffusion simulation (Ginkgo).
+- id: nyu-cbi
+  name: Center for Biomedical Imaging (CAI2R / Zhang & Yaghmazadeh Labs)
+  short_name: NYU Grossman CBI
+  institution: NYU Grossman School of Medicine
+  city: New York
+  country: US
+  notes: Preclinical 7 T Bruker mouse conditioning hardware, cardiovascular cine protocols, and brain
+    dMRI connectome protocols.
+- id: epfl-lifmet
+  name: Laboratory for Functional and Metabolic Imaging (LIFMET)
+  short_name: EPFL LIFMET
+  institution: École Polytechnique Fédérale de Lausanne (EPFL)
+  city: Lausanne
+  country: CH
+  notes: Open-source 3D-printable rodent MRI cradles and ultra-high-field preclinical MRI engineering.
+- id: eth-ini-grewe
+  name: Institute of Neuroinformatics (Grewe Lab — OpenMRScope)
+  short_name: ETH/UZH INI
+  institution: University of Zurich and ETH Zurich
+  city: Zurich
+  country: CH
+  notes: Open-source MR-compatible fluorescence microscopy (OpenMRScope), modular Bruker 7 T cradles,
+    and translation stages.
+- id: cfmm-western
+  name: Centre for Functional and Metabolic Mapping (CFMM / Everling & Menon)
+  short_name: Western CFMM
+  institution: Robarts Research Institute, Western University
+  city: London
+  country: CA
+  portal_url: https://gitlab.com/cfmm
+  notes: Awake mouse, rat, and marmoset 9.4 T Bruker BioSpec restraint systems, 8-channel RF coil CAD,
+    ex vivo holders, and heater hardware.
+- id: pitt-neuroimaging
+  name: Neuroimaging & Animal Imaging Center (Pirondini / Fisher / Pitt Radiology)
+  short_name: Univ. of Pittsburgh
+  institution: University of Pittsburgh
+  city: Pittsburgh
+  country: US
+  notes: Awake mouse olfactory fMRI cradles and SpIC3D ex vivo spinal cord 9.4 T / 11.7 T Bruker MRI protocols.
+- id: ibs-cnir-ksg
+  name: Center for Neuroscience Imaging Research (CNIR / Seong-Gi Kim Lab)
+  short_name: IBS CNIR (SKKU)
+  institution: Institute for Basic Science (IBS) & Sungkyunkwan University
+  city: Suwon
+  country: KR
+  notes: Ultrahigh-field 9.4 T and 15.2 T mouse optogenetic fMRI protocols and custom Bruker cradle designs.
+- id: cebsit-liang-lab
+  name: Zhifeng Liang Lab (Laboratory of Functional Neuroimaging)
+  short_name: CEBSIT / ION CAS
+  institution: Center for Excellence in Brain Science and Intelligence Technology (ION, Chinese Academy
+    of Sciences)
+  city: Shanghai
+  country: CN
+  portal_url: https://github.com/ZhifengLiangLab
+  notes: Awake mouse CryoProbe restraint CAD and HEAP-METRIC CSF flow phase-contrast sequences for Bruker
+    ParaVision 6.
+- id: mcgill-mni
+  name: Montreal Neurological Institute (MNI / Shmuel, Rudko & MICAlab)
+  short_name: McGill MNI
+  institution: McGill University
+  city: Montreal
+  country: CA
+  notes: Ex vivo 7 T mouse brain OpenSCAD holder pipelines, BIDSifyBruker converters, and BBB RARE-VTR
+    protocols.
+- id: bremen-mr
+  name: In Vivo MR & Chemical Process Engineering Group
+  short_name: Univ. of Bremen
+  institution: University of Bremen
+  city: Bremen
+  country: DE
+  notes: 3D-printed 7 T birdcage RF coil designs validated on Bruker BioSpec 70/20 systems.
+- id: unam-mpi-coils
+  name: UNAM Facultad de Ciencias & MPI for Intelligent Systems RF Coil Collaboration
+  short_name: UNAM / MPI-IS
+  institution: UNAM & Max Planck Institute for Intelligent Systems
+  city: Mexico City
+  country: MX
+  notes: 3D-printed dual-purpose birdcage RF coil CAD validated on 7 T and 15.2 T Bruker BioSpec systems.
+- id: ulm-small-animal-mri
+  name: Core Facility Small Animal MRI & Dept. of Internal Medicine II (QuE-MRT)
+  short_name: Ulm Univ. MRI
+  institution: Ulm University Medical Center
+  city: Ulm
+  country: DE
+  portal_url: https://github.com/QuE-MRT
+  notes: Open-source 13C reference phantom CAD designs for 11.7 T Bruker BioSpec systems.
+- id: grenoble-irmage-gipsa
+  name: IRMaGe / Gipsa-lab / Populse (Montigon & Becq)
+  short_name: IRMaGe Grenoble
+  institution: INSERM / CNRS / Université Grenoble Alpes
+  city: Grenoble
+  country: FR
+  portal_url: https://github.com/populse
+  notes: MRI File Manager Bruker converter (populse/mri_conv) and Phantom3D orientation calibration CAD.
+- id: hamburg-freiburg-biomed
+  name: University of Hamburg Biomimetics & UMC Freiburg Medical Physics
+  short_name: Hamburg / Freiburg
+  institution: University of Hamburg & University Medical Center Freiburg
+  city: Hamburg
+  country: DE
+  notes: Open-hardware 3D-printed climate chamber for 7 T Bruker PharmaScan 72 mm bores and post-mortem
+    9.4 T protocols.
+- id: kit-freiburg-mri
+  name: KIT Institute of Microstructure Technology & Freiburg IMTEK
+  short_name: KIT / Freiburg
+  institution: Karlsruhe Institute of Technology & University of Freiburg
+  city: Karlsruhe
+  country: DE
+  notes: In-bore pneumatic treadmill CAD and hardware rigs for 15.2 T Bruker BioSpec systems.
+- id: cyceron-caen
+  name: CYCERON Biomedical Imaging Platform (UMS 3408)
+  short_name: CYCERON Caen
+  institution: CNRS / Université de Caen Normandie
+  city: Caen
+  country: FR
+  notes: Co-maintainers of the CYCERON / McGill bruker2nifti_qa Bruker orientation and DWI reference phantom
+    datasets.
+- id: oxford-win-fmrib
+  name: Wellcome Centre for Integrative Neuroimaging (WIN / FMRIB Preclinical & MRS)
+  short_name: Oxford WIN / FMRIB
+  institution: University of Oxford
+  city: Oxford
+  country: GB
+  portal_url: https://git.fmrib.ox.ac.uk/preclinical-imaging
+  notes: Developers of spec2nii (NIfTI-MRS with native Bruker loader), spec2nii Bruker test fixtures,
+    and 7 T ex vivo dMRI and QSM/R2* pipelines.
+- id: oxford-oncology-rri
+  name: Preclinical Imaging Group (Kinchesh / Smart / Kersemans)
+  short_name: Oxford Oncology RRI
+  institution: Department of Oncology, University of Oxford
+  city: Oxford
+  country: GB
+  notes: Prospective cardio-respiratory gated steady-state and SPLICER multi-slice ParaVision 6.0.1 pulse
+    sequences archived under GPL-3.0 in Oxford ORA.
+- id: ibec-barcelona
+  name: Institute for Bioengineering of Catalonia (IBEC — CheShImP)
+  short_name: IBEC Barcelona
+  institution: Institute for Bioengineering of Catalonia
+  city: Barcelona
+  country: ES
+  notes: Automated Bruker ParaVision 360 1H/13C CSI/EPSI processing (CheShImP) and microfluidic phantom
+    validation datasets.
+- id: arizona-cardenas
+  name: Cárdenas Lab (University of Arizona)
+  short_name: Arizona Cárdenas
+  institution: University of Arizona
+  city: Tucson
+  country: US
+  notes: Public 7 T ParaVision 5.1 acidoCEST pH phantom raw Bruker datasets and ML analysis scripts.
+- id: cityuhk-bme
+  name: Department of Biomedical Engineering (CityUHK CEST Group)
+  short_name: CityUHK BME
+  institution: City University of Hong Kong
+  city: Hong Kong
+  country: HK
+  notes: 3 T ParaVision 6.0.1 creatine/BSA CEST phantom reference datasets and physics-informed neural
+    network analysis.
+- id: yale-mrrc-dmi
+  name: Yale Magnetic Resonance Research Center (de Graaf, De Feyter & BioImage Suite)
+  short_name: Yale MRRC
+  institution: Yale University School of Medicine
+  city: New Haven
+  country: US
+  homepage_url: https://medicine.yale.edu/lab/dmi/resources/software/
+  notes: Originators of Deuterium Metabolic Imaging (2H DMI) Bruker sequences, SLIM validation datasets,
+    and BioImage Suite Web Bruker test fixtures.
+- id: mpibc-tuebingen-cest
+  name: Erlangen / MPIBC Tübingen CEST Group (Zaiss, Mueller & Herz)
+  short_name: Erlangen / MPIBC CEST
+  institution: University Hospital Erlangen & Max Planck Institute for Biological Cybernetics
+  city: Tübingen
+  country: DE
+  portal_url: https://gitlab.com/SebMue
+  notes: Open-source CEST sequence building blocks (CEST_SBB), Pulseq-CEST hybrid generators for ParaVision
+    6/360, and the Pulseq-CEST protocol library.
+- id: cirp-nci
+  name: NCI Co-Clinical Imaging Research Resource Program (CIRP) & UPenn SAIF
+  short_name: NCI CIRP / UPenn
+  institution: National Cancer Institute / University of Michigan / University of Pennsylvania
+  city: Philadelphia
+  country: US
+  notes: Multicenter ice-water DWI phantom QA SOPs validated across 8 Bruker systems and abdominal radial
+    DCE/DWI ParaVision protocols.
+- id: parenchima-cost
+  name: COST Action PARENCHIMA (Renal MRI Consensus Network)
+  short_name: COST PARENCHIMA
+  institution: Max Delbrück Center for Molecular Medicine (MDC) & Pan-European Network
+  city: Berlin
+  country: DE
+  notes: Open-access CC-BY-4.0 preclinical renal MRI protocol handbook covering Bruker ParaVision T1,
+    T2/T2*, DWI, DCE, ASL, CEST, 23Na, and 19F.
+- id: nki-amsterdam
+  name: Netherlands Cancer Institute / Maastricht / Wageningen 19F MRI Collaboration
+  short_name: NKI Amsterdam
+  institution: Netherlands Cancer Institute (NKI)
+  city: Amsterdam
+  country: NL
+  notes: Peer-reviewed step-by-step 19F MRI acquisition SOPs for 7 T Bruker BioSpec systems.
+- id: northwestern-cami
+  name: Center for Advanced Molecular Imaging (CAMI)
+  short_name: Northwestern CAMI
+  institution: Northwestern University
+  city: Evanston
+  country: US
+  notes: Preclinical 9.4 T Bruker BioSpec mouse hindlimb T2 RARE and quantitative T2 mapping protocols.
+- id: aind-uw
+  name: Allen Institute for Neural Dynamics & University of Washington
+  short_name: Allen Inst. / UW
+  institution: Allen Institute for Neural Dynamics & University of Washington
+  city: Seattle
+  country: US
+  notes: 14 T vertical-bore Bruker structural mouse brain acquisition SOPs.
+- id: wcm-cancer-imaging
+  name: Weill Cornell Medicine Preclinical Imaging (Zhang, Kim & Kaplitt Labs)
+  short_name: Weill Cornell
+  institution: Weill Cornell Medicine
+  city: New York
+  country: US
+  portal_url: https://github.com/WCM-CancerImaging
+  notes: 3D-UTE-GRASP golden-angle radial DCE-MRI for ParaVision 360 v3.3 and dynamic mouse gut MRI protocols.
+- id: vhir-barcelona
+  name: Neurodegenerative Diseases Research Group (Vila Lab)
+  short_name: VHIR Barcelona
+  institution: Vall d'Hebron Research Institute (VHIR)
+  city: Barcelona
+  country: ES
+  notes: 7 T Bruker BioSpec neuromelanin-sensitive T1-weighted spin-echo mouse brain protocols.
+- id: apm-cas-wuhan
+  name: Zhou Group (State Key Laboratory of Magnetic Resonance and Atomic & Molecular Physics)
+  short_name: APM CAS Wuhan
+  institution: Innovation Academy for Precision Measurement Science and Technology (CAS)
+  city: Wuhan
+  country: CN
+  notes: 9.4 T Bruker hyperpolarized 129Xe Hyper-CEST MRI protocols.
+- id: umd-walczak
+  name: Walczak Lab (University of Maryland / JHU)
+  short_name: UMD Walczak Lab
+  institution: University of Maryland School of Medicine
+  city: Baltimore
+  country: US
+  notes: Real-time MRI-guided blood-brain barrier opening (BBBO) protocols and analysis software on 11.7
+    T Bruker PV6.0.1.
+- id: jhu-lu-wei
+  name: Lu & Wei Preclinical MRI Lab (Johns Hopkins)
+  short_name: JHU Lu / Wei Lab
+  institution: Johns Hopkins University School of Medicine
+  city: Baltimore
+  country: US
+  notes: 11.7 T mouse pCASL labeling efficiency and non-contrast mouse CMRO2 protocols and MATLAB toolkits.
+- id: copenhagen-ctn
+  name: Center for Translational Neuromedicine (Gomolka / Nedergaard)
+  short_name: Univ. Copenhagen CTN
+  institution: University of Copenhagen
+  city: Copenhagen
+  country: DK
+  notes: 9.4 T Bruker mouse 3D-CISS CSF volumetry protocols and automated segmentation scripts.
+- id: msu-iq
+  name: Institute for Quantitative Health Science and Engineering (IQ)
+  short_name: Michigan State IQ
+  institution: Michigan State University
+  city: East Lansing
+  country: US
+  notes: Multi-animal pancreatic tumor MRI acquisition protocols on ParaVision 360.
+- id: caltech-shapiro
+  name: Shapiro Lab / Gaensbauer (Caltech)
+  short_name: Caltech Shapiro
+  institution: California Institute of Technology
+  city: Pasadena
+  country: US
+  notes: TSER high-throughput 96-well plate CPMG T2 relaxometry ParaVision and Pulseq protocols.
+- id: tuhh-knopp-mrireco
+  name: Section for Biomedical Imaging (Tobias Knopp — MRIReco.jl / MRIFiles.jl)
+  short_name: TUHH / UKE Knopp
+  institution: Hamburg University of Technology & University Medical Center Hamburg-Eppendorf
+  city: Hamburg
+  country: DE
+  portal_url: https://github.com/MagneticResonanceImaging
+  notes: Maintainers of the Julia MRIFiles.jl Bruker ParaVision 6/360 raw reader and MRIReco.jl reconstruction
+    framework.
+- id: itk-isc
+  name: Insight Software Consortium (ITK / ITKIOBruker)
+  short_name: ITK Consortium
+  institution: Insight Software Consortium
+  country: INTL
+  portal_url: https://github.com/InsightSoftwareConsortium/ITK
+  notes: Maintainers of the official C++ ITKIOBruker module powering SimpleITK, ANTs, and 3D Slicer Bruker
+    2dseq loading.
+- id: fraunhofer-ibmt
+  name: Fraunhofer Institute for Biomedical Engineering (IBMT)
+  short_name: Fraunhofer IBMT
+  institution: Fraunhofer IBMT
+  city: Sulzbach
+  country: DE
+  notes: Developers of the classic ImageJ/Fiji BrukerOpener plugin for 2dseq and raw Bruker directory
+    reading.
+- id: kcl-tobias-wood
+  name: Neuroimaging Physics (Tobias C. Wood — King's College London)
+  short_name: KCL Tobias Wood
+  institution: King's College London
+  city: London
+  country: GB
+  portal_url: https://github.com/spinicist
+  notes: Author of nanconvert (C++ ITK Bruker converter) and core contributor to ITKIOBruker.
+- id: ismrmrd-consortium
+  name: ISMRMRD Consortium
+  short_name: ISMRMRD
+  institution: ISMRM Raw Data Format Consortium
+  country: INTL
+  portal_url: https://github.com/ismrmrd
+  notes: Maintainers of the official C++ bruker_to_ismrmrd converter from Bruker raw k-space to ISMRMRD.
+- id: uq-chuang-lab
+  name: Kai-Hsiang Chuang Lab (Queensland Brain Institute)
+  short_name: UQ Chuang Lab
+  institution: University of Queensland
+  city: Brisbane
+  country: AU
+  portal_url: https://github.com/ChuangMRILab
+  notes: Offline multiband SMS-EPI Slice-GRAPPA reconstruction and Bruker-to-NIfTI utilities for ParaVision
+    6.0.1.
+- id: sunnybrook-near-fida
+  name: Jamie Near Lab & CoMP-MRS Consortium (FID-A)
+  short_name: Sunnybrook / CoMP-MRS
+  institution: Sunnybrook Research Institute, University of Toronto (originated at McGill Douglas CIC)
+  city: Toronto
+  country: CA
+  portal_url: https://github.com/CIC-methods/FID-A
+  notes: Developers of FID-A MRS simulation/processing toolkit and the multi-site preclinical CoMP-MRS
+    Bruker framework.
+- id: jhu-oeltzschner
+  name: Georg Oeltzschner Lab (Osprey MRS)
+  short_name: JHU Osprey
+  institution: Johns Hopkins University School of Medicine
+  city: Baltimore
+  country: US
+  portal_url: https://github.com/schorschinho/osprey
+  notes: Developers of the open-source Osprey MRS quantification suite with native Bruker FID loading.
+- id: bham-wilson-spant
+  name: Martin Wilson MRS Group (spant)
+  short_name: Univ. Birmingham spant
+  institution: University of Birmingham
+  city: Birmingham
+  country: GB
+  portal_url: https://github.com/martin3141/spant
+  notes: Maintainers of the CRAN R spant spectroscopy analysis package featuring native Bruker ParaVision
+    readers.
+- id: ucsf-hmtrc
+  name: Hyperpolarized MRI Technology Resource Center (HMTRC / Larson, Sriram & Viswanath)
+  short_name: UCSF HMTRC
+  institution: University of California, San Francisco
+  city: San Francisco
+  country: US
+  homepage_url: https://hyperpolarizedmri.ucsf.edu/research-tools-dissemination
+  portal_url: https://github.com/UCSF-HMTRC
+  notes: NIH P41 center sharing hyperpolarized 13C Bruker pulse sequences, SPSP RF pulse designers, and
+    2H-CSI / 13C-EPSI analysis toolkits.
+- id: mircen-sammba
+  name: MIRCen Preclinical Neuroimaging (Marc Dhenain — Sammba-MRI)
+  short_name: CEA/INSERM MIRCen
+  institution: CEA / INSERM / CNRS MIRCen
+  city: Fontenay-aux-Roses
+  country: FR
+  portal_url: https://github.com/sammba-mri
+  notes: Developers of the Sammba-MRI small-mammal neuroimaging Python library with native Bruker DICOM
+    conversion.
+- id: hiim-zagreb
+  name: Croatian Institute for Brain Research (HIIM — suMRak)
+  short_name: HIIM Zagreb
+  institution: University of Zagreb School of Medicine
+  city: Zagreb
+  country: HR
+  portal_url: https://github.com/hiim-hr
+  notes: Developers of the suMRak preclinical brain MRI desktop GUI natively importing Bruker ParaVision
+    study folders.
+- id: creatis-lyon
+  name: CREATIS / PILoT Preclinical Imaging Platform (Grenier & Van Reeth)
+  short_name: CREATIS Lyon
+  institution: CREATIS (CNRS UMR 5220 / INSERM U1294 / INSA Lyon / Université Claude Bernard Lyon 1)
+  city: Villeurbanne
+  country: FR
+  notes: ParaVision parameter debugging tools (ParsMon.py), pvcmd macro templates, and GRAPE-MRI optimal-control
+    RF pulse design for PV360.
+- id: leipzig-odin
+  name: ODIN Development Team (Thies H. Jochimsen et al.)
+  short_name: Leipzig ODIN
+  institution: Max Planck Institute for Human Cognitive and Brain Sciences / University Hospital Leipzig
+  city: Leipzig
+  country: DE
+  notes: Developers of the C++ vendor-independent ODIN MRI sequence programming and simulation framework
+    with ParaVision driver architecture.
+- id: tum-glaser-group
+  name: Steffen J. Glaser Group (Optimal Control in Magnetic Resonance)
+  short_name: TUM Glaser Group
+  institution: Technical University of Munich (TUM)
+  city: Munich
+  country: DE
+  notes: Developers of Julia GRAPE optimal-control RF pulse designers (GrapeMR.jl) exporting Bruker .exc
+    shapes.
+- id: kuprov-spinach
+  name: Ilya Kuprov Spin Dynamics Group (Spinach)
+  short_name: Weizmann Spinach
+  institution: Weizmann Institute of Science
+  city: Rehovot
+  country: IL
+  portal_url: https://github.com/IlyaKuprov/Spinach
+  notes: Maintainers of the Spinach spin-dynamics and MRI/GRAPE optimal-control simulation library with
+    Bruker shape export.
+- id: dmrai-lab
+  name: dmrai-lab (Rutger Fick)
+  short_name: dmrai-lab
+  institution: dmrai-lab
+  country: INTL
+  portal_url: https://github.com/dmrai-lab
+  notes: Hardware-constrained diffusion waveform optimization and Monte-Carlo simulation suites with Bruker
+    preclinical hardware presets.
+- id: cenir-icm-paris
+  name: CENIR-ICM Paris (Benoît Béranger)
+  short_name: CENIR-ICM Paris
+  institution: Centre de NeuroImagerie de Recherche (CENIR), Institut du Cerveau (ICM)
+  city: Paris
+  country: FR
+  notes: Developers of MATLAB Bloch RF pulse simulation tools natively parsing Bruker .exc/.rfc/.inv shapes.
+- id: muenster-radiology
+  name: University of Münster Clinic of Radiology (Chris Lippe — MRax)
+  short_name: Univ. Münster MRI
+  institution: University of Münster
+  city: Münster
+  country: DE
+  notes: Developers of the JAX differentiable quantitative MRI framework MRax with native Bruker ParaVision
+    and Pulseq importers.
+- id: umn-cmrr
+  name: Center for Magnetic Resonance Research (CMRR / Garwood & Idiyatullin)
+  short_name: UMN CMRR
+  institution: University of Minnesota
+  city: Minneapolis
+  country: US
+  homepage_url: https://downloads.cmrr.umn.edu/software/package/swift/
+  portal_url: https://license.umn.edu/product/swift-software-for-bruker-mri-systems
+  notes: Originators of SWIFT and MB-SWIFT zero-echo-time pulse sequences and reconstruction packages
+    for Bruker ParaVision systems.
+- id: nauerth-intragator
+  name: Arno Nauerth (IntraGator / ExtraGator)
+  short_name: Arno Nauerth
+  institution: Independent Preclinical MRI Developer (PCI-Community)
+  country: DE
+  notes: Developer of the free IntraGator and ExtraGator self-gating navigator monitoring and retrospective
+    motion optimization tools for Bruker ParaVision.

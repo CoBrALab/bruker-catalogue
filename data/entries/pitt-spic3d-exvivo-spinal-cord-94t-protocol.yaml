@@ -1,0 +1,54 @@
+id: pitt-spic3d-exvivo-spinal-cord-94t-protocol
+title: SpIC3D Ex Vivo High-Resolution Human Cadaver Spinal Cord MRI Protocol (9.4 T Bruker AV3 HD)
+categories:
+- protocol
+summary: University of Pittsburgh protocols.io SOP for ex vivo tissue preparation and high-resolution
+  FLASH/RARE imaging of human cadaver spinal cord on a 9.4 T Bruker AVANCE AV3 HD MicroImaging system
+  as part of the SpIC3D 3D spinal visualization pipeline.
+research_group_ids:
+- pitt-neuroimaging
+modalities:
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+- rare_tse
+species_anatomy:
+- spinal_cord
+- ex_vivo_tissue
+tags:
+- parameter_specification
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Acquired on Bruker AVANCE AV3 HD 9.4 T MicroImaging system.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T Bruker AVANCE AV3 HD MicroImaging system (plus 3 T comparison note).
+access:
+  mode: open_download
+  instructions: Access full protocol on protocols.io (DOI 10.17504/protocols.io.bp2l6x86zlqe/v1).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: protocol_page
+  url: https://www.protocols.io/view/high-resolution-imaging-of-the-human-cadaver-spina-bp2l6x86zlqe/v1
+  reachability: public
+  notes: Published 2023-09-29, CC-BY-4.0.
+last_verified: '2026-12-02'
+short_name: SpIC3D 9.4 T Spinal Cord
+included_methods:
+- Ex vivo spinal cord sample prep
+- High-resolution 3D FLASH and RARE spinal cord MRI
+citations:
+- bibkey: delbrocco2023high
+  role: primary_method
+- bibkey: liang2025spic3d
+  role: application

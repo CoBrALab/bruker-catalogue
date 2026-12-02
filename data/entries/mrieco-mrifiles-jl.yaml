@@ -1,0 +1,64 @@
+id: mrieco-mrifiles-jl
+title: MRIFiles.jl & MRIReco.jl (Julia Bruker Raw Reader & MRI Reconstruction)
+categories:
+- software
+summary: Open-source Julia MRI reconstruction framework and companion MRIFiles.jl I/O package. MRIFiles.jl
+  natively parses Bruker ParaVision 6 and ParaVision 360 raw k-space, 2dseq images, and JCAMP-DX headers
+  for direct reconstruction in MRIReco.jl.
+research_group_ids:
+- tuhh-knopp-mrireco
+- crmsb-bordeaux
+modalities:
+- general_multi_modality
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- converter_reader
+- reconstruction
+- julia
+- ismrmrd
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/MagneticResonanceImaging/MRIReco.jl.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No explicit LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/MagneticResonanceImaging/MRIReco.jl
+  reachability: public
+- role: package_registry
+  url: https://juliahub.com/ui/Packages/General/MRIFiles
+  reachability: public
+- role: source_repo
+  url: https://github.com/MagneticResonanceImaging/MRIReco.jl/tree/master/MRIFiles
+  reachability: public
+last_verified: '2026-12-02'
+short_name: MRIFiles.jl / MRIReco.jl
+usage_notes: Dedicated MRIFiles/src/Bruker/ modules (Bruker.jl, BrukerSequencePV6.jl, BrukerSequence360.jl,
+  Jcampdx.jl) validated against MRIRecoTestData.
+citations:
+- bibkey: knopp2021mrireco
+  role: primary_method
+relations:
+- target_id: mrieco-test-data
+  type: processes
+  notes: Julia Bruker reader and reconstruction package validated on MRIRecoTestData.

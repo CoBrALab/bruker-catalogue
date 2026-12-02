@@ -1,0 +1,58 @@
+id: isi-tcn-gradient-phantom-dataset
+title: ISI CAS Brno Spherical Water Phantom Gradient-Waveform & Radial MRI Raw Bruker Dataset
+categories:
+- reference_dataset
+summary: CC-BY-4.0 raw Bruker MRI benchmark archive (29.7 GB) acquired on a 55 mm spherical distilled-water
+  phantom for gradient pulse-shape characterization, GIRF/eddy-current preemphasis evaluation, and Temporal
+  Convolutional Network (TCN) trajectory prediction in radial MRI.
+research_group_ids:
+- isi-brno
+modalities:
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+- qc
+paravision_support:
+- generation: unspecified
+  status: unknown
+field_strength:
+  status: unspecified
+  hardware_notes: unspecified
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://zenodo.org/records/22673415.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://zenodo.org/records/22673415
+  reachability: public
+- role: publication
+  url: https://doi.org/10.5281/zenodo.21283063
+  reachability: public
+- role: source_repo
+  url: https://github.com/isi-nmr/TCN_Paper2026
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: vitou2026optimizati
+  role: primary_method
+- bibkey: vitou2026supporting
+  role: dataset
+usage_notes: Pure spherical distilled-water phantom calibration and trajectory-benchmark dataset preserving
+  original Bruker raw acquisition files (acqp, method, rawdata.job0, 2dseq, visu_pars, gradMap.ppg) for
+  gradient hardware modeling and radial reconstruction validation.
+relations:
+- target_id: isi-tcn-gradient-prediction
+  type: validates
+  notes: 29.7 GB water phantom raw Bruker dataset for TCN/GIRF gradient modeling.

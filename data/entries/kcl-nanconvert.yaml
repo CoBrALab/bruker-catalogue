@@ -1,0 +1,45 @@
+id: kcl-nanconvert
+title: nanconvert (C++ Command-Line Bruker ParaVision Format Converter)
+categories:
+- software
+summary: Fast C++ command-line utility built on ITK to convert Bruker ParaVision 2dseq image volumes into
+  standard NIfTI and ITK-supported neuroimaging formats with accurate geometry.
+research_group_ids:
+- kcl-tobias-wood
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- converter_reader
+- cpp_c
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/spinicist/nanconvert.
+  delivery_method: public_repo
+licensing:
+  code_license: MPL-2.0
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/spinicist/nanconvert
+  reachability: public
+last_verified: '2026-12-02'
+short_name: nanconvert
+usage_notes: Built specifically for Bruker ParaVision format conversion by the author of the ITKIOBruker
+  PV6 update; actively maintained through late 2025.

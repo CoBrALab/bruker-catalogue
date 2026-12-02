@@ -1,0 +1,67 @@
+id: torino-cim-cw-cest-rare
+title: Torino CIM Single-Shot Single-Slice CW-CEST RARE Sequence
+short_name: CIM CW-CEST RARE
+categories:
+- pulse_sequence
+summary: Centric-encoded single-shot RARE sequence with an internal frequency-offset loop and modified
+  Magnetization Transfer module developed at University of Torino CIM to acquire a full CW-CEST Z-spectrum
+  in one Bruker ParaVision scan.
+research_group_ids:
+- torino-cim
+modalities:
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+species_anatomy:
+- liver_abdomen
+- tumor_oncology
+paravision_support:
+- generation: pv5
+  status: tested
+  versions:
+  - '5.1'
+  notes: Originally developed for Bruker ParaVision 5.1 RARE with a modified Magnetization Transfer module.
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Active download link for ParaVision 6.0.1 is provided on the CIM UniTo portal.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: Validated at 7 T for in vivo mouse kidney iopamidol CEST pH mapping in Longo et al.
+    (MRM 2011).
+access:
+  mode: open_with_agreement
+  instructions: Complete the free researcher registration form on the University of Torino Molecular Imaging
+    Center MRI Sequence Development page to download the ParaVision 6.0.1 CW-CEST RARE package.
+  request_channels:
+  - web_form
+  delivery_method: direct_archive
+licensing:
+  code_license: custom
+  sequence_terms: bruker_pci
+  acknowledgement_text: Please cite Longo DL et al., Magn Reson Med 2011;65:202-211 (doi:10.1002/mrm.22608).
+  notes: Distributed under University of Turin Molecular Imaging Center (CIM) academic registration terms.
+known_upstream_caveats:
+- Portal hosts a ParaVision 6.0.1 download link; ParaVision 360 users should use the multislice successor
+  (torino-cim-multislice-cest-rare).
+distributions:
+- role: download_portal
+  url: https://www.cim.unito.it/website/research/research_MRI_seq.php
+  reachability: public
+  notes: Official University of Torino CIM MRI Sequence Development registration and download page.
+family_id: torino-cim-cest-rare
+relations:
+- target_id: jhu-cest-rare
+  type: alternative_to
+  notes: Alternative single-shot continuous-wave CEST RARE implementation for Bruker scanners.
+citations:
+- bibkey: longo2011iopamidol
+  role: primary_method
+last_verified: '2026-12-02'

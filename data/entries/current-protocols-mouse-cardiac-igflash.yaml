@@ -1,0 +1,53 @@
+id: current-protocols-mouse-cardiac-igflash
+title: Mouse Cardiovascular Self-Gated Cine MRI Protocol (Current Protocols 2024, 7 T BioSpec PV6.0.1)
+categories:
+- protocol
+summary: Current Protocols step-by-step guide for mouse cardiovascular imaging featuring 2D self-gated
+  IntraGate FLASH (Ig-FLASH) cardiac cine MRI acquisition on a 7 T Bruker BioSpec 70/30 Avance-III console
+  running ParaVision 6.0.1.
+research_group_ids:
+- nyu-cbi
+modalities:
+- ssfp_cardiac_motion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+species_anatomy:
+- heart_cardiac
+tags:
+- parameter_specification
+- motion_correction
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Verified on 7 T Bruker BioSpec 70/30 Avance-III running ParaVision 6.0.1.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T Bruker BioSpec 70/30 (300 MHz, Avance-III console).
+access:
+  mode: open_download
+  instructions: Access protocol paper via DOI 10.1002/cpz1.1116 (author manuscript in PMC11371386).
+  delivery_method: direct_archive
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: Published in Current Protocols (Wiley); author manuscript accessible via PMC11371386.
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.1002/cpz1.1116
+  reachability: network_restricted_403
+  notes: Current Protocols (2024), PMC11371386.
+last_verified: '2026-12-02'
+short_name: Mouse Cardiac Ig-FLASH Protocol
+included_methods:
+- 2D self-gated IntraGate FLASH (Ig-FLASH) short-axis and long-axis cardiac cine MRI
+citations:
+- bibkey: phoon2024mouse
+  role: primary_method

@@ -1,0 +1,66 @@
+id: camri-invspect-vti-t1
+title: invSpect (Spectroscopic Variable-TI Inversion-Recovery T1 Measurement Sequence)
+short_name: invSpect
+categories:
+- pulse_sequence
+summary: Custom Bruker ParaVision 6.0.1 spectroscopic variable-inversion-time (VTI) T1 relaxometry user
+  method (invSpect) modified from Bruker's stock NSPECT sequence for non-localized spin-lattice relaxivity
+  measurements.
+research_group_ids:
+- unc-camri-brkraw
+included_methods:
+- invSpect
+modalities:
+- t1_t2_relaxometry
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- phantom_calibration
+tags:
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Modified from Bruker NSPECT on ParaVision 6.0.1; repository contains invSpect.c, invSpect.ppg,
+    backbone.c, BaseLevelRelations.c, RecoRelations.c, parsRelations.c, initMeth.c, and invSpect.xml.
+field_strength:
+  status: unspecified
+  hardware_notes: Used for phantom/in vitro spectroscopic T1 relaxivity measurements in MacKinnon et al.
+    (MRM 2021).
+access:
+  mode: open_download
+  instructions: Clone or download mjmackin/Spectroscopic-VTI-T1 (or the CAMRIatUNC fork) from GitHub and
+    compile invSpect under ParaVision 6.0.1.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: bruker_pci
+  notes: No LICENSE file in repository. Derived directly from Bruker's stock NSPECT ParaVision 6.0.1 method.
+known_upstream_caveats:
+- No LICENSE file in the GitHub repository.
+- Upstream repository commits pre-compiled .o and .so object binaries alongside C/PPG source files; clean
+  and recompile on the target PV6.0.1 console.
+- Zenodo DOI badge in the upstream README currently returns HTTP 404.
+distributions:
+- role: source_repo
+  url: https://github.com/mjmackin/Spectroscopic-VTI-T1
+  reachability: public
+  notes: Upstream public GitHub repository (Martin J. MacKinnon) with ParaVision 6.0.1 invSpect source
+    and PPG files.
+- role: mirror_fork
+  url: https://github.com/CAMRIatUNC/Spectroscopic-VTI-T1
+  reachability: public
+  notes: Institutional fork hosted under UNC CAMRI GitHub organization.
+citations:
+- bibkey: mackinnon2021superoxide
+  role: primary_method
+last_verified: '2026-12-02'

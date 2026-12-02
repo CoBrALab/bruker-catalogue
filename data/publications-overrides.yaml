@@ -14,3 +14,18 @@ overrides:
     verified_date: "2026-12-02"
     publisher_url: "https://onlinelibrary.wiley.com/doi/10.1002/mrm.26235"
     notes: "Wiley MRM 2017 article carries proprietary Wiley TDM terms rather than CC-BY; OpenAlex primary_location falsely reported cc-by."
+  boehmsturm2025peer:
+    license_uri: "https://creativecommons.org/licenses/by/4.0/"
+    verified_date: "2026-12-02"
+    publisher_url: "https://www.protocols.io/view/2-deoxy-d-glucose-chemical-exchange-sensitive-spin-g3sfbynbp"
+    notes: "Both Crossref (CC-BY-4.0) and PMC (PMC9542588) confirm CC-BY-4.0; OpenAlex primary_location omitted/mismapped license."
+  maxouri2023applicatio:
+    license_uri: "https://creativecommons.org/licenses/by/4.0/"
+    verified_date: "2026-12-02"
+    publisher_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10636348/"
+    notes: "Both Crossref vor (CC-BY-4.0) and PMC (PMC10636348) confirm CC-BY-4.0 for BJR|Open; OpenAlex primary_location disagreed."
+  quansahamissah2026open:
+    decision: ineligible
+    verified_date: "2026-12-02"
+    publisher_url: "https://doi.org/10.1523/ENEURO.0390-25.2026"
+    notes: "Crossref vor records CC-BY-NC-SA-4.0; omitted under fail-closed ADR-0001 CC-BY/CC0-only rule."

@@ -1,0 +1,62 @@
+id: ibec-cheshimp-mrsi-validation-dataset
+title: CheShImP Bruker ParaVision 360 1H & 13C CSI/EPSI Validation Dataset
+categories:
+- reference_dataset
+summary: CC0-1.0 validation dataset (986 files) acquired on a Bruker 3 T BioSpec scanner running ParaVision
+  360 v3.4 containing native Bruker proton and 13C CSI/EPSI spectroscopic imaging directories from microfluidic
+  platforms, enzymatic reactions, water/DMSO Eppendorf phantoms, and unfertilized eggs to validate CheShImP.
+research_group_ids:
+- ibec-barcelona
+modalities:
+- metabolic_dmi_hp
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 13C
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+- qc
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.4
+field_strength:
+  status: verified
+  values_tesla:
+  - 3.0
+  hardware_notes: 3.0 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://dataverse.csuc.cat/citation?persistentId=doi:10.34810/data2815.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC0-1.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://dataverse.csuc.cat/citation?persistentId=doi:10.34810/data2815
+  reachability: public
+- role: source_repo
+  url: https://github.com/DavidGomezCabeza/CheShImP
+  reachability: public
+- role: archive
+  url: https://zenodo.org/records/24144876
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: gomezcabeza2025replicatio
+  role: dataset
+usage_notes: Explicit software-validation dataset built to verify automated CSI and EPSI reconstruction
+  and MRI overlay processing in CheShImP using physical microfluidic and water/DMSO phantoms on ParaVision
+  360.3.4.
+relations:
+- target_id: cheshimp-mrsi
+  type: validates
+  notes: PV360.3.4 1H/13C CSI/EPSI phantom validation archive for CheShImP.

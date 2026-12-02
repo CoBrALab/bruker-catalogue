@@ -1,0 +1,56 @@
+id: wcm-3d-ute-grasp
+title: 3D-UTE-GRASP (Golden-Angle Radial Compressed-Sensing DCE Reconstruction for PV360.3.3)
+categories:
+- software
+- protocol
+- pulse_sequence
+summary: Offline gpuNUFFT compressed-sensing image reconstruction scripts and Bruker ParaVision 360 v3.3
+  pulse-sequence modification guides for rapid golden-angle 3D radial UTE-GRASP dynamic contrast-enhanced
+  (DCE) small-animal MRI.
+research_group_ids:
+- wcm-cancer-imaging
+modalities:
+- dce_dsc_contrast
+- ute_zte_short_t2
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- ute_radial
+species_anatomy:
+- whole_body_preclinical
+- tumor_oncology
+tags:
+- reconstruction
+- compressed_sensing
+- matlab
+- cpp_c
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.3.3
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/WCM-CancerImaging/3D-UTE-GRASP.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/WCM-CancerImaging/3D-UTE-GRASP
+  reachability: public
+last_verified: '2026-12-02'
+short_name: 3D-UTE-GRASP
+usage_notes: Explicitly built and tested for Bruker ParaVision 360 v3.3 single- and double-echo 3D UTE
+  acquisitions, bundling reconstruction scripts and installation documentation.
+citations:
+- bibkey: zhang2019rapid
+  role: primary_method
+included_methods:
+- graspUTE3D

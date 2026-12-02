@@ -1,0 +1,57 @@
+id: star-protocols-mouse-optofmri-7t-pharmascan
+title: Optimized Mouse Whole-Brain Opto-fMRI Protocol on 7 T PharmaScan CryoProbe (STAR Protocols 2022)
+categories:
+- protocol
+summary: ETH Zurich STAR Protocols workflow detailing anesthesia stabilization, CryoProbe setup, ParaVision
+  MAPSHIM shimming, and whole-brain GE-EPI optogenetic fMRI on a 7 T Bruker PharmaScan, paired with an
+  open Zenodo reference dataset.
+research_group_ids:
+- eth-samri
+modalities:
+- fmri_functional
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- mouse_brain
+tags:
+- parameter_specification
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Verified on Bruker PharmaScan 7 T with Bruker CryoProbe running ParaVision.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: Bruker PharmaScan 7 T with cryogenic coil and small-animal cradle.
+access:
+  mode: open_download
+  instructions: Read open-access protocol via DOI 10.1016/j.xpro.2022.101761 (PMC9568887); companion example
+    opto-fMRI data on Zenodo record 6770220.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+  notes: Companion Zenodo record 6770220 is CC-BY-4.0; STAR Protocols article is CC-BY-NC-ND-4.0.
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.1016/j.xpro.2022.101761
+  reachability: public
+  notes: STAR Protocols (2022), PMC9568887.
+- role: zenodo_record
+  url: https://zenodo.org/records/6770220
+  reachability: public
+  notes: Companion T1w and BOLD opto-fMRI dataset (CC-BY-4.0).
+last_verified: '2026-12-02'
+short_name: ETH Mouse Opto-fMRI 7 T
+included_methods:
+- MAPSHIM localized shimming
+- Whole-brain GE-EPI opto-fMRI
+citations:
+- bibkey: grimm2022optimized
+  role: primary_method

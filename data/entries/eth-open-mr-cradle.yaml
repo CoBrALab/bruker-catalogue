@@ -1,0 +1,54 @@
+id: eth-open-mr-cradle
+title: open_mr_cradle (3D-Printable Behaving/Awake Mouse Cradle for Multimodal MRI and Calcium Imaging)
+categories:
+- hardware_cad
+summary: Open-source GPL-3.0 3D CAD assembly for an awake/behaving mouse MRI cradle tailored to combined
+  optical calcium imaging and BOLD fMRI in a Bruker BioSpec 70/20 USR, paired with the open_behaviorwheel
+  habituation wheel repository.
+research_group_ids:
+- eth-ini-grewe
+modalities:
+- fmri_functional
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- cad_model
+- animal_holder
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Physical CAD/hardware model independent of ParaVision software version.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T (Bruker BioSpec 70/20 USR with BGA 9SHP 90 mm gradient insert)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://github.com/rlemubaghs/open_mr_cradle.
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/rlemubaghs/open_mr_cradle
+  reachability: public
+- role: source_repo
+  url: https://github.com/rlemubaghs/open_behaviorwheel
+  reachability: public
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13441971/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: ubaghs2026simultaneo
+  role: primary_method
+usage_notes: Standalone GPL-3.0 CAD repository for a behaving mouse MRI cradle validated on a Bruker BioSpec
+  70/20 USR 7 T system.

@@ -1,0 +1,73 @@
+id: torino-cim-multislice-cest-rare
+title: Torino CIM Fast Multislice 3D MRI-CEST pH RARE Sequence
+short_name: CIM Multislice CEST-RARE
+categories:
+- pulse_sequence
+summary: Centric-encoded single-shot RARE multislice CEST pulse sequence developed at University of Torino
+  CIM that splits saturation into a long initial pulse plus short inter-slice restore pulses for 3D tumor
+  and kidney pH mapping on ParaVision 6.0.1, 360.1.1, and 360.2.
+research_group_ids:
+- torino-cim
+modalities:
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+species_anatomy:
+- tumor_oncology
+- liver_abdomen
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Dedicated download link for ParaVision 6.0.1 listed on the CIM UniTo MRI Sequence Development
+    page.
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.1
+  - pv360.2
+  notes: Dedicated download links for ParaVision 360.1.1 and ParaVision 360.2 listed on the CIM UniTo
+    portal.
+field_strength:
+  status: unspecified
+  hardware_notes: Developed for preclinical Bruker MRI-CEST pH imaging (Villano et al., MRM 2021); compatible
+    across preclinical field strengths with agent-specific offset tuning.
+access:
+  mode: open_with_agreement
+  instructions: Complete the free researcher registration form on the University of Torino Molecular Imaging
+    Center MRI Sequence Development page to unlock downloads for ParaVision 6.0.1, 360.1.1, or 360.2.
+  request_channels:
+  - web_form
+  delivery_method: direct_archive
+licensing:
+  code_license: custom
+  sequence_terms: bruker_pci
+  acknowledgement_text: Please cite Villano D et al., Magn Reson Med 2021;85:1335-1349 (doi:10.1002/mrm.28516).
+  notes: Distributed under University of Turin Molecular Imaging Center (CIM) academic registration terms.
+usage_notes: Packages include sequence files and installation/first-use instructions for 3D multislice
+  CEST pH imaging.
+known_upstream_caveats:
+- Portal currently lists downloads up to ParaVision 360.2; ParaVision 360.3.x compatibility is not stated.
+distributions:
+- role: download_portal
+  url: https://www.cim.unito.it/website/research/research_MRI_seq.php
+  reachability: public
+  notes: Official University of Torino CIM MRI Sequence Development registration and download page.
+family_id: torino-cim-cest-rare
+relations:
+- target_id: torino-cim-cw-cest-rare
+  type: supersedes
+  notes: Extends the earlier single-slice CW-CEST RARE method to fast 3D multislice CEST imaging with
+    inter-slice restore saturation pulses.
+- target_id: jhu-cest-rare
+  type: alternative_to
+  notes: Alternative Bruker CEST-RARE implementation optimized for fast multislice 3D pH imaging.
+citations:
+- bibkey: villano2021fast
+  role: primary_method
+last_verified: '2026-12-02'

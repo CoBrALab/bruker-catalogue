@@ -1,0 +1,49 @@
+id: pci-calculated-rf-pulse-method-template
+title: In-Method Calculated RF Pulse Array Pattern for PV7/PV360 (PCI-Community)
+short_name: Calculated RF Array Template
+categories:
+- framework_template
+summary: ParaVision 7 and PV360 v3.x C/C++ method-development pattern (Jiri Vitous, ISI-CAS Brno) showing
+  how to populate calculated RF pulse amplitude/phase arrays dynamically inside a method (PVM_RF_PULSE.Shape,
+  STB_CheckRFPulse, ATB_SetRFPulse) without external wave files.
+research_group_ids:
+- isi-brno
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- cpp_c
+- rf_shape_library
+paravision_support:
+- generation: pv7
+  status: tested
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: 'Sign in to Bruker PCI-Community and view the C/C++ calculated RF pulse pattern in topic
+    #1485 (and pars_layout waveform-export companion in topic #1276).'
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: NONE
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/1485
+  reachability: login_gated
+  notes: In-method calculated RF pulse array C/C++ pattern.
+- role: forum_topic
+  url: https://pci-community.com/t/1276
+  reachability: login_gated
+  notes: Companion pars_layout ExcPulseShape export tip.
+last_verified: '2026-12-02'

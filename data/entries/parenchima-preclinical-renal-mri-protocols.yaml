@@ -1,0 +1,78 @@
+id: parenchima-preclinical-renal-mri-protocols
+title: 'PARENCHIMA Preclinical MRI of the Kidney: Open-Access Bruker ParaVision Protocol Volume'
+categories:
+- protocol
+summary: COST Action PARENCHIMA CC-BY-4.0 open-access Methods in Molecular Biology volume providing step-by-step
+  Bruker ParaVision acquisition and analysis protocols for rodent kidney MRI across setup/shimming, volumetry,
+  T1 RARE-VTR, T2/T2* MGE/MSME, DWI/IVIM, DCE-MRI, ASL perfusion, CEST pH, 23Na, and 19F MRI.
+research_group_ids:
+- parenchima-cost
+modalities:
+- structural_anatomical
+- t1_t2_relaxometry
+- diffusion
+- dce_dsc_contrast
+- perfusion_asl
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+- 19F
+- 23Na
+readouts:
+- rare_tse
+- flash_gre
+- mese_msme
+- epi
+species_anatomy:
+- liver_abdomen
+- whole_body_preclinical
+tags:
+- parameter_specification
+- analysis
+- denoising
+- qc
+paravision_support:
+- generation: pv6
+  status: tested
+  notes: Chapters detail explicit adaptations of default Bruker ParaVision 6 scan programs (e.g., T1map_RARE
+    VTR, MGE, MSME, DWI, FAIR ASL, CEST, 23Na, 19F).
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  - 9.4
+  range_tesla:
+    min: 3.0
+    max: 9.4
+  hardware_notes: Covers high-field preclinical Bruker BioSpec 7 T and 9.4 T rodent kidney setups plus
+    translational 3 T guidance.
+access:
+  mode: open_download
+  instructions: Download open-access chapters or full book PDF directly via Springer DOI 10.1007/978-1-0716-0978-1.
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.1007/978-1-0716-0978-1
+  reachability: public
+  notes: Springer Open Access Methods in Molecular Biology Vol. 2216 (CC-BY-4.0).
+last_verified: '2026-12-02'
+short_name: PARENCHIMA Renal Protocols
+included_methods:
+- 'Ch. 20: Essential Practical Steps (double-oblique localization, local shimming, TOF)'
+- 'Ch. 21: Renal Volume MRI'
+- 'Ch. 22: Renal T1 Mapping (2D RARE-VTR / IR)'
+- 'Ch. 23: Renal T2* and T2 Mapping (MGE / MSME)'
+- 'Ch. 24: Renal Diffusion MRI (ADC / IVIM)'
+- 'Ch. 25: Renal DCE-MRI Perfusion and Filtration'
+- 'Ch. 26: Renal Blood Flow Using ASL MRI'
+- 'Ch. 27: Renal pH Mapping Using CEST MRI'
+- 'Ch. 28: Sodium (23Na) MRI of the Kidney'
+- 'Ch. 30: Fluorine (19F) MRI of Renal Inflammation'
+citations:
+- bibkey: pohlmann2021kidney
+  role: primary_method

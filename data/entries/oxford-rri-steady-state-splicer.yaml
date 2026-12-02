@@ -1,0 +1,94 @@
+id: oxford-rri-steady-state-splicer
+title: Oxford RRI Prospective-Gated Steady-State & SPLICER Sequence Package (PV6.0.1_RRIpkg_01)
+short_name: Oxford RRI PV6 Package
+categories:
+- pulse_sequence
+- protocol
+- software
+summary: GPLv3-licensed Oxford University Research Archive package providing six prospective cardio-respiratory
+  gated steady-state and SPLICER multi-slice ParaVision 6.0.1 methods (ge3dRRI, bssfp3dRRI, afi3dRRI,
+  fseRRI, sgeRRI, mseRRI) with ParaVision protocols and NIfTI-1 reconstruction and AFI B1 mapping code.
+research_group_ids:
+- oxford-oncology-rri
+included_methods:
+- ge3dRRI
+- bssfp3dRRI
+- afi3dRRI
+- fseRRI
+- sgeRRI
+- mseRRI
+modalities:
+- ssfp_cardiac_motion
+- t1_t2_relaxometry
+- b0_b1_calibration
+- structural_anatomical
+platforms:
+- bruker_paravision
+- varian_agilent
+nuclei:
+- 1H
+readouts:
+- flash_gre
+- bssfp_fisp
+- rare_tse
+- mese_msme
+species_anatomy:
+- heart_cardiac
+- liver_abdomen
+- whole_body_preclinical
+tags:
+- physio_monitoring
+- motion_correction
+- reconstruction
+- multi_method_archive
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Distributed as PV6.0.1_RRIpkg_01.tar.gz and SPLICER_RARE.tar.gz with PV6.0.1_RRIpkg_01_INSTALL.txt
+    for Bruker Avance III HD ParaVision 6.0.1 systems (companion VnmrJ 4.2 patches also archived).
+field_strength:
+  status: unspecified
+  hardware_notes: Developed and validated on Oxford Department of Oncology preclinical MRI systems for
+    cardio-respiratory gated abdominal and thoracic imaging.
+access:
+  mode: open_download
+  instructions: Download PV6.0.1_RRIpkg_01.tar.gz, SPLICER_RARE.tar.gz, and PV6.0.1_RRIpkg_01_INSTALL.txt
+    directly from Oxford University Research Archive (ORA) DOI 10.5287/bodleian:pvRrYE7Kk.
+  request_channels:
+  - direct
+  delivery_method: direct_archive
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+  notes: Explicit GNU General Public License v3 statement recorded in PV6.0.1_RRIpkg_01_INSTALL.txt and
+    the Oxford ORA archive metadata.
+install_notes: '1. Download PV6.0.1_RRIpkg_01.tar.gz, SPLICER_RARE.tar.gz, and PV6.0.1_RRIpkg_01_INSTALL.txt
+  from Oxford ORA.
+
+  2. Follow PV6.0.1_RRIpkg_01_INSTALL.txt to install the six RRI user methods, matching ParaVision 6.0.1
+  protocols, and NIfTI-1 reconstruction and AFI B1 mapping utilities.'
+known_upstream_caveats:
+- Targets ParaVision 6.0.1 on Avance III HD consoles; no ParaVision 360 port is included in the archive.
+- Prospective steady-state maintenance with automated reacquisition relies on compatible external respiratory/cardiac
+  gating signals.
+distributions:
+- role: source_archive
+  url: https://doi.org/10.5287/bodleian:pvRrYE7Kk
+  reachability: public
+  notes: Oxford ORA archive (uuid:0b27cf9a-2936-437c-ae16-76b1880fd316) containing PV6.0.1_RRIpkg_01.tar.gz,
+    SPLICER_RARE.tar.gz, PV6.0.1_RRIpkg_01_INSTALL.txt, Content.txt, and VnmrJ 4.2 patches.
+relations:
+- target_id: crmbm-afi-b1
+  type: alternative_to
+  notes: Includes afi3dRRI prospective-gated 3D AFI B1+ mapping method as an open GPLv3 PV6.0.1 alternative.
+citations:
+- bibkey: kinchesh2018prospectiv
+  role: primary_method
+- bibkey: kinchesh2019reduced
+  role: primary_method
+- bibkey: gilchrist2021simple
+  role: application
+last_verified: '2026-12-02'

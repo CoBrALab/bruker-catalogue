@@ -1,0 +1,58 @@
+id: hamburg-freiburg-mri-climate-chamber
+title: Open-Source In-Bore Climate Control Chamber for Living Plant MRI (Bruker PharmaScan 70/16)
+categories:
+- hardware_cad
+- software
+summary: Sixty-five STL and STEP CAD parts, custom PCB layouts, bill of materials, and GPL-3.0 control
+  software for an MR-compatible in-bore climate chamber optimized for the 72 mm free-access bore of a
+  Bruker PharmaScan 70/16 scanner.
+research_group_ids:
+- hamburg-freiburg-biomed
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- cad_model
+- trigger_rig
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Physical CAD/hardware model independent of ParaVision software version.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T (Bruker PharmaScan 70/16, 16 cm bore, 72 mm free access)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://github.com/noahknorr/mri-climate-chamber.
+  delivery_method: public_repo
+licensing:
+  code_license: CERN-OHL-W-2.0
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/noahknorr/mri-climate-chamber
+  reachability: public
+- role: archive
+  url: https://zenodo.org/records/18861390
+  reachability: public
+- role: publication
+  url: https://doi.org/10.5281/zenodo.18861390
+  reachability: public
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13339381/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: knorr2026bore
+  role: primary_method
+usage_notes: Peer-reviewed open-source hardware (CERN-OHL-W-2.0) and software explicitly optimized for
+  the Bruker PharmaScan 70/16 72 mm bore.

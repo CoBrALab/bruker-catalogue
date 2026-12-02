@@ -214,6 +214,15 @@ tags:
   - slug: cpp_c
     label: C / C++
     aliases: ["ParaVision C", "method source", "PPG"]
+  - slug: r_lang
+    label: R / CRAN
+    aliases: ["R", "CRAN", "spant"]
+  - slug: rust
+    label: Rust
+    aliases: ["Rust", "Cargo", "crates.io"]
+  - slug: java_imagej
+    label: Java / ImageJ / Fiji
+    aliases: ["Java", "ImageJ", "Fiji", "Maven"]
   - slug: docker
     label: Docker / Containerized
     aliases: ["container", "Docker"]

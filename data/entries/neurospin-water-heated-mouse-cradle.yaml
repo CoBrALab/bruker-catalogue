@@ -1,0 +1,57 @@
+id: neurospin-water-heated-mouse-cradle
+title: NeuroSpin 3D-Printable Mouse MRI Cradle with Integrated Water Warming Chamber (17.2 T)
+categories:
+- hardware_cad
+summary: Five 3D-printable STL models for a mouse MRI cradle featuring an integrated circulating-water
+  heating chamber, bite bar, ear-bar fixation, and interchangeable surface-coil and volume-coil anesthesia
+  masks built for the Bruker BioSpec 17.2 T bore.
+research_group_ids:
+- neurospin-cea
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- mouse_head_cranium
+- rat_body_holder
+tags:
+- cad_model
+- rf_coil
+- animal_holder
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Physical CAD/hardware model independent of ParaVision software version.
+field_strength:
+  status: verified
+  values_tesla:
+  - 17.2
+  hardware_notes: 17.2 T (Bruker BioSpec 17.2 T; scalable to larger lower-field Bruker bores)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://zenodo.org/records/14552887.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: custom
+  sequence_terms: open_source
+  notes: 'Upstream license: CC-BY-NC-SA-2.0'
+distributions:
+- role: archive
+  url: https://zenodo.org/records/14552887
+  reachability: public
+- role: publication
+  url: https://doi.org/10.5281/zenodo.14552887
+  reachability: public
+- role: documentation
+  url: https://www.biorxiv.org/content/10.1101/2024.12.29.630663v1
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: gaudin2024printed
+  role: primary_method
+usage_notes: Public Zenodo STL release explicitly designed around the bore, gas lines, and surface/volume
+  coils of a Bruker BioSpec 17.2 T scanner.

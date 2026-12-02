@@ -1,0 +1,49 @@
+id: cenir-mri-rf-pulse-sim
+title: mri_rf_pulse_simulation_matlab (Interactive MATLAB RF Pulse Bloch Simulator with Bruker Shape Loader)
+categories:
+- framework_template
+- software
+summary: Object-oriented MATLAB GUI and scripting Bloch simulator for MRI RF pulses (SLR, Multiband, VERSE,
+  adiabatic HS/FOCI) from CENIR-ICM Paris and ICube Strasbourg. Natively loads and simulates Bruker JCAMP-DX
+  .exc, .rfc, and .inv RF shape files via load_bruker_RFpulse.m and the @BRUKER pulse class.
+research_group_ids:
+- cenir-icm-paris
+- strasbourg-icube
+modalities:
+- general_multi_modality
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+- siemens_reference
+readouts:
+- not_applicable
+tags:
+- matlab
+- simulator
+- rf_shape_library
+- viewer
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: +mri_rf_pulse_sim/load_bruker_RFpulse.m and +rf_pulse/@BRUKER/BRUKER.m natively parse Bruker
+    .exc, .rfc, and .inv JCAMP-DX shapes for slice-profile and chemical-shift Bloch simulation.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone benoitberanger/mri_rf_pulse_simulation_matlab from GitHub, copy Bruker pulse files
+    into vendor/bruker/, and select BRUKER in the MATLAB GUI or call load_bruker_RFpulse().
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+  notes: GPL-3.0 verified via GitHub API.
+distributions:
+- role: source_repo
+  url: https://github.com/benoitberanger/mri_rf_pulse_simulation_matlab
+  reachability: public
+last_verified: '2026-12-02'
+short_name: mri_rf_pulse_sim
+citations:
+- bibkey: brangerndpulse
+  role: primary_method

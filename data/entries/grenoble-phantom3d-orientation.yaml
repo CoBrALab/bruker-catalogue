@@ -1,0 +1,63 @@
+id: grenoble-phantom3d-orientation
+title: phantom3D (3D-Printed Anatomical Orientation Validation Phantom and Python Tools)
+categories:
+- hardware_cad
+- software
+summary: CC-BY-4.0 Blender models, seven 3D-printable STL files, and Python scripts for an asymmetric
+  three-part orientation phantom that verifies L/R, P/A, and I/S coordinate-system fidelity across Bruker
+  ParaVision 7.0 acquisitions and NIfTI exports.
+research_group_ids:
+- grenoble-irmage-gipsa
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- phantom_calibration
+tags:
+- cad_model
+- qc
+paravision_support:
+- generation: pv7
+  status: tested
+  versions:
+  - '7.0'
+field_strength:
+  status: verified
+  values_tesla:
+  - 3.0
+  - 4.7
+  hardware_notes: 4.7 T (Bruker BioSpec 47/40 USR; also validated on micro-CT and clinical 3 T)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://github.com/gjpcbecq/phantom3D.
+  delivery_method: public_repo
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/gjpcbecq/phantom3D
+  reachability: public
+- role: archive
+  url: https://zenodo.org/records/15211130
+  reachability: public
+- role: publication
+  url: https://doi.org/10.5281/zenodo.15211130
+  reachability: public
+- role: documentation
+  url: https://openneuro.org/datasets/ds006123
+  reachability: public
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13254079/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: becq2026printed
+  role: primary_method
+usage_notes: Peer-reviewed open-source phantom CAD and validation software explicitly tested on a Bruker
+  BioSpec 47/40 USR running ParaVision 7.0.

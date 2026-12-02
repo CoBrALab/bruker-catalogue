@@ -1,0 +1,49 @@
+id: cfmm-exvivo-luer-lock-holders
+title: CFMM 30 mm and 40 mm Luer-Lock Ex Vivo MRI Sample Holders and BOM
+categories:
+- hardware_cad
+summary: CC0-licensed IGES CAD assemblies (Lure Lock MP30.IGS and Lure Lock MP40.IGS) and a McMaster-Carr
+  bill of materials (BoM.xlsx) for sealed, bubble-free Luer-lock ex vivo tissue holders sized for 30 mm
+  and 40 mm preclinical MRI volume coils.
+research_group_ids:
+- cfmm-western
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- ex_vivo_tissue
+tags:
+- cad_model
+- rf_coil
+- animal_holder
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Physical CAD/hardware model independent of ParaVision software version.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T (CFMM preclinical Bruker BioSpec 30 mm and 40 mm volume coils)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://osf.io/bw5xp/.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC0-1.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://osf.io/bw5xp/
+  reachability: public
+- role: documentation
+  url: https://cfmm.uwo.ca/resources/open_source_projects/Open_Source_Hardware.html
+  reachability: public
+last_verified: '2026-12-02'
+usage_notes: Public CFMM Open Source Hardware OSF release built for 30 mm and 40 mm coils on CFMM's 9.4
+  T Bruker BioSpec scanner.

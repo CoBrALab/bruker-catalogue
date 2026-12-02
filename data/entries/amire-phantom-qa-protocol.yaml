@@ -1,0 +1,64 @@
+id: amire-phantom-qa-protocol
+title: AMIRE (Animal MRI Standardization Initiative) Multicenter Bruker Phantom QA Protocol
+categories:
+- protocol
+summary: Multicenter small-animal MRI quality assurance phantom protocol (version 20250505) specifying
+  weekly Bruker mouse (15 mL) and rat (50 mL) phantom acquisitions across T1 RARE, T2 TurboRARE, and 600-repetition
+  GE-EPI with coil power logging and local fieldmap shimming.
+research_group_ids:
+- cologne-aswendt
+modalities:
+- structural_anatomical
+- fmri_functional
+- b0_b1_calibration
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+- epi
+species_anatomy:
+- phantom_calibration
+tags:
+- qc
+- parameter_specification
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Developed on a 3 T Bruker BioSpec using default T1 RARE, T2 TurboRARE, and single-shot FID GE-EPI
+    scan programs; adaptable across 3 T to 11.7 T ParaVision versions.
+field_strength:
+  status: verified
+  values_tesla:
+  - 3.0
+  range_tesla:
+    min: 3.0
+    max: 11.7
+  hardware_notes: Reference acquisitions run at 3 T BioSpec; phantom solution rated for 200-400 MHz (4.7-9.4
+    T) and multicenter sites up to 11.7 T.
+access:
+  mode: open_download
+  instructions: Download Phantom_protocol.pdf directly from Aswendt-Lab/MRI_Standardization_AIDAqc on
+    GitHub.
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/Aswendt-Lab/MRI_Standardization_AIDAqc
+  reachability: public
+  notes: Hosts Phantom_protocol.pdf (version 20250505) and AMIRE standardization roadmap; distinct from
+    Aswendt-Lab/AIDAqc software repo.
+last_verified: '2026-12-02'
+short_name: AMIRE Phantom QA
+included_methods:
+- MRI PHAN 1H IM M. HEAD (15 mL) & R. HEAD (50 mL) weekly QA
+- T1 RARE (RARE factor 8, TE/TR 12/700 ms)
+- T2 TurboRARE (TE/TR 60/2000 or 64/2000 ms)
+- Single-shot FID GE-EPI (TE/TR 12/1000 ms, 600 reps, Drift comp, AutoGhost, 300 kHz BW)
+citations:
+- bibkey: kalantari2024automated
+  role: background_methodology

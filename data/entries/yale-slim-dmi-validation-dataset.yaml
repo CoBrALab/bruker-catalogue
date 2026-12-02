@@ -1,0 +1,54 @@
+id: yale-slim-dmi-validation-dataset
+title: Yale 4 T Bruker ParaVision 6 1H MRI & 2H DMI SLIM Lipid-Removal Validation Fixture (OSF 64qzy)
+categories:
+- reference_dataset
+summary: Compact validation archive (17.6 MB) containing paired 3D 1H FLASH MRI (Bruker ParaVision 6 raw
+  fid and method) and 3D 2H Deuterium Metabolic Imaging (acqp, method, fidorig, fidslim) acquired on a
+  4 T Bruker Avance III HD ParaVision 6 system to validate SLIM lipid removal in DMIWizard.
+research_group_ids:
+- yale-mrrc-dmi
+modalities:
+- metabolic_dmi_hp
+platforms:
+- bruker_paravision
+nuclei:
+- 2H
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- validation_fixture
+paravision_support:
+- generation: pv6
+  status: tested
+field_strength:
+  status: verified
+  values_tesla:
+  - 4.0
+  hardware_notes: 4.0 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://osf.io/64qzy/.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: 'Verified against upstream repository/archive: no explicit LICENSE file present.'
+distributions:
+- role: archive
+  url: https://osf.io/64qzy/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: degraaf2024lipid
+  role: primary_method
+usage_notes: Single-figure (Figure 4) minimal software validation dataset explicitly packaged for direct
+  import into DMIWizard to reproduce and verify spatial-prior lipid-removal reconstruction on Bruker ParaVision
+  6 1H/2H data (not a study cohort; note acquisition is 4 T human head on a Magnex magnet with Bruker
+  Avance III HD / ParaVision 6).
+relations:
+- target_id: yale-mrrc-dmi-bruker
+  type: validates
+  notes: 4 T 2H DMI raw validation dataset for Yale DMI / DMIWizard.

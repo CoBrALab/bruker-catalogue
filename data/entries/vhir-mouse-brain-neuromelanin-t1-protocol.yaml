@@ -1,0 +1,54 @@
+id: vhir-mouse-brain-neuromelanin-t1-protocol
+title: Mouse Brain Neuromelanin-Sensitive T1-Weighted Spin-Echo Protocol (7 T BioSpec PV5.1)
+categories:
+- protocol
+summary: Vall d'Hebron Research Institute protocols.io SOP specifying high-resolution axial T1-weighted
+  spin-echo acquisitions (with and without fat saturation, TE/TR = 7/500 ms, NA = 56) targeting substantia
+  nigra and locus coeruleus neuromelanin on a 7 T Bruker BioSpec 70/30USR running ParaVision 5.1.
+research_group_ids:
+- vhir-barcelona
+modalities:
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+species_anatomy:
+- mouse_brain
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv5
+  status: tested
+  versions:
+  - '5.1'
+  notes: Verified on Bruker BioSpec 70/30USR running ParaVision 5.1.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T Bruker BioSpec 70/30USR, 400 mT/m gradient, 72 mm Tx volume coil + mouse brain Rx
+    surface coil.
+access:
+  mode: open_download
+  instructions: Access full protocol on protocols.io (DOI 10.17504/protocols.io.bp2l6x3mdlqe/v1).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: protocol_page
+  url: https://www.protocols.io/view/magnetic-resonance-imaging-mri-bp2l6x3mdlqe/v1
+  reachability: public
+  notes: Published 2023-10-19, CC-BY-4.0.
+last_verified: '2026-12-02'
+short_name: VHIR Neuromelanin T1w Protocol
+included_methods:
+- Axial T1w spin-echo +/- fat saturation (TE 7 ms, TR 500 ms, NA 56, FOV 1.92x1.92 cm2)
+citations:
+- bibkey: peuelas2023magnetic
+  role: primary_method
+- bibkey: laguna2024modelling
+  role: application

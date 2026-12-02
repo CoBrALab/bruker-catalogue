@@ -1,0 +1,44 @@
+id: micalab-bidsifybruker
+title: BIDSifyBruker (Ex Vivo Specimen ParaVision-to-BIDS Converter)
+categories:
+- software
+summary: MIT-licensed Python converter developed at MICAlab to convert ex vivo specimen Bruker ParaVision
+  5.1 study outputs into BIDS-compliant NIfTI volumes with JSON sidecars and participant/sample TSV metadata.
+research_group_ids:
+- mcgill-mni
+modalities:
+- structural_anatomical
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- converter_reader
+- bids
+- python
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://gitlab.com/micalab/bidsifybruker.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://gitlab.com/micalab/bidsifybruker
+  reachability: public
+last_verified: '2026-12-02'
+short_name: BIDSifyBruker
+usage_notes: Ingests native ParaVision 5.1 study directories, skips configurable Bruker method strings,
+  and supports optional external diffusion reconstruction plugins.

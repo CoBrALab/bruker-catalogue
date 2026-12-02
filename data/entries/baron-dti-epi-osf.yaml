@@ -1,0 +1,93 @@
+id: baron-dti-epi-osf
+title: Baron Lab Arbitrary-Waveform Diffusion EPI (dWEpi_Baron & dtiEpiBaron)
+short_name: dWEpi_Baron / dtiEpiBaron
+categories:
+- pulse_sequence
+summary: Pre-compiled Bruker ParaVision binary methods (dWEpi_Baron for PV6.0.1 and PV7.0.0; refactored
+  dtiEpiBaron for PV360.3.3) with direction-setting macros and gradient shapes for oscillating-gradient
+  (OGSE) and spherical tensor diffusion encoding.
+research_group_ids:
+- western-baron-lab
+included_methods:
+- dWEpi_Baron
+- dtiEpiBaron
+- rFOV_DWEpiWave
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- mouse_brain
+- rodent_brain
+tags:
+- waveform_design
+- multi_method_archive
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Ships dWEpi_Baron_v2p1_6.0.1.PvUserBinMethod and dWEpi_Baron_SET_DIRECTIONS macro.
+- generation: pv7
+  status: tested
+  versions:
+  - 7.0.0
+  notes: Ships dWEpi_Baron_v2p1_7.0.0.PvUserBinMethod (updated 2024-03-22) and rFOV_DWEpiWavev1_02_7.0.0.PvUserBinMethod.
+- generation: pv360
+  status: experimental
+  subversions:
+  - pv360.3.3
+  notes: Ships dtiEpiBaron.zip containing dtiEpiBaron_360.3.3.PvUserBinMethod, DiffusionBaron.xml, BARON_DTI_SET_DIRECTIONS,
+    and PGSE/isotropic-encoding example waveforms.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: Validated at 9.4 T for in vivo mouse brain OGSE and spherical tensor encoding (Rahman
+    et al., PLOS ONE 2021; Sci Data 2023; Arezza et al., MRI 2021).
+access:
+  mode: open_download
+  instructions: Download binary method files, macros, and waveform shapes directly from OSF project 5eusw.
+    Contact the Baron Lab at Western University to request method source code.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: custom
+  sequence_terms: evaluation_only
+  notes: Bundled OSF license file states original code is copyright Bruker BioSpin MRI GmbH with modifications
+    by Matthew Budde (MCW) and Corey Baron (Western University), restricted to evaluation use with no
+    redistribution.
+install_notes: '1. Copy the matching .PvUserBinMethod file to the Bruker scanner console home directory.
+
+  2. Import via ParaVision File -> Import -> Binary Method.
+
+  3. Copy dWEpi_Baron_SET_DIRECTIONS (or BARON_DTI_SET_DIRECTIONS) into the ParaVision user macros directory.'
+known_upstream_caveats:
+- Bundled OSF license restricts use to evaluation purposes and forbids third-party redistribution.
+- dtiEpiBaron README notes PV360.3.3 binary installation steps remain partially marked TODO.
+- Only compiled .PvUserBinMethod binaries are hosted publicly on OSF; source code requires direct request.
+distributions:
+- role: binary_download
+  url: https://osf.io/5eusw/
+  reachability: public
+  notes: OSF project 'Baron Lab Pulse Sequences' hosting PV6.0.1, PV7.0.0, and PV360.3.3 binary methods,
+    macros, and sample shapes.
+family_id: baron-diffusion-epi
+relations:
+- target_id: mcw-dw-epi-wave-v7
+  type: variant_of
+  notes: dWEpi_Baron derives from and dtiEpiBaron refactors Matt Budde's MCW rFOV_DWEpiWave arbitrary-waveform
+    diffusion EPI method.
+citations:
+- bibkey: rahman2021test
+  role: primary_method
+- bibkey: arezza2021rapid
+  role: application
+- bibkey: rahman2023longitudin
+  role: dataset
+last_verified: '2026-12-02'

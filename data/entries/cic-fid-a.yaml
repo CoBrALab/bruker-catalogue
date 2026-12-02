@@ -1,0 +1,59 @@
+id: cic-fid-a
+title: FID-A (MATLAB MRS Simulation & Processing Toolkit with Native Bruker I/O)
+categories:
+- software
+- framework_template
+summary: Widely cited BSD-3-Clause MATLAB toolkit for simulating and preprocessing in vivo MRS data, including
+  native Bruker ParaVision raw spectroscopy loaders (fid.raw, fid.ref) and Bruker RF pulse shape readers
+  and writers.
+research_group_ids:
+- sunnybrook-near-fida
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+- siemens_reference
+- varian_agilent
+nuclei:
+- 1H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- whole_body_preclinical
+tags:
+- analysis
+- simulator
+- converter_reader
+- matlab
+- rf_shape_library
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/CIC-methods/FID-A.
+  delivery_method: public_repo
+licensing:
+  code_license: BSD-3-Clause
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/CIC-methods/FID-A
+  reachability: public
+last_verified: '2026-12-02'
+short_name: FID-A
+usage_notes: Dedicated inputOutput/io_loadspec_bruk.m, io_loadspec_irBruk.m, io_loadspec_brukNMR.m, io_readRFBruk.m,
+  and io_writeRFbruk.m functions.
+citations:
+- bibkey: simpson2017advanced
+  role: primary_method

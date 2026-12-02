@@ -1,0 +1,50 @@
+id: jove-rat-cervical-spinal-cord-dti
+title: Diffusion Tensor Imaging Protocol in the Rat Cervical Spinal Cord (JoVE 2015, 9.4 T DtiEpi)
+categories:
+- protocol
+summary: Medical College of Wisconsin JoVE video and text protocol detailing respiratory-gated in vivo
+  diffusion tensor imaging of the rat cervical spinal cord at 9.4 T using Bruker ParaVision DtiEpi and
+  FSL/Camino tensor fitting.
+research_group_ids:
+- mcw-budde
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- spinal_cord
+tags:
+- parameter_specification
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Uses Bruker ParaVision DtiEpi diffusion scheme.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T Bruker horizontal-bore preclinical MRI system.
+access:
+  mode: open_download
+  instructions: Access JoVE protocol via DOI 10.3791/52390 (full text in PMC4541495).
+  delivery_method: direct_archive
+licensing:
+  code_license: custom
+  sequence_terms: not_applicable
+  notes: Published under CC-BY-NC-ND-3.0 (PMC4541495).
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.3791/52390
+  reachability: network_restricted_403
+  notes: JoVE (2015), PMC4541495.
+last_verified: '2026-12-02'
+short_name: Rat Spinal Cord DTI (JoVE)
+included_methods:
+- Respiratory-gated ParaVision DtiEpi cervical spinal cord DTI
+citations:
+- bibkey: zakszewski2015diffusion
+  role: primary_method

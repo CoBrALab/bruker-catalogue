@@ -1,0 +1,51 @@
+id: torino-fat-correction-cest-phantoms
+title: University of Turin Fat + Iopamidol acidoCEST pH Phantom Raw Bruker Datasets (Fat-Correction)
+categories:
+- reference_dataset
+summary: Raw Bruker ParaVision 360.1.1 7 T CEST-MRI datasets of two in vitro fat-and-iopamidol pH phantoms
+  (pH 6.4 and pH 6.9) paired with MATLAB fat-artifact correction scripts and a Bruker reader (readBruker.m)
+  for benchmarking ratiometric CEST pH mapping.
+research_group_ids:
+- torino-cim
+modalities:
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- phantom_calibration
+tags:
+- validation_fixture
+- qc
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7.0 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://github.com/cim-unito/Fat-Correction.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: 'Verified against upstream repository/archive: no explicit LICENSE file present.'
+distributions:
+- role: source_repo
+  url: https://github.com/cim-unito/Fat-Correction
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: gammaraccio2024developmen
+  role: primary_method
+usage_notes: Explicit in vitro physical phantom datasets (fat emulsion plus iopamidol at calibrated pH
+  6.4 and 6.9) archived in complete native Bruker ParaVision 360.1.1 format to validate fat-suppression
+  post-processing methods.

@@ -1,0 +1,56 @@
+id: northwestern-mouse-hindlimb-t2-protocol
+title: Mouse Hindlimb Musculature T2-Weighted RARE & T2 Mapping Protocol (9.4 T BioSpec PV6.0.1)
+categories:
+- protocol
+summary: Six-section protocols.io SOP for imaging skeletal muscle edema in mouse hindlimbs on a 9.4 T
+  Bruker BioSpec (30 cm bore, 38 mm volume coil) running ParaVision 6.0.1, covering Tripilot localization,
+  T2-weighted RARE, and quantitative T2 mapping.
+research_group_ids:
+- northwestern-cami
+modalities:
+- t1_t2_relaxometry
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+- mese_msme
+species_anatomy:
+- skeletal_muscle
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Verified for Bruker BioSpec 9.4 T running ParaVision 6.0.1.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T Bruker BioSpec (30 cm bore, 12 cm gradient insert, 38 mm rat head/mouse body volume
+    coil).
+access:
+  mode: open_download
+  instructions: Access full v2 protocol on protocols.io (DOI 10.17504/protocols.io.261ge4z1ov47/v2).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: protocol_page
+  url: https://www.protocols.io/view/mr-imaging-of-the-mouse-hindlimb-musculature-t2-we-261ge4z1ov47/v2
+  reachability: public
+  notes: Version 2 (2023), 6 sections, CC-BY-4.0.
+last_verified: '2026-12-02'
+short_name: Mouse Hindlimb T2 Protocol
+included_methods:
+- Tripilot localizer
+- T2-weighted RARE
+- Multi-echo T2 mapping
+citations:
+- bibkey: waters2023imaging
+  role: primary_method

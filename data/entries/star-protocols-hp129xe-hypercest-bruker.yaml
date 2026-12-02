@@ -1,0 +1,54 @@
+id: star-protocols-hp129xe-hypercest-bruker
+title: Hyperpolarized 129Xe Hyper-CEST Molecular MRI Protocol (STAR Protocols 2022, Bruker 9.4 T)
+categories:
+- protocol
+summary: STAR Protocols step-by-step protocol for hyperpolarized 129Xe Hyper-CEST MRI detection of targeted
+  molecular probes in living cells on a 9.4 T Bruker AV-III 400 system equipped with a 10 mm dual-resonant
+  1H/129Xe microimaging probe.
+research_group_ids:
+- apm-cas-wuhan
+modalities:
+- cest
+- metabolic_dmi_hp
+platforms:
+- bruker_paravision
+nuclei:
+- 129Xe
+- 1H
+readouts:
+- rare_tse
+species_anatomy:
+- phantom_calibration
+tags:
+- parameter_specification
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Tested on Bruker AV-III 400 (9.4 T) with 10 mm dual-resonant 1H/129Xe microimaging probe (MICWB40
+    RES 400).
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T (400 MHz) Bruker AV-III 400 with MICWB40 1H/129Xe microimaging probe.
+access:
+  mode: open_download
+  instructions: Read open-access protocol via DOI 10.1016/j.xpro.2022.101499 (PMC9249822).
+  delivery_method: direct_archive
+licensing:
+  code_license: custom
+  sequence_terms: not_applicable
+  notes: Published under CC-BY-NC-ND-4.0 in STAR Protocols.
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.1016/j.xpro.2022.101499
+  reachability: public
+  notes: STAR Protocols (2022), PMC9249822.
+last_verified: '2026-12-02'
+short_name: 129Xe Hyper-CEST Protocol
+included_methods:
+- Hyperpolarized 129Xe delivery
+- 129Xe Hyper-CEST RARE acquisition
+citations:
+- bibkey: zeng2022protocol
+  role: primary_method

@@ -1,0 +1,47 @@
+id: pci-3d-csi-2h-matlab-recon
+title: ParaVision 6 3D CSI 2H DMI Raw FID MATLAB Reconstruction Script (PCI-Community)
+short_name: 3D CSI 2H MATLAB Recon
+categories:
+- software
+summary: Inline MATLAB script shared on PCI-Community (Rui V. Simoes) reading Bruker ParaVision 6 method
+  parameters and raw 3D CSI fid files to reshape and reorient 5D [2*NCP NX NY Sl NR] deuterium (2H) metabolic
+  imaging arrays.
+research_group_ids:
+- independent-contributors
+modalities:
+- metabolic_dmi_hp
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 2H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- whole_body_preclinical
+tags:
+- reconstruction
+- matlab
+- utility_script
+paravision_support:
+- generation: pv6
+  status: tested
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: 'Sign in to Bruker PCI-Community and copy the inline MATLAB reconstruction snippet from
+    post #3 of topic #547.'
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: NONE
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/547
+  reachability: login_gated
+  notes: PCI-Community thread with MATLAB 3D CSI FID loader.
+last_verified: '2026-12-02'

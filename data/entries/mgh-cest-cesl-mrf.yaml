@@ -4,9 +4,8 @@ short_name: BrukerCESTmethod_MRF
 categories:
 - pulse_sequence
 - protocol
-summary: Public ParaVision 6.0.1 (EPI and RARE) and PV360.3.5 (EPI with CEST and CESL
-  spin-lock) fingerprinting pulse sequences and MRF schedules from MGH Martinos and
-  Tel Aviv collaborators.
+summary: Public ParaVision 6.0.1 (EPI and RARE) and PV360.3.5 (EPI with CEST and CESL spin-lock) fingerprinting
+  pulse sequences and MRF schedules from MGH Martinos and Tel Aviv collaborators.
 research_group_ids:
 - mgh-martinos-cest
 - tau-momentum
@@ -47,8 +46,8 @@ field_strength:
   hardware_notes: Validation studies ran at 4.7 T to 7 T.
 access:
   mode: open_download
-  instructions: Download PV6 EPI/RARE archives and install PDF from OSF (osf.io/52bsg)
-    or download PV6 and PV360.3.5 files plus MRF schedules from dkorenchan/BrukerCESTmethod_processingPipeline.
+  instructions: Download PV6 EPI/RARE archives and install PDF from OSF (osf.io/52bsg) or download PV6
+    and PV360.3.5 files plus MRF schedules from dkorenchan/BrukerCESTmethod_processingPipeline.
   request_channels:
   - direct
   delivery_method: zenodo_osf
@@ -68,6 +67,10 @@ distributions:
   url: https://github.com/dkorenchan/BrukerCESTmethod_processingPipeline
   reachability: public
   notes: PV6 and PV360.3.5 sequences, MRF schedules, and legacy MATLAB scripts.
+- role: forum_topic
+  url: https://pci-community.com/t/1062
+  reachability: login_gated
+  notes: 'PCI-Community discussion thread (see also topic #325).'
 contact_ids:
 - christian-farrar
 - or-perlman

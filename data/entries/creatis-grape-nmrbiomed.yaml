@@ -1,0 +1,52 @@
+id: creatis-grape-nmrbiomed
+title: GRAPE-MRI (Python/IPOPT Optimal-Control RF Pulse Design Framework with PV360 Export)
+categories:
+- framework_template
+- software
+summary: Python optimal-control framework for generic MRI RF pulse design using wavelet parameterization
+  and the IPOPT nonlinear solver to enforce hard peak-amplitude and energy/SAR constraints. Includes a
+  native Bruker ParaVision 360.3.4 JCAMP-DX exporter (grape/Bruker.py) writing .exc and .inv shape files.
+research_group_ids:
+- creatis-lyon
+modalities:
+- general_multi_modality
+- ute_zte_short_t2
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+readouts:
+- not_applicable
+tags:
+- python
+- rf_shape_library
+- waveform_design
+- simulator
+paravision_support:
+- generation: pv360
+  status: tested
+  versions:
+  - 360.3.4
+  subversions:
+  - pv360.unspecified
+  notes: grape/Bruker.py exportBruker() writes JCAMP-DX 5.00 .exc/.inv shapes targeting /opt/PV-360.3.4/exp/stan/nmr/lists/wave/.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone vanreeth/grape_nmrbiomed from IN2P3 GitLab, create the Conda environment from grape_dependencies.yml,
+    and install with pip install -e .
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+  notes: MIT license declared in pyproject.toml.
+distributions:
+- role: source_repo
+  url: https://gitlab.in2p3.fr/vanreeth/grape_nmrbiomed
+  reachability: public
+last_verified: '2026-12-02'
+short_name: GRAPE-MRI (CREATIS)
+citations:
+- bibkey: molina2026optimal
+  role: primary_method

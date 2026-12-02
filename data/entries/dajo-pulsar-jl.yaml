@@ -1,0 +1,44 @@
+id: dajo-pulsar-jl
+title: Pulsar.jl (GPU-Accelerated Julia Optimal-Control Spin Pulse Designer with Bruker Export)
+categories:
+- framework_template
+- software
+summary: Julia optimal-control toolbox supporting GRAPE, L-BFGS-B, Krotov, GOAT, and CRAB across Bloch
+  and Lindblad spin propagators on CPU, CUDA, and Metal backends for MRI and NMR. Exports optimized RF
+  waveforms to Bruker JCAMP-DX shape format via save_bruker_shape() in src/IO/PulseExport.jl.
+research_group_ids:
+- independent-contributors
+modalities:
+- general_multi_modality
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+readouts:
+- not_applicable
+tags:
+- julia
+- rf_shape_library
+- waveform_design
+- simulator
+paravision_support:
+- generation: unspecified
+  status: experimental
+  notes: src/IO/PulseExport.jl save_bruker_shape() writes Bruker JCAMP-DX shape headers (SHAPE_EXMODE,
+    SHAPE_TOTROT, amplitude/phase).
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Install in Julia (>= 1.9) via pkg> add https://github.com/DaJo2025/Pulsar.jl.
+  delivery_method: public_repo
+licensing:
+  code_license: Apache-2.0
+  sequence_terms: open_source
+  notes: Apache License 2.0 verified in repository LICENSE file.
+distributions:
+- role: source_repo
+  url: https://github.com/DaJo2025/Pulsar.jl
+  reachability: public
+last_verified: '2026-12-02'
+short_name: Pulsar.jl

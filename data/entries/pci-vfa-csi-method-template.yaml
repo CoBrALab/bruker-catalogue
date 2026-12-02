@@ -1,0 +1,50 @@
+id: pci-vfa-csi-method-template
+title: Variable Flip Angle (VFAPw) ParaVision Method C++ & PPG Template (PCI-Community)
+short_name: VFAPw Method Template
+categories:
+- framework_template
+summary: Reusable ParaVision C++ backbone and .ppg pulse-program code patterns (Matt Budde & Maxime Yon)
+  implementing arbitrary per-excitation variable flip angle power lists (STB_UpdateRFPulse, STB_UpdateRFShapeAmplitude,
+  POWlist, VFAPw), including the ParxRelsParChangeDims update required for PV360 v3.4/3.5.
+research_group_ids:
+- mcw-budde
+- lund-topgaard-yon
+modalities:
+- spectroscopy_mrsi
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+- multi_nuclear
+readouts:
+- not_applicable
+tags:
+- cpp_c
+- utility_script
+paravision_support:
+- generation: pv6
+  status: tested
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.4
+  - pv360.3.5
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: 'Sign in to Bruker PCI-Community and view the C++ and PPG template snippets in topic #998.'
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: NONE
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/998
+  reachability: login_gated
+  notes: PCI-Community VFA power-list implementation template.
+last_verified: '2026-12-02'

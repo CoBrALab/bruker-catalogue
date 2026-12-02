@@ -1,0 +1,57 @@
+id: upenn-mouse-abdomen-dce-protocol
+title: Dynamic Contrast-Enhanced (DCE) MRI of Mouse Abdomen SOP (UPenn CIRP, PV6.0.1)
+categories:
+- protocol
+summary: University of Pennsylvania NCI CIRP protocols.io SOP detailing tail-vein catheterization, ParaVision
+  6.0.1 Mapshim shimming, anatomical RARE localization, B1/T1 mapping, and radial stack-of-stars DCE-MRI
+  acquisition in mouse abdomen.
+research_group_ids:
+- cirp-nci
+modalities:
+- dce_dsc_contrast
+- t1_t2_relaxometry
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- ute_radial
+- rare_tse
+- flash_gre
+species_anatomy:
+- liver_abdomen
+- tumor_oncology
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Explicit ParaVision 6.0.1 console parameter and Mapshim walkthrough.
+field_strength:
+  status: unspecified
+  hardware_notes: Bruker horizontal-bore preclinical MRI system at University of Pennsylvania.
+access:
+  mode: open_download
+  instructions: Access full SOP on protocols.io (DOI 10.17504/protocols.io.81wgb6pnolpk/v1).
+  delivery_method: direct_archive
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: protocol_page
+  url: https://www.protocols.io/view/dynamic-contrast-enhanced-mri-of-mouse-abdomen-81wgb6pnolpk/v1
+  reachability: public
+  notes: Published 2022-01-07, CC-BY-4.0.
+last_verified: '2026-12-02'
+short_name: UPenn Mouse Abdomen DCE
+included_methods:
+- Mapshim
+- T2 TurboRARE scout
+- B1 and T1 mapping
+- Stack-of-stars abdominal DCE-MRI
+citations:
+- bibkey: notprovided2022dynamic
+  role: primary_method

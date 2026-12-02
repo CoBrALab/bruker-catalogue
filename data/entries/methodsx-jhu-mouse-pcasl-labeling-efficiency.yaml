@@ -1,0 +1,64 @@
+id: methodsx-jhu-mouse-pcasl-labeling-efficiency
+title: Mouse pCASL Labeling Efficiency Measurement via Bidirectional Crusher Gradients (MethodsX 2025,
+  11.7 T)
+categories:
+- protocol
+- software
+summary: Johns Hopkins MethodsX/MRM step-by-step protocol and GPL-3.0 MATLAB Bloch-simulation suite for
+  measuring pseudo-continuous arterial spin labeling (pCASL) inversion efficiency in mouse brain on an
+  11.7 T Bruker BioSpec using bidirectional crusher gradients.
+research_group_ids:
+- jhu-lu-wei
+modalities:
+- perfusion_asl
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+- flash_gre
+species_anatomy:
+- mouse_brain
+tags:
+- parameter_specification
+- simulator
+- matlab
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: Tested on 11.7 T Bruker BioSpec horizontal-bore system (0.74 T/m gradients, 72 mm volume resonator).
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+  hardware_notes: 11.7 T Bruker BioSpec (0.74 T/m actively shielded gradients).
+access:
+  mode: open_download
+  instructions: Read open-access protocol via DOI 10.1016/j.mex.2025.103684 and download simulation code
+    from zyliamwei/pCASL_Simulation on GitHub.
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: not_applicable
+  notes: GitHub repository is GPL-3.0-only; MethodsX paper is CC-BY-NC-4.0.
+distributions:
+- role: publication_landing
+  url: https://doi.org/10.1016/j.mex.2025.103684
+  reachability: public
+  notes: MethodsX (2025), PMC12637394.
+- role: source_repo
+  url: https://github.com/zyliamwei/pCASL_Simulation
+  reachability: public
+  notes: GPL-3.0 MATLAB scripts including MethodsX_Main1_BIC_Protocol_FlowPatternSim.m.
+last_verified: '2026-12-02'
+short_name: Mouse pCASL BIC Protocol
+included_methods:
+- pCASL bidirectional crusher gradient labeling efficiency calibration
+- Bloch flow-driven adiabatic inversion simulation scripts
+citations:
+- bibkey: yang2025implementa
+  role: primary_method
+- bibkey: yang2026bidirectio
+  role: background_methodology

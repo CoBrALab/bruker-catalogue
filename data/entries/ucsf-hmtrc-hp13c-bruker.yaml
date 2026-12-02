@@ -1,0 +1,84 @@
+id: ucsf-hmtrc-hp13c-bruker
+title: UCSF-HMTRC Hyperpolarized 13C Bruker Pulse Sequence Suite
+short_name: UCSF-HMTRC Bruker 13C
+categories:
+- pulse_sequence
+summary: Suite of hyperpolarized 13C Bruker ParaVision pulse sequences maintained by the NIH-funded UCSF
+  Hyperpolarized MRI Technology Resource Center (HMTRC), covering Bruker Slab Spectroscopy, 2D CSI, 2D
+  EPSI, and metabolite-specific spectral-spatial EPI on private request-access GitHub repositories.
+research_group_ids:
+- ucsf-hmtrc
+included_methods:
+- Bruker Slab Spectroscopy
+- Bruker 2D CSI
+- Bruker 2D EPSI
+- Bruker Metabolite-Specific SPSP-EPI
+modalities:
+- metabolic_dmi_hp
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 13C
+readouts:
+- csi_svs_spectroscopy
+- epi
+species_anatomy:
+- tumor_oncology
+- liver_abdomen
+- whole_body_preclinical
+tags:
+- multi_method_archive
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - '6.0'
+  notes: Metabolite-specific ramp-sampled symmetric EPI for hyperpolarized 13C validated on Bruker ParaVision
+    6.0 in Sahin et al. (Tomography 2023); UCSF-HMTRC private org also maintains Bruker Slab Spectroscopy,
+    2D CSI, and 2D EPSI repositories.
+field_strength:
+  status: verified
+  values_tesla:
+  - 3.0
+  hardware_notes: Preclinical metabolite-specific 13C EPI validated on a 3 T Bruker BioSpec system in
+    Sahin et al. (Tomography 2023); requires 13C broadband transmit/receive coil and DNP polarizer.
+access:
+  mode: request_access
+  instructions: Request GitHub repository access from the UCSF Hyperpolarized MRI Technology Resource
+    Center as instructed on the public UCSF-HMTRC GitHub organization profile (github.com/UCSF-HMTRC).
+    Repositories stay private because they depend on proprietary vendor components.
+  request_channels:
+  - email
+  - direct
+  delivery_method: private_github_repo
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: proprietary_private
+  notes: Private GitHub repositories under UCSF-HMTRC require direct access approval because the methods
+    incorporate proprietary Bruker ParaVision components. Companion MATLAB design/recon tools (LarsonLab/hyperpolarized-mri-toolbox)
+    are public.
+known_upstream_caveats:
+- Underlying sequence repositories under UCSF-HMTRC are private and require institutional request approval.
+- The UCSF HMTRC web portal (hyperpolarizedmri.ucsf.edu) may return HTTP 403 to automated clients; use
+  github.com/UCSF-HMTRC as the primary public entry point.
+distributions:
+- role: org_portal
+  url: https://github.com/UCSF-HMTRC
+  reachability: public
+  notes: Public GitHub organization profile README listing request-access Bruker Slab Spectroscopy, 2D
+    CSI, and 2D EPSI private sequence repositories.
+- role: lab_portal
+  url: https://hyperpolarizedmri.ucsf.edu/research-tools-dissemination
+  reachability: network_restricted_403
+  notes: Official UCSF HMTRC dissemination webpage linked from the GitHub organization profile (returns
+    HTTP 403 to non-browser automated requests).
+relations:
+- target_id: mda-pv6-hpmr
+  type: alternative_to
+  notes: Alternative Bruker ParaVision 6 hyperpolarized 13C EPI/CSI/spectroscopy sequence suite alongside
+    MD Anderson MRSL's hpMR.
+citations:
+- bibkey: sahin2023metabolite
+  role: primary_method
+last_verified: '2026-12-02'

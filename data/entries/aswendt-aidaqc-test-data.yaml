@@ -1,0 +1,52 @@
+id: aswendt-aidaqc-test-data
+title: AIDAqc Compact Raw Bruker ParaVision Test Data (testdata_AIDA)
+categories:
+- reference_dataset
+summary: Compact CC-BY-NC-SA-4.0 software test repository (26.9 MB) hosting raw Bruker ParaVision 6.0.1
+  9.4 T scan directories alongside reference NIfTI conversions and expected AIDAqc/AIDAmri pipeline outputs.
+research_group_ids:
+- cologne-aswendt
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- validation_fixture
+- qc
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: 9.4 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://gin.g-node.org/Aswendt_Lab/testdata_AIDA.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-NC-SA-4.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://gin.g-node.org/Aswendt_Lab/testdata_AIDA
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: kalantari2024automated
+  role: primary_method
+usage_notes: Minimal software test fixture explicitly titled 'AIDAqc test data' and linked from the AIDAqc
+  README for validating raw Bruker ingestion, NIfTI conversion, and automated QC processing.
+relations:
+- target_id: aswendt-aidaqc
+  type: validates
+  notes: Compact PV6.0.1 regression test fixture for AIDAqc and AIDAmri.

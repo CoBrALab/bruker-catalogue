@@ -1,0 +1,55 @@
+id: kit-freiburg-inbore-treadmill-mri
+title: KIT / Freiburg In-Bore Air-Suspended Spherical Treadmill CAD and Motion-Gating Rig (15.2 T)
+categories:
+- hardware_cad
+- software
+summary: Five Autodesk Inventor (.ipt) CAD files (17 mm air-suspended sphere, 18 mm six-hole holder, slider,
+  and webcam mount) plus motion-tracking and retrospective gating code for active behavioral MRI inside
+  a 15.2 T Bruker BioSpec.
+research_group_ids:
+- kit-freiburg-mri
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- cad_model
+- animal_holder
+- trigger_rig
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.3
+field_strength:
+  status: verified
+  values_tesla:
+  - 15.2
+  hardware_notes: 15.2 T (Bruker BioSpec 15.2 T with RF volume coil)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://github.com/chenakkara/Treadmill_MRI.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/chenakkara/Treadmill_MRI
+  reachability: public
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12627492/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: chenakkara2025motion
+  role: primary_method
+usage_notes: Peer-reviewed Scientific Reports CAD and motion-gating repository built and validated on
+  a 15.2 T Bruker BioSpec running ParaVision 360 v3.3.

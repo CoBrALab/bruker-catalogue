@@ -1,0 +1,61 @@
+id: ox-spec2nii
+title: spec2nii (Multi-Format MRS to NIfTI-MRS Converter with Native Bruker Loader)
+categories:
+- software
+summary: Canonical BSD-3-Clause Python converter translating in vivo single-voxel MRS and MRSI data into
+  the standardized NIfTI-MRS format, featuring native Bruker ParaVision fid, 2dseq, and rawdata loaders
+  built with brukerapi.
+research_group_ids:
+- oxford-win-fmrib
+- isi-brno
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- converter_reader
+- bids
+- python
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/wtclarke/spec2nii.
+  delivery_method: public_repo
+licensing:
+  code_license: BSD-3-Clause
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/wtclarke/spec2nii
+  reachability: public
+- role: package_registry
+  url: https://pypi.org/project/spec2nii/
+  reachability: public
+- role: archive
+  url: https://zenodo.org/records/24293688
+  reachability: public
+last_verified: '2026-12-02'
+short_name: spec2nii
+usage_notes: Dedicated spec2nii/bruker.py module plus bruker_fid_override.json, bruker_2dseq_override.json,
+  bruker_rawdata_override.json, and bruker_properties.json.
+citations:
+- bibkey: clarke2022nifti
+  role: primary_method

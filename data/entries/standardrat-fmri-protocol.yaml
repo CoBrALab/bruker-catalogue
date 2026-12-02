@@ -3,9 +3,8 @@ title: StandardRat (Consensus Rat Resting-State fMRI Bruker Protocol)
 short_name: StandardRat
 categories:
 - protocol
-summary: MultiRat Consortium consensus rat resting-state fMRI acquisition protocol
-  providing Bruker ParaVision 6 parameter cards, slice/shim placement guides, and
-  BrkRaw/BIDS scan sheets.
+summary: MultiRat Consortium consensus rat resting-state fMRI acquisition protocol providing Bruker ParaVision
+  6 parameter cards, slice/shim placement guides, and BrkRaw/BIDS scan sheets.
 research_group_ids:
 - radboud-multirat
 modalities:
@@ -33,12 +32,11 @@ field_strength:
   range_tesla:
     min: 4.7
     max: 11.7
-  hardware_notes: 7 T reference parameter cards with multi-field guidance across 4.7
-    T to 11.7 T.
+  hardware_notes: 7 T reference parameter cards with multi-field guidance across 4.7 T to 11.7 T.
 access:
   mode: open_download
-  instructions: Download Bruker protocol guides and parameter sheets directly from
-    grandjeanlab/StandardRat on GitHub (also discussed on PCI-Community /t/648).
+  instructions: Download Bruker protocol guides and parameter sheets directly from grandjeanlab/StandardRat
+    on GitHub (also discussed on PCI-Community /t/648).
   request_channels:
   - direct
   delivery_method: public_repo
@@ -54,5 +52,7 @@ distributions:
   reachability: login_gated
 citations:
 - bibkey: grandjean2023standardrat
+  role: primary_method
+- bibkey: vrooman2025fmri
   role: primary_method
 last_verified: '2026-12-02'

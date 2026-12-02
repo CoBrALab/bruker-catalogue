@@ -1,0 +1,50 @@
+id: eth-open-translation-stage
+title: open_translation_stage (MRI-Compatible Water-Cooled Translational Stage for In-Bore Optical Alignment)
+categories:
+- hardware_cad
+summary: Open-source GPL-3.0 CAD models (681 hardware files) for an MRI-compatible, water-cooled precision
+  translational stage that positions an optical microscope inside a Bruker BioSpec 70/20 USR 7 T bore
+  without magnetic susceptibility distortion.
+research_group_ids:
+- eth-ini-grewe
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- cad_model
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Physical CAD/hardware model independent of ParaVision software version.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: 7 T (Bruker BioSpec 70/20 USR with BGA 9SHP 90 mm gradient insert)
+access:
+  mode: open_download
+  instructions: Download open CAD/hardware files directly from https://github.com/rlemubaghs/open_translation_stage.
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/rlemubaghs/open_translation_stage
+  reachability: public
+- role: publication
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13441971/
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: ubaghs2026simultaneo
+  role: primary_method
+usage_notes: Standalone GPL-3.0 CAD repository for an in-bore positioning stage validated in a Bruker
+  BioSpec 70/20 USR 7 T scanner.

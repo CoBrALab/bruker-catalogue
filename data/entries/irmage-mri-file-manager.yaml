@@ -1,0 +1,65 @@
+id: irmage-mri-file-manager
+title: MRI File Manager / populse mri_conv (Bruker PV5-PV360 Viewer, ImageJ Plugin & NIfTI/BIDS Converter)
+categories:
+- software
+summary: Cross-platform Java viewer, ImageJ/Fiji plugin, and headless converter that reads Bruker ParaVision
+  5, 6, 7, and 360 2dseq datasets and exports 5D NIfTI-1 or BIDS with JSON metadata sidecars, anonymization,
+  and FSL/MRtrix bvecs/bvals.
+research_group_ids:
+- grenoble-irmage-gipsa
+modalities:
+- general_multi_modality
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- converter_reader
+- viewer
+- bids
+- python
+- java_imagej
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/populse/mri_conv.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file found in upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/populse/mri_conv
+  reachability: public
+- role: documentation
+  url: https://imagej.net/ij/plugins/mri-file-manager/index.html
+  reachability: public
+- role: source_repo
+  url: https://github.com/montigno/Bruker_imageJ
+  reachability: public
+last_verified: '2026-12-02'
+short_name: MRI File Manager
+usage_notes: Native Bruker ParaVision 5, 6, 7, and PV360 reader (32-bit float, 5D multi-echo/repetition,
+  RAS orientation, diffusion bvec/bval export) maintained in populse/mri_conv v26.3.0a and paired with
+  the ImageJ plugin.
+citations:
+- bibkey: brossard2020mp3
+  role: primary_method

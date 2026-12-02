@@ -1,0 +1,58 @@
+id: muenster-mrax
+title: MRax (JAX Differentiable Quantitative MRI Framework with Bruker ParaVision & Pulseq Import)
+categories:
+- framework_template
+- software
+summary: JAX-based Python framework for quantitative MRI combining unit-aware differentiable signal models,
+  Optax/proximal optimization, reconstruction, and portable .mrax study bundles. Provides native Bruker
+  ParaVision study/experiment importers (import_bruker_study, import_bruker_experiment) alongside Pulseq
+  (.seq) measurement import.
+research_group_ids:
+- muenster-radiology
+modalities:
+- t1_t2_relaxometry
+- general_multi_modality
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+readouts:
+- pulseq_arbitrary
+- not_applicable
+tags:
+- python
+- pulseq
+- simulator
+- reconstruction
+- analysis
+paravision_support:
+- generation: unspecified
+  status: tested
+  notes: mrax.io.import_bruker_study() and import_bruker_experiment() import ParaVision images, raw k-space
+    acquisitions, geometry, and experiment observables.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Install via pip install mrax (or pip install 'mrax[full,gui]') or clone chris-lippe/MRax
+    from GitHub.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+  notes: MIT license verified in pyproject.toml and Zenodo record 24346192.
+distributions:
+- role: source_repo
+  url: https://github.com/chris-lippe/MRax
+  reachability: public
+- role: zenodo_archive
+  url: https://zenodo.org/records/24346192
+  reachability: public
+  notes: Versioned Zenodo release (concept DOI 10.5281/zenodo.21723327).
+- role: documentation
+  url: https://chris-lippe.github.io/MRax/
+  reachability: public
+last_verified: '2026-12-02'
+short_name: MRax
+citations:
+- bibkey: lippe2026mrax
+  role: primary_method

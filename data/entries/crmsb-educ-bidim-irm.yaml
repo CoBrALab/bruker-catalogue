@@ -1,0 +1,44 @@
+id: crmsb-educ-bidim-irm
+title: EDUC_BiDiM_IRM (Interactive Julia & Python Bloch Simulation and Bruker Pulseq Templates)
+categories:
+- framework_template
+summary: Interactive educational and starter-template repository from CRMSB Bordeaux using Pluto (Julia)
+  and Jupyter/Colab (Python) notebooks to author PyPulseq sequences for bruker-pulseq, run Bloch and KomaMRI
+  simulations, and reconstruct acquisitions with MRIReco.jl.
+research_group_ids:
+- crmsb-bordeaux
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+readouts:
+- pulseq_arbitrary
+tags:
+- pulseq
+- julia
+- python
+- simulator
+- reconstruction
+paravision_support:
+- generation: hardware_independent
+  status: tested
+  notes: Includes hands-on PyPulseq + bruker-pulseq notebook (4-2-hands_on_bruker_pulseq) and Pluto/Julia
+    template (src/template.jl).
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone CRMSB/EDUC_BiDiM_IRM from GitHub or launch the PyPulseq + bruker-pulseq notebook
+    directly in Google Colab.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+  notes: MIT License verified in repository LICENSE file.
+distributions:
+- role: source_repo
+  url: https://github.com/CRMSB/EDUC_BiDiM_IRM
+  reachability: public
+last_verified: '2026-12-02'
+short_name: EDUC_BiDiM_IRM

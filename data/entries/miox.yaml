@@ -1,0 +1,49 @@
+id: miox
+title: MIOX (Unified Multi-Vendor MR & Bruker ParaVision File Reader)
+categories:
+- software
+summary: BSD-3-Clause Python I/O library that opens MRI images, spectroscopy, raw k-space, RF pulse shapes,
+  and protocols from multiple vendors—including Bruker ParaVision 2dseq, fid, rawdata, MRS, and RF shapes—into
+  one unified Python object.
+research_group_ids:
+- independent-contributors
+modalities:
+- general_multi_modality
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- converter_reader
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download or install from https://github.com/julianmer/MIOX.
+  delivery_method: public_repo
+licensing:
+  code_license: BSD-3-Clause
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/julianmer/MIOX
+  reachability: public
+last_verified: '2026-12-02'
+short_name: MIOX
+usage_notes: Dedicated native readers for Bruker 2dseq images, Bruker fid and rawdata k-space, Bruker
+  in vivo MRS, Bruker RF pulse shapes, and JCAMP-DX parameters.

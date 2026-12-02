@@ -2,72 +2,84 @@ id: crmsb-mp2rage-cs-pv360
 title: MP2RAGE-CS for ParaVision 360
 short_name: a_MP2RAGE_CS_360
 categories:
-  - pulse_sequence
-  - software
-summary: ParaVision 360 port of the CRMSB compressed-sensing MP2RAGE sequence using the native Bruker Encoding tab, paired with open Julia MRIReco.jl reconstruction code.
+- pulse_sequence
+- software
+summary: ParaVision 360 port of the CRMSB compressed-sensing MP2RAGE sequence using the native Bruker
+  Encoding tab, paired with open Julia MRIReco.jl reconstruction code.
 research_group_ids:
-  - crmsb-bordeaux
+- crmsb-bordeaux
 included_methods:
-  - a_MP2RAGE_CS_360
+- a_MP2RAGE_CS_360
 modalities:
-  - t1_t2_relaxometry
-  - structural_anatomical
+- t1_t2_relaxometry
+- structural_anatomical
 platforms:
-  - bruker_paravision
+- bruker_paravision
 nuclei:
-  - 1H
+- 1H
 readouts:
-  - flash_gre
+- flash_gre
 species_anatomy:
-  - mouse_brain
+- mouse_brain
 tags:
-  - compressed_sensing
-  - reconstruction
-  - julia
+- compressed_sensing
+- reconstruction
+- julia
 paravision_support:
-  - generation: pv360
-    status: tested
-    subversions:
-      - pv360.3.5
-      - pv360.3.6
-      - pv360.3.7
-    notes: PV360.3.7 binary (method v1.1.0, compiled by Andrew Yung, UBC) added 2026-10-15; no .PvProtocols file for v3.7 yet.
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+  - pv360.3.7
+  notes: PV360.3.7 binary (method v1.1.0, compiled by Andrew Yung, UBC) added 2026-10-15; no .PvProtocols
+    file for v3.7 yet.
 field_strength:
   status: verified
   values_tesla:
-    - 7.0
+  - 7.0
 access:
   mode: open_with_agreement
-  instructions: Pre-compiled PV360 binaries and Julia reconstruction code are downloadable on GitHub. Contact Aurélien Trotier at CRMSB Bordeaux to sign the sequence transfer agreement for publication use or private source access.
+  instructions: Pre-compiled PV360 binaries and Julia reconstruction code are downloadable on GitHub.
+    Contact Aurélien Trotier at CRMSB Bordeaux to sign the sequence transfer agreement for publication
+    use or private source access.
   request_channels:
-    - direct
-    - email
+  - direct
+  - email
   delivery_method: public_repo
 licensing:
   code_license: MIT
   sequence_terms: transfer_agreement_required
-  notes: Repository carries an MIT LICENSE covering the Julia reconstruction code, while CRMSB requires signing a transfer agreement for publication use of the compiled Bruker method.
+  notes: Repository carries an MIT LICENSE covering the Julia reconstruction code, while CRMSB requires
+    signing a transfer agreement for publication use of the compiled Bruker method.
 known_upstream_caveats:
-  - PV360.3.7 distribution ships the compiled binary (v1.1.0) without a matching .PvProtocols file yet.
-  - Private source repository requires direct request to CRMSB Bordeaux.
-install_notes: |
-  1. Copy the matching PV360 binary (.PvUserBinMethod) to /opt/PV360.X.X/share/.
+- PV360.3.7 distribution ships the compiled binary (v1.1.0) without a matching .PvProtocols file yet.
+- Private source repository requires direct request to CRMSB Bordeaux.
+install_notes: '1. Copy the matching PV360 binary (.PvUserBinMethod) to /opt/PV360.X.X/share/.
+
   2. Import via ParaVision File -> Import -> Binary Method.
+
   3. Run the bundled Julia MRIReco.jl scripts for offline compressed-sensing reconstruction.
+
+  '
 distributions:
-  - role: binary_download
-    url: https://github.com/CRMSB/SEQ_BRUKER_a_MP2RAGE_CS_360
-    reachability: public
-    notes: Pre-compiled PV360.3.5, 3.6, and 3.7 binaries plus Julia reconstruction pipeline.
+- role: binary_download
+  url: https://github.com/CRMSB/SEQ_BRUKER_a_MP2RAGE_CS_360
+  reachability: public
+  notes: Pre-compiled PV360.3.5, 3.6, and 3.7 binaries plus Julia reconstruction pipeline.
+- role: forum_topic
+  url: https://pci-community.com/t/1059
+  reachability: login_gated
+  notes: PCI-Community announcement thread.
 contact_ids:
-  - aurelien-trotier
-  - emeline-ribot
+- aurelien-trotier
+- emeline-ribot
 family_id: crmsb-mp2rage-cs
 relations:
-  - target_id: crmsb-mp2rage-cs-pv6
-    type: pv_port_of
-    notes: ParaVision 360 port of the PV6.0.1/PV7.0.0 MP2RAGE-CS method.
+- target_id: crmsb-mp2rage-cs-pv6
+  type: pv_port_of
+  notes: ParaVision 360 port of the PV6.0.1/PV7.0.0 MP2RAGE-CS method.
 citations:
-  - bibkey: trotier2019mp2rage
-    role: primary_method
-last_verified: "2026-12-02"
+- bibkey: trotier2019mp2rage
+  role: primary_method
+last_verified: '2026-12-02'

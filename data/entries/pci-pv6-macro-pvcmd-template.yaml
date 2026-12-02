@@ -1,0 +1,45 @@
+id: pci-pv6-macro-pvcmd-template
+title: ParaVision 6+ Macro Instruction Parameter Access Template (pvcmd / ParxServer)
+short_name: pvcmd Macro Template
+categories:
+- framework_template
+summary: Reusable Bruker ParaVision macro CLI command pattern (Denis Grenier, CREATIS) using pvcmd -a
+  ParxServer ParamGetValue and ParamsSetValue (-psid 0) to query and update scan instruction parameters
+  programmatically in ParaVision 6, 7, and 360.
+research_group_ids:
+- creatis-lyon
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- utility_script
+paravision_support:
+- generation: pv6
+  status: tested
+- generation: pv7
+  status: tested
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: 'Sign in to Bruker PCI-Community and copy the pvcmd macro snippet from topic #1074.'
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: NONE
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/1074
+  reachability: login_gated
+  notes: PCI-Community pvcmd ParxServer macro snippet.
+last_verified: '2026-12-02'

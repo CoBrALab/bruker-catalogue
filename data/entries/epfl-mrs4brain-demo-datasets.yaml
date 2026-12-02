@@ -1,0 +1,61 @@
+id: epfl-mrs4brain-demo-datasets
+title: MRS4Brain Preclinical 1H & 2H MRSI, SVS & dMRS Raw Bruker Demo Datasets (9.4 T & 14.1 T)
+categories:
+- reference_dataset
+summary: CC-BY-4.0 companion demo and validation archive (957 MB) for the MRS4Brain Toolbox containing
+  raw Bruker ParaVision 360 MRSI, single-voxel spectroscopy (SVS, including SPECIAL), and diffusion-weighted
+  MRS (DWS) datasets at 9.4 T and 14.1 T.
+research_group_ids:
+- epfl-cibm-mrs4brain
+modalities:
+- metabolic_dmi_hp
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 2H
+- 1H
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+tags:
+- validation_fixture
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  - 14.1
+  hardware_notes: 9.4 T, 14.1 T
+access:
+  mode: open_download
+  instructions: Download the raw Bruker ParaVision reference dataset directly from https://zenodo.org/records/19469077.
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: open_source
+distributions:
+- role: archive
+  url: https://zenodo.org/records/19469077
+  reachability: public
+- role: publication
+  url: https://doi.org/10.5281/zenodo.18270164
+  reachability: public
+last_verified: '2026-12-02'
+citations:
+- bibkey: alves2026mrs4brain
+  role: primary_method
+- bibkey: alves2026mrs4brain2
+  role: dataset
+usage_notes: Official software demonstration and test dataset bundle ('Data for MRS4Brain') packaged explicitly
+  to validate preprocessing, fitting, quantification, and metabolic mapping in the MRS4Brain Toolbox across
+  9.4 T and 14.1 T Bruker spectroscopy formats.
+relations:
+- target_id: epfl-mrs4brain-toolbox
+  type: validates
+  notes: 9.4 T and 14.1 T PV360 MRSI/SVS/DWS demo archive for MRS4Brain.
