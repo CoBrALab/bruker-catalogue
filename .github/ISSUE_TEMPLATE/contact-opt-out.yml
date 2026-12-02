@@ -1,0 +1,45 @@
+name: Contact Consent or Entry Opt-Out
+description: Approve or update your own Contact email, remove your email address, or request full removal of a Catalogue Entry.
+title: "[Consent / Opt-Out]: "
+labels: ["catalogue:opt-out"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Safety & Verification Notice:**
+        > - **Do NOT upload** Bruker binaries or private files.
+        > - **Do NOT submit another person's email address.** Only the Contact owner (matching their author, repository owner, or institutional identity) may approve publishing an email address.
+        > - Verified email removals and full Catalogue Entry takedowns are completed within **seven calendar days** and permanently suppressed from future discovery sweeps.
+
+  - type: dropdown
+    id: request-type
+    attributes:
+      label: Request Type
+      options:
+        - Approve or update my own Contact email
+        - Remove my Contact email (keep public entry metadata)
+        - Remove full Catalogue Entry (takedown and permanent exclusion)
+    validations:
+      required: true
+
+  - type: input
+    id: entry-id
+    attributes:
+      label: Catalogue Entry ID(s) or Contact Name
+      description: Affected `/entries/<id>/` slug(s) and/or Contact name.
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Entry Title (optional)
+      description: Pre-filled when opened from an entry page.
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and Identity Verification
+      description: Provide your institutional/ORCID/GitHub profile link matching the entry or publication. Include your own email address ONLY if requesting to publish or update it publicly.
+    validations:
+      required: true

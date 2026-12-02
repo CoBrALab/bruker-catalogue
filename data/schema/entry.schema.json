@@ -1,0 +1,506 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cobralab.github.io/bruker-catalogue/schema/entry.schema.json",
+  "title": "Bruker ParaVision MRI Catalogue Entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "categories",
+    "summary",
+    "research_group_ids",
+    "modalities",
+    "platforms",
+    "paravision_support",
+    "field_strength",
+    "access",
+    "licensing",
+    "last_verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "short_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "pulse_sequence",
+          "protocol",
+          "software",
+          "framework_template",
+          "reference_dataset",
+          "hardware_cad"
+        ]
+      }
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "research_group_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "included_methods": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "modalities": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$"
+      }
+    },
+    "platforms": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "bruker_paravision",
+          "pulseq_hardware_independent",
+          "siemens_reference",
+          "varian_agilent"
+        ]
+      }
+    },
+    "nuclei": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "1H",
+          "2H",
+          "13C",
+          "15N",
+          "19F",
+          "23Na",
+          "31P",
+          "129Xe",
+          "multi_nuclear"
+        ]
+      }
+    },
+    "readouts": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$"
+      }
+    },
+    "species_anatomy": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:_[a-z0-9]+)*$"
+      }
+    },
+    "paravision_support": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["generation", "status"],
+        "properties": {
+          "generation": {
+            "type": "string",
+            "enum": [
+              "pv5",
+              "pv6",
+              "pv7",
+              "pv360",
+              "hardware_independent",
+              "unspecified"
+            ]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "tested",
+              "partial",
+              "experimental",
+              "data_reader_only",
+              "unknown"
+            ]
+          },
+          "versions": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "subversions": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "pv360.1",
+                "pv360.2",
+                "pv360.3.1",
+                "pv360.3.2",
+                "pv360.3.3",
+                "pv360.3.5",
+                "pv360.3.6",
+                "pv360.3.7",
+                "pv360.unspecified"
+              ]
+            }
+          },
+          "os_target": {
+            "type": "string",
+            "minLength": 1
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "field_strength": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": ["verified", "inferred", "universal", "unspecified"]
+        },
+        "values_tesla": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
+        "range_tesla": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min", "max"],
+          "properties": {
+            "min": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "max": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "calibration_warning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hardware_notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "access": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "instructions"],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "open_download",
+            "open_with_agreement",
+            "request_access",
+            "login_gated_forum"
+          ]
+        },
+        "instructions": {
+          "type": "string",
+          "minLength": 1
+        },
+        "request_channels": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "direct",
+              "web_form",
+              "email",
+              "github_discussion",
+              "github_issue",
+              "pci_forum",
+              "transfer_office"
+            ]
+          }
+        },
+        "delivery_method": {
+          "type": "string",
+          "enum": [
+            "public_repo",
+            "direct_archive",
+            "private_github_repo",
+            "email_archive",
+            "forum_attachment",
+            "zenodo_osf"
+          ]
+        },
+        "requires_eula": {
+          "type": "boolean"
+        },
+        "requires_pci_account": {
+          "type": "boolean"
+        }
+      }
+    },
+    "licensing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code_license", "sequence_terms"],
+      "properties": {
+        "code_license": {
+          "type": "string",
+          "enum": [
+            "MIT",
+            "GPL-3.0-only",
+            "Apache-2.0",
+            "BSD-3-Clause",
+            "AGPL-3.0-only",
+            "CC-BY-4.0",
+            "custom",
+            "NONE",
+            "UNAUDITED"
+          ]
+        },
+        "sequence_terms": {
+          "type": "string",
+          "enum": [
+            "open_source",
+            "bruker_pci",
+            "eula_required",
+            "transfer_agreement_required",
+            "evaluation_only",
+            "proprietary_private",
+            "not_applicable"
+          ]
+        },
+        "acknowledgement_text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "usage_notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "strengths": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "install_notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "known_upstream_caveats": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "distributions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["role", "url", "reachability"],
+        "properties": {
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://"
+          },
+          "reachability": {
+            "type": "string",
+            "enum": ["public", "network_restricted_403", "login_gated"]
+          },
+          "status": {
+            "type": "string",
+            "enum": ["active", "archived", "unavailable"],
+            "default": "active"
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "contact_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      }
+    },
+    "contact_visibility_overrides": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["hide_email"],
+        "properties": {
+          "hide_email": {
+            "type": "boolean"
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "family_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "relations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["target_id", "type"],
+        "properties": {
+          "target_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "supersedes",
+              "pv_port_of",
+              "variant_of",
+              "alternative_to",
+              "reconstructs",
+              "processes",
+              "designs_waveforms_for",
+              "calibrates_for",
+              "validates"
+            ]
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "citations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["bibkey", "role"],
+        "properties": {
+          "bibkey": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "primary_method",
+              "companion_software",
+              "application",
+              "background_methodology",
+              "dataset"
+            ]
+          }
+        }
+      }
+    },
+    "last_verified": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

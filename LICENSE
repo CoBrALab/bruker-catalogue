@@ -1,0 +1,18 @@
+Dual Licensing Summary — Bruker ParaVision MRI Sequence Catalogue
+=================================================================
+
+This repository is dual-licensed by directory:
+
+1. Catalogue Metadata (`data/`)
+   Licensed under the Creative Commons Attribution 4.0 International License
+   (CC-BY-4.0). See `LICENSE-DATA` for the full license text.
+
+2. Website Source Code and Validation/Maintenance Scripts (`site/`, `scripts/`)
+   Licensed under the MIT License. See `LICENSE-CODE` for the full license text.
+
+3. Third-Party Works and Upstream Resources
+   All third-party pulse sequences, protocols, software packages, frameworks,
+   reference datasets, hardware/CAD models, and cached verbatim paper abstracts
+   referenced or attributed in this Catalogue remain the property of their
+   respective authors and publishers and are governed by their respective
+   upstream licenses.

@@ -1,0 +1,3 @@
+# Static website images under site/public/ or documentation figures under docs/
+# allowed to exceed the 1 MiB file size limit in scripts/leak_check.py.
+site/public/og-card.png

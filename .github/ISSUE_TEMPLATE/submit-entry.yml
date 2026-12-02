@@ -1,0 +1,123 @@
+name: Submit Catalogue Entry
+description: Propose a Bruker ParaVision pulse sequence, protocol, software tool, framework/template, reference dataset, or hardware/CAD design.
+title: "[Entry]: "
+labels: ["catalogue:submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Safety Notice (Mandatory):**
+        > - **Do NOT upload or paste** Bruker ParaVision binaries (`.PvUserBinMethod`, `.PvUserSrcMethod`, `.PvProtocols`), proprietary `.ppg`/header files, or private source code.
+        > - **Do NOT enter another person's email address.** This form does not collect email addresses. If you are an author and want to publish your own Contact email on an entry, submit a separate **Contact Consent / Opt-Out** issue.
+
+  - type: input
+    id: title
+    attributes:
+      label: Resource Title
+      description: Clear display title of the resource.
+      placeholder: "e.g., MP2RAGE-CS for ParaVision 360"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: categories
+    attributes:
+      label: Entry Categories
+      description: Select every category that applies to this resource.
+      options:
+        - label: Pulse Sequence (`pulse_sequence`)
+        - label: Protocol (`protocol`)
+        - label: Software & Tools (`software`)
+        - label: Framework & Template (`framework_template`)
+        - label: Reference Dataset (`reference_dataset` — phantom, official standard, or benchmark validation dataset only)
+        - label: Hardware & CAD (`hardware_cad`)
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Technical Summary
+      description: Write 1 to 3 concise sentences explaining what this resource does on Bruker ParaVision systems.
+    validations:
+      required: true
+
+  - type: input
+    id: research-group
+    attributes:
+      label: Research Group / Lab / Organization
+      description: Laboratory, principal investigator, institution, and country (or "Independent contributor").
+    validations:
+      required: true
+
+  - type: textarea
+    id: distributions
+    attributes:
+      label: Public Distribution URLs
+      description: Links to public GitHub repositories, Zenodo/OSF archives, lab webpages, or Bruker PCI-Community topic URLs (omit private 404 URLs).
+    validations:
+      required: true
+
+  - type: input
+    id: paravision
+    attributes:
+      label: ParaVision Support
+      description: Supported generations and minor versions (e.g., PV6.0.1, PV7.0.0, PV360.3.6, or hardware-independent).
+    validations:
+      required: true
+
+  - type: input
+    id: field-strength
+    attributes:
+      label: Magnetic Field Strength (Tesla)
+      description: Verified field strength(s) in Tesla, universal, or unspecified.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: access-mode
+    attributes:
+      label: Access Mode
+      options:
+        - open_download
+        - open_with_agreement
+        - request_access
+        - login_gated_forum
+    validations:
+      required: true
+
+  - type: textarea
+    id: access-instructions
+    attributes:
+      label: Access Instructions
+      description: How a researcher downloads or requests access (public repo, web form, GitHub Discussion/Issue, PCI-Community thread). Do not paste third-party emails.
+    validations:
+      required: true
+
+  - type: input
+    id: licensing
+    attributes:
+      label: License and Usage Terms
+      description: Upstream SPDX license (MIT, GPL-3.0-only, Apache-2.0, BSD-3-Clause, CC-BY-4.0, NONE, etc.) and any Bruker PCI / EULA / transfer agreement terms.
+    validations:
+      required: true
+
+  - type: textarea
+    id: citations
+    attributes:
+      label: Citations (DOI / PMID)
+      description: Primary paper DOI(s), PMID(s), or Zenodo DOI(s) if published.
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Modalities, Nuclei, Readouts, Species/Anatomy, and Notes
+      description: Optional technical details, included method names, installation notes, or upstream caveats.
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Mandatory Safety Confirmations
+      options:
+        - label: I confirm this submission contains no Bruker binaries, proprietary vendor files, or private source code.
+          required: true
+        - label: I confirm this submission contains no unapproved personal or institutional email addresses.
+          required: true

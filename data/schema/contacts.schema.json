@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cobralab.github.io/bruker-catalogue/schema/contacts.schema.json",
+  "title": "Bruker ParaVision MRI Catalogue Public Contacts",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contacts"],
+  "properties": {
+    "contacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["contact_id", "name", "contact_consent"],
+        "properties": {
+          "contact_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          },
+          "affiliation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "research_group_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            }
+          },
+          "public_urls": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https?://"
+            }
+          },
+          "contact_consent": {
+            "type": "string",
+            "enum": ["pending", "approved", "declined"]
+          },
+          "consent_date": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "email": {
+            "type": "string",
+            "format": "email"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "contact_consent": {
+                  "enum": ["approved", "declined"]
+                }
+              },
+              "required": ["contact_consent"]
+            },
+            "then": {
+              "required": ["consent_date"]
+            }
+          },
+          {
+            "if": {
+              "not": {
+                "properties": {
+                  "contact_consent": {
+                    "const": "approved"
+                  }
+                },
+                "required": ["contact_consent"]
+              }
+            },
+            "then": {
+              "not": {
+                "required": ["email"]
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "contact_consent": {
+                  "const": "approved"
+                }
+              },
+              "required": ["contact_consent"]
+            },
+            "then": {
+              "required": ["email", "consent_date"]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

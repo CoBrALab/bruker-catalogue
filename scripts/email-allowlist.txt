@@ -1,0 +1,10 @@
+# Non-researcher tooling and test fixture email addresses allowed ONLY in
+# --scope repo (never applied in --scope published).
+fixture-approved@example.org
+fixture-pending@example.org
+fixture-leaked@example.org
+fixture-tool@example.org
+fixture-researcher@example.org
+fixture-override@example.org
+actions@github.com
+noreply@github.com

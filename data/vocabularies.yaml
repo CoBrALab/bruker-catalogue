@@ -1,0 +1,240 @@
+# Controlled vocabularies for the Bruker ParaVision MRI Sequence Catalogue.
+# Slugs use lowercase snake_case; aliases enrich client-side MiniSearch indexing.
+
+modalities:
+  - slug: cest
+    label: CEST / Saturation Transfer
+    aliases: ["Z-spectrum", "acidoCEST", "DGE", "onVDMP", "WASABI", "WASSR", "NOE", "APT", "CESL"]
+  - slug: diffusion
+    label: Diffusion (DWI / DTI / DTD)
+    aliases: ["DWI", "DTI", "DTD", "b-tensor", "qMAS", "OGSE", "md-dmri", "QTI", "dMRS"]
+  - slug: perfusion_asl
+    label: Perfusion / ASL
+    aliases: ["ASL", "pCASL", "CASL", "SPIL", "FAIR", "CBF"]
+  - slug: magnetization_transfer
+    label: Magnetization Transfer (MT / ihMT / qMT)
+    aliases: ["MT", "ihMT", "qMT", "MPF", "SIR-qMT", "MTsat", "T1D"]
+  - slug: t1_t2_relaxometry
+    label: T1 / T2 / T2* Relaxometry
+    aliases: ["T1 mapping", "T2 mapping", "T2*", "MP2RAGE", "MESE", "MSME", "VFA", "MWF"]
+  - slug: fmri_functional
+    label: Functional MRI (fMRI / BOLD)
+    aliases: ["fMRI", "BOLD", "rsfMRI", "line scanning", "resting-state"]
+  - slug: structural_anatomical
+    label: Structural / Anatomical
+    aliases: ["T1w", "T2w", "RARE", "MPRAGE", "anatomical", "isotropic"]
+  - slug: ute_zte_short_t2
+    label: UTE / ZTE / Short-T2
+    aliases: ["UTE", "UTE3D", "ZTE", "MUTE", "short-T2", "radial UTE"]
+  - slug: ssfp_cardiac_motion
+    label: SSFP / Cardiac / Motion-Robust
+    aliases: ["bSSFP", "SG-BSSFP", "FISP", "self-gating", "cardiac", "cine"]
+  - slug: spectroscopy_mrsi
+    label: Spectroscopy / MRSI / CSI
+    aliases: ["MRS", "MRSI", "CSI", "SVS", "semiLASER", "PRESS", "SPECIAL", "FID-A"]
+  - slug: metabolic_dmi_hp
+    label: Metabolic (DMI / Hyperpolarized)
+    aliases: ["DMI", "deuterium", "2H", "hyperpolarized", "13C", "129Xe", "pyruvate"]
+  - slug: mrf_fingerprinting
+    label: MR Fingerprinting (MRF)
+    aliases: ["MRF", "CEST-MRF", "dictionary matching", "fingerprinting"]
+  - slug: b0_b1_calibration
+    label: B0 / B1+ Mapping & Calibration
+    aliases: ["B1+", "B1", "B0", "AFI", "DREAM", "Bloch-Siegert", "topup", "shimming", "GIRF"]
+  - slug: dce_dsc_contrast
+    label: DCE / Contrast-Enhanced
+    aliases: ["DCE-MRI", "gadoxetate", "contrast", "dynamic"]
+  - slug: general_multi_modality
+    label: General / Multi-Modality
+    aliases: ["multi-modality", "Pulseq", "general", "converter", "I/O", "hardware", "MRE"]
+
+readouts:
+  - slug: rare_tse
+    label: RARE / FSE / TSE
+    aliases: ["RARE", "RAREst", "FSE", "TSE", "TurboRARE", "vfaRARE", "RAREvfl"]
+  - slug: epi
+    label: EPI (Spin-Echo / Gradient-Echo)
+    aliases: ["EPI", "DtiEpi", "frEPI", "DW-EPI", "multishot EPI"]
+  - slug: flash_gre
+    label: FLASH / GRE / SPGR
+    aliases: ["FLASH", "GRE", "SPGR", "MGE", "SegFLASH", "MP2RAGE"]
+  - slug: bssfp_fisp
+    label: bSSFP / FISP / TrueFISP
+    aliases: ["bSSFP", "FISP", "ME-SSFP", "CSI-SSFP", "TrueFISP"]
+  - slug: ute_radial
+    label: UTE / 3D Radial
+    aliases: ["UTE", "UTE3D", "radial", "golden-angle", "Fibonacci", "kooshball"]
+  - slug: spiral
+    label: Spiral / Non-Cartesian
+    aliases: ["spiral", "non-Cartesian", "IDEAL"]
+  - slug: mese_msme
+    label: MESE / MSME (Multi-Echo Spin-Echo)
+    aliases: ["MESE", "MSME", "MSE", "CPMG"]
+  - slug: spen_raser
+    label: SPEN / RASER (Spatiotemporal Encoding)
+    aliases: ["SPEN", "xSPEN", "RASER", "chirp"]
+  - slug: line_scanning
+    label: 1D / 2D Line Scanning
+    aliases: ["line scanning", "1D line scan", "2D line scan"]
+  - slug: csi_svs_spectroscopy
+    label: CSI / SVS / Echo-Planar SI
+    aliases: ["CSI", "SVS", "semiLASER", "PRESS", "SPECIAL", "EPSI", "MRSI"]
+  - slug: pulseq_arbitrary
+    label: Pulseq / Arbitrary Trajectory
+    aliases: ["Pulseq", ".seq", "arbitrary", "custom trajectory"]
+  - slug: not_applicable
+    label: Not Applicable / Sequence-Agnostic
+    aliases: ["sequence-agnostic", "hardware", "general I/O"]
+
+species_anatomy:
+  - slug: mouse_brain
+    label: Mouse brain
+    aliases: ["murine brain", "mouse", "brain"]
+  - slug: rat_brain
+    label: Rat brain
+    aliases: ["rat", "brain", "rodent brain"]
+  - slug: rodent_brain
+    label: Rodent brain (mouse & rat)
+    aliases: ["mouse and rat brain", "small-animal brain"]
+  - slug: spinal_cord
+    label: Spinal cord
+    aliases: ["cervical spinal cord", "rat spinal cord"]
+  - slug: heart_cardiac
+    label: Heart / Myocardium
+    aliases: ["cardiac", "myocardium", "mouse heart"]
+  - slug: liver_abdomen
+    label: Liver / Abdomen
+    aliases: ["mouse liver", "rat liver", "hepatobiliary", "abdomen", "kidney"]
+  - slug: tumor_oncology
+    label: Tumor / Pancreas / Oncology
+    aliases: ["glioma", "metastases", "pancreas", "pancreatitis", "tumor", "pHe"]
+  - slug: skeletal_muscle
+    label: Skeletal muscle
+    aliases: ["gastrocnemius", "muscle", "rat muscle"]
+  - slug: lung_thorax
+    label: Lung / Thorax
+    aliases: ["lung", "pulmonary", "ventilator"]
+  - slug: whole_body_preclinical
+    label: Preclinical (general / multi-organ)
+    aliases: ["preclinical", "in vivo", "small animal"]
+  - slug: ex_vivo_tissue
+    label: Ex vivo tissue / Specimen
+    aliases: ["ex vivo", "fixed tissue", "specimen"]
+  - slug: phantom_calibration
+    label: Phantom / Calibration
+    aliases: ["phantom", "test fixture", "calibration", "QA"]
+  - slug: mouse_head_cranium
+    label: Mouse head / Cranial mount
+    aliases: ["cranial window", "head holder", "mouse cradle"]
+  - slug: rat_body_holder
+    label: Rat / Multi-animal holder
+    aliases: ["rat holder", "surface coil holder", "cradle"]
+  - slug: non_human_primate_lemur
+    label: Multi-species (rodent & lemur)
+    aliases: ["lemur", "multi-species"]
+  - slug: human_reference
+    label: Human (reference benchmark)
+    aliases: ["human brain", "clinical reference"]
+
+tags:
+  # Canonical role tags (docs/SPEC.md Section 3.4)
+  - slug: reconstruction
+    label: Reconstruction
+    aliases: ["recon", "offline recon", "k-space reconstruction"]
+  - slug: analysis
+    label: Quantitative Analysis & Fitting
+    aliases: ["post-processing", "fitting", "quantification", "pipeline"]
+  - slug: converter_reader
+    label: Converter & Raw Reader
+    aliases: ["converter", "NIfTI", "BIDS", "DICOM", "ISMRMRD", "raw loader", "2dseq", "fid"]
+  - slug: viewer
+    label: Viewer & Visualization
+    aliases: ["GUI", "viewer", "napari", "Streamlit", "plotting"]
+  - slug: qc
+    label: Quality Control & Standardization
+    aliases: ["QC", "QA", "tSNR", "standardization", "wobble"]
+  - slug: utility_script
+    label: Utility Script / Forum Snippet
+    aliases: ["script", "template", "snippet", "helper", "ISA"]
+  - slug: waveform_design
+    label: Waveform & Schedule Design
+    aliases: ["gradient waveforms", "b-tensor", "schedule optimization", "FWF"]
+  - slug: physio_monitoring
+    label: Physiological Monitoring & Gating
+    aliases: ["respiratory gating", "trigger", "physiological recording"]
+  - slug: rf_shape_library
+    label: RF Pulse & Shape Library
+    aliases: ["RF pulses", "wave files", "chirp", "adiabatic"]
+  - slug: validation_fixture
+    label: Validation & Test Fixture
+    aliases: ["unit test", "benchmark dataset", "phantom dataset", "ground truth"]
+  - slug: cad_model
+    label: 3D-Printable CAD Model
+    aliases: ["CAD", "STL", "STEP", "FreeCAD", "3D printing"]
+  - slug: rf_coil
+    label: RF Coil Design
+    aliases: ["RF coil", "surface coil", "coil holder", "electromagnetics"]
+  - slug: animal_holder
+    label: Animal Holder / Cradle
+    aliases: ["mouse holder", "brain holder", "cranial window", "cradle"]
+  - slug: trigger_rig
+    label: Trigger & Stimulation Rig
+    aliases: ["Arduino", "stimulation rig", "sync trigger"]
+  # Technical, language, and method tags
+  - slug: compressed_sensing
+    label: Compressed Sensing
+    aliases: ["CS", "undersampling", "subspace"]
+  - slug: deep_learning
+    label: Deep Learning / Neural Network
+    aliases: ["ANN", "neural network", "AI", "deep-MRF"]
+  - slug: distortion_correction
+    label: Distortion Correction (topup / eddy)
+    aliases: ["topup", "eddy", "reverse phase encode", "AP/PA"]
+  - slug: denoising
+    label: Denoising & Degibbs
+    aliases: ["MP-PCA", "tMPPCA", "MLSVD", "unringing", "Gibbs"]
+  - slug: pulseq
+    label: Pulseq Ecosystem
+    aliases: ["PyPulseq", "Pulseq", ".seq"]
+  - slug: bids
+    label: BIDS Compatible
+    aliases: ["BIDS", "NIfTI", "metadata sidecar"]
+  - slug: ismrmrd
+    label: ISMRMRD / Gadgetron
+    aliases: ["ISMRMRD", "MRD", "Gadgetron", "BART"]
+  - slug: python
+    label: Python
+    aliases: ["PyPI", "NumPy", "PyTorch"]
+  - slug: matlab
+    label: MATLAB
+    aliases: ["Octave", ".m"]
+  - slug: julia
+    label: Julia
+    aliases: ["MRIReco.jl", "MRIFiles.jl"]
+  - slug: cpp_c
+    label: C / C++
+    aliases: ["ParaVision C", "method source", "PPG"]
+  - slug: docker
+    label: Docker / Containerized
+    aliases: ["container", "Docker"]
+  - slug: browser_app
+    label: Browser / Zero-Install Web App
+    aliases: ["HTML", "JavaScript", "zero-install"]
+  - slug: online_recon
+    label: Online ParaVision Reconstruction
+    aliases: ["online recon", "RecoRelations", "ISA"]
+  - slug: multi_method_archive
+    label: Multi-Method Package
+    aliases: ["bundle", "method family"]
+  - slug: parameter_specification
+    label: Parameter-Only Specification
+    aliases: ["protocol card", "parameter table", "SOP"]
+  - slug: motion_correction
+    label: Motion Correction & Self-Gating
+    aliases: ["MOCO", "self-gated", "ungated", "navigator"]
+  - slug: simulator
+    label: Bloch / Sequence Simulator
+    aliases: ["Bloch", "simulation", "EPG", "Bloch-McConnell"]
+  - slug: xnat_dicom
+    label: XNAT / DICOM Archive
+    aliases: ["XNAT", "PACS", "DICOM"]

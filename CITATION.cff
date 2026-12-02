@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: >-
+  Cite the original authors' papers for any indexed resource first. If you cite
+  the Catalogue itself, please use the metadata below.
+type: dataset
+title: Bruker ParaVision MRI Sequence Catalogue
+abstract: >-
+  A curated, schema-validated public catalogue of Bruker ParaVision MRI pulse
+  sequences, protocols, software and tools, frameworks and templates, reference
+  datasets, and hardware and CAD designs with verified citations and access
+  procedures.
+authors:
+  - family-names: Devenyi
+    given-names: Gabriel A.
+    affiliation: Cerebral Imaging Centre, Douglas Mental Health University Institute, McGill University (CoBrALab)
+  - name: CoBrALab
+repository-code: https://github.com/CoBrALab/bruker-catalogue
+url: https://cobralab.github.io/bruker-catalogue/
+license: CC-BY-4.0
+keywords:
+  - MRI
+  - Bruker
+  - ParaVision
+  - preclinical MRI
+  - pulse sequences
+  - open science
+version: 1.0.0
+date-released: '2026-12-02'

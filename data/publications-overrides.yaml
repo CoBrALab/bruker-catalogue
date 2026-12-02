@@ -1,0 +1,4 @@
+# Audited publisher license overrides for data/publications-cache.json.
+# Only add a bibkey here after verifying a CC-BY or CC0 license directly on the
+# publisher landing page when Crossref, OpenAlex, and PMC disagree.
+overrides: {}

@@ -1,22 +1,40 @@
 # Private Local Mirror — NEVER commit or publish
 binaries/
 
-# Local-only private contact details and outreach drafts — NEVER commit or publish
+# Local-only private contact details, outreach drafts, exclusions, and legacy backups
 .local/
 local-contacts.*
 outreach-local.*
-*.private.yml
-*.private.yaml
-*.private.json
-*.private.csv
+*.private.*
+
+# Local preview build output — NEVER commit or publish
+dist-local/
+
+# Proprietary ParaVision binaries, protocols, and raw MRI data
+*.PvUserBinMethod
+*.PvUserSrcMethod
+*.PvProtocols
+*.2dseq
+*.fid
+
+# Astro and Node build artifacts
+site/node_modules/
+site/dist/
+site/.astro/
+node_modules/
+dist/
 
 # Local scratchpads and planning drafts
 .scratch/
 
-# Tooling, environments, and OS artifacts
+# Python environments and caches
 .venv/
 __pycache__/
 *.pyc
-node_modules/
-dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS artifacts
 .DS_Store

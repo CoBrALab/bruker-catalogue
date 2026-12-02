@@ -1,0 +1,238 @@
+# Public Contact stubs governed by Contact Consent (docs/SPEC.md Section 5.1).
+# NEVER add an 'email' property here unless contact_consent is 'approved' and
+# affirmative consent_evidence is logged locally.
+
+contacts:
+  - contact_id: aurelien-trotier
+    name: Aurélien J. Trotier
+    role: Principal Investigator / Sequence Developer
+    affiliation: CRMSB, UMR 5536 CNRS / Université de Bordeaux
+    research_group_ids: [crmsb-bordeaux, pulseq-preclinical]
+    public_urls:
+      - https://github.com/aTrotier
+      - https://github.com/CRMSB
+    contact_consent: pending
+
+  - contact_id: emeline-ribot
+    name: Emeline J. Ribot
+    role: Principal Investigator
+    affiliation: CRMSB, UMR 5536 CNRS / Université de Bordeaux
+    research_group_ids: [crmsb-bordeaux]
+    public_urls:
+      - https://github.com/CRMSB
+    contact_consent: pending
+
+  - contact_id: nadege-corbin
+    name: Nadège Corbin
+    role: Researcher
+    affiliation: CRMSB, UMR 5536 CNRS / Université de Bordeaux
+    research_group_ids: [crmsb-bordeaux]
+    public_urls:
+      - https://github.com/CRMSB
+    contact_consent: pending
+
+  - contact_id: stephane-loubrie
+    name: Stéphane Loubrie
+    role: Sequence & Hardware Developer
+    affiliation: CRMSB, Université de Bordeaux (formerly)
+    research_group_ids: [crmsb-bordeaux]
+    public_urls:
+      - https://github.com/sloubrie
+    contact_consent: pending
+
+  - contact_id: lucas-soustelle
+    name: Lucas Soustelle
+    role: Researcher / Sequence Developer
+    affiliation: CRMBM, UMR 7339 Aix-Marseille Université & CNRS
+    research_group_ids: [crmbm-marseille]
+    public_urls:
+      - https://github.com/lsoustelle
+      - https://crmbm.univ-amu.fr/resources/
+    contact_consent: pending
+
+  - contact_id: amu-drv-valorisation
+    name: Aix-Marseille Université DRV Valorisation (Tech Transfer)
+    role: Institutional Licensing & Transfer Office
+    affiliation: Aix-Marseille Université & CNRS (CRMBM)
+    research_group_ids: [crmbm-marseille]
+    public_urls:
+      - https://crmbm.univ-amu.fr/resources/
+    contact_consent: pending
+
+  - contact_id: matt-budde
+    name: Matthew D. Budde
+    role: Principal Investigator
+    affiliation: Department of Biophysics, Medical College of Wisconsin
+    research_group_ids: [mcw-budde, pulseq-preclinical]
+    public_urls:
+      - https://github.com/mdbudde
+      - https://github.com/mdbudde/mcw_Preclinical_MRIsequences
+    contact_consent: pending
+
+  - contact_id: james-bankson
+    name: James A. Bankson
+    role: Principal Investigator
+    affiliation: Department of Imaging Physics, MD Anderson Cancer Center
+    research_group_ids: [mda-mrsl]
+    public_urls:
+      - https://github.com/mda-mrsl
+    contact_consent: pending
+
+  - contact_id: jeremie-fouquet
+    name: Jérémie Fouquet
+    role: Preclinical MRI Unit Coordinator
+    affiliation: Douglas Cerebral Imaging Centre, McGill University
+    research_group_ids: [douglas-cic]
+    public_urls:
+      - https://github.com/jeremie-fouquet
+    contact_consent: pending
+
+  - contact_id: kevin-harkins
+    name: Kevin D. Harkins
+    role: Principal Investigator / REMMI Co-Lead
+    affiliation: Vanderbilt University Institute of Imaging Science
+    research_group_ids: [remmi-vanderbilt]
+    public_urls:
+      - https://remmi-toolbox.github.io/
+      - https://github.com/remmi-toolbox
+    contact_consent: pending
+
+  - contact_id: mark-does
+    name: Mark D. Does
+    role: Principal Investigator / REMMI Co-Lead
+    affiliation: Vanderbilt University Institute of Imaging Science
+    research_group_ids: [remmi-vanderbilt]
+    public_urls:
+      - https://remmi-toolbox.github.io/
+    contact_consent: pending
+
+  - contact_id: lucio-frydman
+    name: Lucio Frydman
+    role: Principal Investigator
+    affiliation: Weizmann Institute of Science
+    research_group_ids: [frydman-weizmann]
+    public_urls:
+      - https://www.weizmann.ac.il/chembiophys/Frydman_group/software
+    contact_consent: pending
+
+  - contact_id: tangi-roussel
+    name: Tangi Roussel
+    role: Sequence Developer
+    affiliation: Weizmann Institute of Science / CRMBM
+    research_group_ids: [frydman-weizmann]
+    public_urls:
+      - https://www.weizmann.ac.il/chembiophys/Frydman_group/software
+    contact_consent: pending
+
+  - contact_id: maxime-yon
+    name: Maxime Yon
+    role: Researcher / Sequence Developer
+    affiliation: Lund University / Weizmann Institute of Science (formerly)
+    research_group_ids: [frydman-weizmann, lund-topgaard-yon]
+    public_urls:
+      - https://github.com/maximeYon
+    contact_consent: pending
+
+  - contact_id: elton-montrazi
+    name: Elton T. Montrazi
+    role: Researcher / Sequence Developer
+    affiliation: Weizmann Institute of Science
+    research_group_ids: [frydman-weizmann]
+    public_urls:
+      - https://github.com/montrazi
+    contact_consent: pending
+
+  - contact_id: pro-slam-contact
+    name: PRO-SLAM Package Maintainer (Frydman Group)
+    role: Package Maintainer
+    affiliation: Weizmann Institute of Science
+    research_group_ids: [frydman-weizmann]
+    public_urls:
+      - https://www.weizmann.ac.il/chembiophys/Frydman_group/software
+    contact_consent: pending
+
+  - contact_id: jiadi-xu
+    name: Jiadi Xu
+    role: Principal Investigator
+    affiliation: Kennedy Krieger Institute & Johns Hopkins University
+    research_group_ids: [jhu-xu]
+    public_urls:
+      - https://pages.jh.edu/jxu37/resource.html
+      - https://github.com/jiadixu
+    contact_consent: pending
+
+  - contact_id: karl-heinz-herrmann
+    name: Karl-Heinz Herrmann
+    role: Sequence Author
+    affiliation: Medical Physics Group, Jena University Hospital
+    research_group_ids: [jena-reichenbach]
+    contact_consent: pending
+
+  - contact_id: christian-farrar
+    name: Christian T. Farrar
+    role: Principal Investigator
+    affiliation: Athinoula A. Martinos Center, MGH / Harvard Medical School
+    research_group_ids: [mgh-martinos-cest]
+    public_urls:
+      - https://osf.io/52bsg/
+    contact_consent: pending
+
+  - contact_id: or-perlman
+    name: Or Perlman
+    role: Principal Investigator
+    affiliation: Department of Biomedical Engineering, Tel Aviv University
+    research_group_ids: [tau-momentum, mgh-martinos-cest]
+    public_urls:
+      - https://github.com/operlman
+      - https://github.com/momentum-laboratory
+    contact_consent: pending
+
+  - contact_id: mark-pagel
+    name: Mark D. Pagel
+    role: Principal Investigator
+    affiliation: MD Anderson Cancer Center (CAMEL)
+    research_group_ids: [mda-pagel-camel]
+    public_urls:
+      - https://github.com/CAMEL-MartyPagel
+    contact_consent: pending
+
+  - contact_id: moriel-vandsburger
+    name: Moriel H. Vandsburger
+    role: Principal Investigator
+    affiliation: University of California, Berkeley
+    research_group_ids: [uc-berkeley-vandsburger]
+    contact_consent: pending
+
+  - contact_id: xin-yu
+    name: Xin Yu
+    role: Principal Investigator
+    affiliation: MGH Martinos Center (TNNC Lab)
+    research_group_ids: [mgh-martinos-tnnc]
+    public_urls:
+      - https://tnnc.mgh.harvard.edu/method/
+    contact_consent: pending
+
+  - contact_id: cristina-cudalbu
+    name: Cristina Cudalbu
+    role: Principal Investigator
+    affiliation: EPFL CIBM PCI
+    research_group_ids: [epfl-cibm-mrs4brain]
+    public_urls:
+      - https://github.com/MRS4Brain
+    contact_consent: pending
+
+  - contact_id: philipp-boehm-sturm
+    name: Philipp Boehm-Sturm
+    role: Facility Lead
+    affiliation: Charité – Universitätsmedizin Berlin
+    research_group_ids: [charite-boehmsturm]
+    contact_consent: pending
+
+  - contact_id: gabriel-devenyi
+    name: Gabriel A. Devenyi
+    role: Developer & Catalogue Maintainer
+    affiliation: Douglas Cerebral Imaging Centre, McGill University (CoBrALab)
+    research_group_ids: [douglas-cic]
+    public_urls:
+      - https://github.com/CoBrALab
+    contact_consent: pending

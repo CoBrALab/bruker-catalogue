@@ -1,0 +1,97 @@
+name: Build, Verify, and Deploy GitHub Pages
+
+on:
+  push:
+    branches: ["master"]
+  pull_request:
+    branches: ["master"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  PUBLIC_BUILD: "1"
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python validation dependencies
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install -e ./scripts
+
+      - name: Validate structured catalogue data
+        run: python3 scripts/validate.py --data-dir data
+
+      - name: Run pre-build repository leak check
+        run: python3 scripts/leak_check.py --scope repo
+
+      - name: Run pre-build published data leak check
+        run: python3 scripts/leak_check.py --scope published data
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 11
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+          cache-dependency-path: site/pnpm-lock.yaml
+
+      - name: Install site dependencies
+        working-directory: site
+        run: pnpm install --frozen-lockfile
+
+      - name: Run site tests and typecheck
+        working-directory: site
+        run: |
+          pnpm run check
+          pnpm test
+
+      - name: Build static website (Public Build)
+        working-directory: site
+        run: pnpm build
+
+      - name: Run post-build published output leak check
+        run: python3 scripts/leak_check.py --scope published site/dist
+
+      - name: Configure GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v6
+
+      - name: Upload GitHub Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./site/dist
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build-and-verify
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

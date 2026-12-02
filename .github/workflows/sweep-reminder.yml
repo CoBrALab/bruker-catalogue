@@ -1,0 +1,52 @@
+name: Semi-Annual Discovery Sweep Reminder
+
+on:
+  schedule:
+    - cron: "0 9 15 1,7 *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  sweep-reminder:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open semi-annual maintenance checklist if none is open
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const openIssues = await github.rest.issues.listForRepo({
+              owner,
+              repo,
+              labels: "catalogue:maintenance",
+              state: "open",
+              per_page: 5,
+            });
+            if (openIssues.data.length > 0) {
+              core.info("An open catalogue:maintenance issue already exists; skipping.");
+              return;
+            }
+            const now = new Date();
+            const half = now.getUTCMonth() < 6 ? "January" : "July (Post-ISMRM)";
+            const title = `Semi-Annual Catalogue Discovery Sweep — ${half} ${now.getUTCFullYear()}`;
+            const body = [
+              "Follow `docs/maintenance.md` for this semi-annual discovery sweep:",
+              "",
+              "- [ ] Review local `.local/exclusions.yaml` so Takedown Exclusions are never re-indexed",
+              "- [ ] Sweep GitHub repositories and code for new Bruker ParaVision sequences, protocols, software, frameworks, reference datasets, and hardware/CAD designs",
+              "- [ ] Sweep scholarly literature (Crossref, OpenAlex, PubMed, ISMRM proceedings) for newly shared Bruker resources",
+              "- [ ] Perform human-assisted Bruker PCI-Community forum review (*User Methods and Protocols*)",
+              "- [ ] Refresh `data/publications-cache.json` via `scripts/refresh_publications.py` and audit any license conflicts",
+              "- [ ] Run `scripts/validate.py --strict-bibkeys`, `scripts/leak_check.py` (both scopes), and `scripts/check_links.py`",
+              "- [ ] Update `last_verified` strictly on human-reviewed entries",
+            ].join("\n");
+            await github.rest.issues.create({
+              owner,
+              repo,
+              title,
+              body,
+              labels: ["catalogue:maintenance"],
+            });

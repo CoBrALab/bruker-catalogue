@@ -1,0 +1,25 @@
+name: Site Bug Report
+description: Report a defect in the Catalogue website, search engine, facet filters, or BibTeX citation exports.
+title: "[Site Bug]: "
+labels: ["site:bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Safety Notice:** Do NOT attach Bruker ParaVision binaries, proprietary files, or unapproved personal email addresses.
+
+  - type: input
+    id: page-url
+    attributes:
+      label: Affected Page URL
+      placeholder: "https://cobralab.github.io/bruker-catalogue/"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What Happened vs. Expected Behavior
+      description: Include the search query, active filters, browser, and steps to reproduce.
+    validations:
+      required: true

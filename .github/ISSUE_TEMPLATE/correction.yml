@@ -1,0 +1,47 @@
+name: Suggest a Correction
+description: Report a metadata update, ParaVision version change, broken/redirected link, citation fix, or category update.
+title: "[Correction]: "
+labels: ["catalogue:correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Safety Notice (Mandatory):**
+        > - **Do NOT upload or paste** Bruker ParaVision binaries, proprietary vendor files, or private source code.
+        > - **Do NOT post another person's email address.** Use the **Contact Consent / Opt-Out** form for Contact email updates.
+
+  - type: input
+    id: entry-id
+    attributes:
+      label: Catalogue Entry ID
+      description: The slug from `/entries/<id>/` (pre-filled when opened from an entry page).
+    validations:
+      required: true
+
+  - type: input
+    id: title
+    attributes:
+      label: Entry Title
+      description: Current title of the Catalogue Entry.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: change-type
+    attributes:
+      label: Change Type
+      options:
+        - Metadata or ParaVision update
+        - Broken or redirected link
+        - Citation or abstract fix
+        - Category or duplicate fix
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Requested Correction and Primary Source URL
+      description: Describe the exact change and provide a link to the primary source (upstream repository, release, DOI, or webpage).
+    validations:
+      required: true
