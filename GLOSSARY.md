@@ -14,6 +14,10 @@ _Avoid_: list, database, repo
 A single indexed resource in the **Catalogue**, assigned to an **Entry Category** and linked to its **Research Group**, publications, and access procedure.
 _Avoid_: sequence (when referring to non-sequence items), row, item
 
+**Distribution**:
+An upstream repository, download archive, webpage, or forum post through which users obtain a **Catalogue Entry**. One **Catalogue Entry** may span multiple **Distributions**, and multiple **Catalogue Entries** may share one **Distribution**.
+_Avoid_: repo, host, link
+
 **Local Mirror**:
 A private, unpublished local copy of sequence binaries, source repositories, and protocol files used only as reference material to write descriptions, verify metadata, and discover new **Catalogue Entries**.
 _Avoid_: mirror, binaries, dump
