@@ -1,6 +1,6 @@
 # Bruker Sequence Catalogue
 
-A public index of Bruker ParaVision MRI pulse sequences, companion toolboxes, protocols, frameworks, and test datasets, with citations, abstracts, and access procedures.
+A public index of Bruker ParaVision MRI pulse sequences, protocols, software and tools, frameworks and templates, reference datasets, and hardware and CAD designs, with citations, abstracts, and access procedures.
 
 ## Language
 
@@ -11,7 +11,7 @@ The curated collection of indexed Bruker ParaVision MRI resources maintained by 
 _Avoid_: list, database, repo
 
 **Catalogue Entry**:
-A single indexed resource in the **Catalogue**, assigned to an **Entry Category** and linked to its **Research Group**, publications, and access procedure.
+A single indexed resource in the **Catalogue**, assigned to one or more **Entry Categories** and linked to its **Research Group**, publications, and access procedure.
 _Avoid_: sequence (when referring to non-sequence items), row, item
 
 **Distribution**:
@@ -29,28 +29,32 @@ _Avoid_: source, lab, owner
 ### Entry Categories
 
 **Entry Category**:
-The top-level classification of a **Catalogue Entry**: **Pulse Sequence**, **Reconstruction & Analysis Toolbox**, **Protocol**, **Framework & Template**, or **Test Dataset**.
+A top-level classification assigned to a **Catalogue Entry** (one or more per entry): **Pulse Sequence**, **Protocol**, **Software & Tools**, **Framework & Template**, **Reference Dataset**, or **Hardware & CAD**.
 _Avoid_: type, kind, bucket
 
 **Pulse Sequence**:
 A custom Bruker ParaVision MRI user method (open download or request-to-access) that runs on a scanner to acquire data.
 _Avoid_: method (alone), script
 
-**Reconstruction & Analysis Toolbox**:
-Software that reconstructs, processes, fits, or analyzes data from one or more **Pulse Sequences**.
-_Avoid_: companion, pipeline, utility
-
 **Protocol**:
-A ready-to-run ParaVision scan program or parameter set built on stock or custom **Pulse Sequences**.
+A ParaVision scan program, parameter file, or reproducible parameter specification built on stock or custom **Pulse Sequences**.
 _Avoid_: scan card, exam card, preset
 
+**Software & Tools**:
+Software, scripts, or utilities that reconstruct, process, fit, analyze, convert, read, view, check quality of, or support data from custom **Pulse Sequences** or stock Bruker ParaVision acquisitions.
+_Avoid_: companion, pipeline, toolbox
+
 **Framework & Template**:
-A sequence-development scaffold or hardware-independent pulse-programming tool, such as a Pulseq interpreter or a ParaVision method template.
+A sequence-development scaffold, pulse-sequence simulator or verifier, or hardware-independent pulse-programming tool, such as a Pulseq interpreter or a ParaVision method template.
 _Avoid_: infra, boilerplate
 
-**Test Dataset**:
-A phantom or reference MRI dataset used to validate readers, converters, or reconstruction software.
-_Avoid_: fixture, sample data
+**Reference Dataset**:
+A phantom, official standard, or benchmark Bruker ParaVision MRI dataset used to validate software, test readers or converters, or benchmark reconstruction methods.
+_Avoid_: fixture, sample data, cohort data
+
+**Hardware & CAD**:
+A physical design, 3D-printable CAD model, RF coil design, animal holder or cradle, phantom design, or custom trigger and rig specification built for Bruker MRI systems.
+_Avoid_: STL, mechanical drawing, rig (alone)
 
 ### Access & Consent
 
