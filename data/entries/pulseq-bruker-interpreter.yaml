@@ -1,0 +1,56 @@
+id: pulseq-bruker-interpreter
+title: Pulseq-to-Bruker PPG Interpreter (pulseq/bruker_interpreter)
+short_name: bruker_interpreter
+categories:
+  - framework_template
+summary: Standalone MATLAB converter that translates hardware-independent Pulseq (.seq) files into Bruker ParaVision pulse programs (.ppg) and gradient/RF WAVE files without requiring a custom compiled method.
+research_group_ids:
+  - pulseq-preclinical
+modalities:
+  - general_multi_modality
+platforms:
+  - bruker_paravision
+  - pulseq_hardware_independent
+nuclei:
+  - 1H
+  - multi_nuclear
+readouts:
+  - pulseq_arbitrary
+species_anatomy:
+  - whole_body_preclinical
+  - phantom_calibration
+tags:
+  - pulseq
+  - matlab
+  - utility_script
+paravision_support:
+  - generation: pv6
+    status: tested
+    versions:
+      - "6.0.1"
+  - generation: hardware_independent
+    status: tested
+    notes: Consumes Pulseq v1.0.0 .seq definitions and emits Bruker .ppg + WAVE outputs.
+field_strength:
+  status: universal
+  hardware_notes: Field-agnostic by design; RF carrier frequency is determined by the host scanner BFreq at runtime.
+access:
+  mode: open_download
+  instructions: Clone the public GitHub repository pulseq/bruker_interpreter and run the MATLAB conversion scripts on a Pulseq .seq file.
+  request_channels:
+    - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+limitations:
+  - Targets Pulseq v1.0.0 format and lacks support for arbitrary gradient shapes; see native ParaVision Pulseq interpreters for newer Pulseq versions.
+distributions:
+  - role: source_repo
+    url: https://github.com/pulseq/bruker_interpreter
+    reachability: public
+family_id: pulseq-bruker
+citations:
+  - bibkey: layton2017pulseq
+    role: primary_method
+last_verified: "2026-12-02"

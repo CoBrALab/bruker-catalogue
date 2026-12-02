@@ -1,0 +1,68 @@
+id: jena-vfarare
+title: Jena Variable Flip Angle RARE Extended Sequence (kh_varFlipRARE_ES)
+short_name: kh_varFlipRARE_ES
+categories:
+  - pulse_sequence
+summary: GUI-configurable three-phase variable-flip-angle 3D isotropic RARE sequence with TRAPS pseudo-steady-state initialization and T2 compensation for fast 100 um mouse brain MRI at 9.4 T.
+research_group_ids:
+  - jena-reichenbach
+included_methods:
+  - kh_varFlipRARE_ES
+modalities:
+  - structural_anatomical
+  - t1_t2_relaxometry
+platforms:
+  - bruker_paravision
+nuclei:
+  - 1H
+readouts:
+  - rare_tse
+species_anatomy:
+  - mouse_brain
+  - ex_vivo_tissue
+tags:
+  - rf_shape_library
+paravision_support:
+  - generation: pv6
+    status: tested
+    versions:
+      - "6.0.1"
+    notes: Distributed as pre-compiled PV6.0.1 binary method with optional custom Encoding XML card.
+field_strength:
+  status: verified
+  values_tesla:
+    - 9.4
+  calibration_warning: Flip-angle trains and non-selective hard pulses were optimized for mouse brain T2 at 9.4 T (BioSpec 94/20 with 660 mT/m gradients); recalibrate flip angles and increase averaging when adapting to 7 T systems.
+  hardware_notes: Validated on BioSpec 94/20 USR with GA12SHP gradients and CryoProbe (also usable with 4-channel room-temperature mouse array).
+access:
+  mode: request_access
+  instructions: Not hosted on a public repository. Contact Karl-Heinz Herrmann at Jena University Hospital (corresponding author on ISMRM 2022 abstract #1713) to request the compiled ParaVision 6.0.1 binary method and setup guidance.
+  request_channels:
+    - email
+  delivery_method: email_archive
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+usage_notes: Reduces 100 um isotropic 3D RARE scan time from roughly 19 min to 7-9 min. Keep readout crushers at or below ~10% and refocusing flip angles >= 40 deg to avoid unintentional diffusion weighting.
+strengths:
+  - Live GUI control over three linear flip-angle transition phases and echo counts.
+  - Cuts scan time by more than 2x while resolving fine ex vivo brain calcifications.
+limitations:
+  - Plain _ES variant omits Bruker MT and FOV-SAT preparation blocks (see kh_vFRARE_ES_MT).
+contact_ids:
+  - karl-heinz-herrmann
+family_id: vfa-rare
+relations:
+  - target_id: mcw-vfarare
+    type: alternative_to
+    notes: Independent GUI-driven VFA-RARE implementation of the Hennig/Weigel TRAPS framework.
+citations:
+  - bibkey: hung2022varfliprare
+    role: primary_method
+  - bibkey: hennig2003traps
+    role: background_methodology
+  - bibkey: hennig2004epg
+    role: background_methodology
+  - bibkey: weigel2012diffusion
+    role: background_methodology
+last_verified: "2026-12-02"

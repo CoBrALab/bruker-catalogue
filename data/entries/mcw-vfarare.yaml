@@ -1,0 +1,57 @@
+id: mcw-vfarare
+title: MCW Variable Flip Angle RARE (mcw_vfaRAREv1)
+short_name: mcw_vfaRAREv1
+categories:
+  - pulse_sequence
+summary: Variable-flip-angle 3D RARE pulse sequence sustaining signal across 32 to 128 echoes per excitation for distortion-free high-resolution T2-weighted rat brain imaging on ParaVision 6.0.1.
+research_group_ids:
+  - mcw-budde
+included_methods:
+  - mcw_vfaRAREv1
+modalities:
+  - structural_anatomical
+  - t1_t2_relaxometry
+platforms:
+  - bruker_paravision
+nuclei:
+  - 1H
+readouts:
+  - rare_tse
+species_anatomy:
+  - rat_brain
+tags:
+  - cpp_c
+paravision_support:
+  - generation: pv6
+    status: tested
+    versions:
+      - "6.0.1"
+field_strength:
+  status: verified
+  values_tesla:
+    - 9.4
+  calibration_warning: Hardcoded 38-element flip-angle train (HardFAlist38) was designed for 4 ms TE and rat brain T2 values at 9.4 T; recalibrate flip angles and nominal TEs before using at other field strengths.
+access:
+  mode: request_access
+  instructions: Private Bruker user-method source repository. Request GitHub access via Discussion #1 on mdbudde/mcw_Preclinical_MRIsequences or contact Matthew Budde with your GitHub username and ParaVision version.
+  request_channels:
+    - github_discussion
+    - email
+  delivery_method: private_github_repo
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+usage_notes: Selectable RARE factors of 32, 64, 96, or 128 with standard Bruker gauss refocusing pulses (0.8 ms recommended).
+distributions:
+  - role: documentation
+    url: https://github.com/mdbudde/mcw_Preclinical_MRIsequences
+    reachability: public
+contact_ids:
+  - matt-budde
+family_id: vfa-rare
+citations:
+  - bibkey: hennig2003traps
+    role: background_methodology
+  - bibkey: hennig2004epg
+    role: background_methodology
+last_verified: "2026-12-02"

@@ -1,0 +1,44 @@
+id: sawwalq-bruker-brain-holder
+title: 3D-Printable Bruker MRI Mouse & Rat Brain Holder
+short_name: Bruker-MRI-Brain-Holder
+categories:
+  - hardware_cad
+summary: Open-source 3D-printable animal head and brain holder CAD design modified for Bruker preclinical MRI systems to support reproducible rodent brain positioning.
+research_group_ids:
+  - independent-contributors
+modalities:
+  - general_multi_modality
+  - structural_anatomical
+platforms:
+  - bruker_paravision
+nuclei:
+  - 1H
+readouts:
+  - not_applicable
+species_anatomy:
+  - mouse_head_cranium
+  - rodent_brain
+tags:
+  - cad_model
+  - animal_holder
+paravision_support:
+  - generation: hardware_independent
+    status: tested
+    notes: Physical 3D-printable mechanical design independent of ParaVision software version.
+field_strength:
+  status: universal
+  hardware_notes: Mechanical CAD holder for Bruker preclinical MRI bores and mouse/rat brain imaging.
+access:
+  mode: open_download
+  instructions: Download the 3D-printable CAD files directly from the public GitHub repository.
+  request_channels:
+    - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: not_applicable
+distributions:
+  - role: cad_repo
+    url: https://github.com/sawwalq/Bruker-MRI-Brain-Holder
+    reachability: public
+last_verified: "2026-12-02"

@@ -1,0 +1,63 @@
+id: crmsb-loubrie-muscle-setup
+title: Multi-Parametric Muscle MRI Reconstruction, FreeCAD Rig & Arduino Sync Trigger
+short_name: NMRBiomed_Loubrie_setup
+categories:
+  - software
+  - hardware_cad
+summary: Reconstruction scripts (gpuNUFFT radial T1 and MSME T2), FreeCAD 3D-printable electrical stimulation rig, and Arduino MRI-sync trigger code for rat gastrocnemius multi-parametric MRI at 4.7 T and 7 T.
+research_group_ids:
+  - crmsb-bordeaux
+modalities:
+  - t1_t2_relaxometry
+  - structural_anatomical
+platforms:
+  - bruker_paravision
+nuclei:
+  - 1H
+readouts:
+  - ute_radial
+  - mese_msme
+species_anatomy:
+  - skeletal_muscle
+tags:
+  - reconstruction
+  - cad_model
+  - trigger_rig
+  - animal_holder
+  - physio_monitoring
+  - matlab
+paravision_support:
+  - generation: pv6
+    status: data_reader_only
+    versions:
+      - "6.0.1"
+    notes: Offline reconstruction and hardware trigger setup accompanying PV6.0.1 muscle sequences.
+field_strength:
+  status: verified
+  values_tesla:
+    - 4.7
+    - 7.0
+  hardware_notes: Designed for rat gastrocnemius imaging on 4.7 T and 7 T Bruker systems with electrical muscle stimulation.
+access:
+  mode: open_download
+  instructions: Download reconstruction code, FreeCAD CAD designs, and Arduino firmware directly from the public GitHub repository.
+  request_channels:
+    - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file is present in the upstream GitHub repository.
+usage_notes: Combines offline gpuNUFFT radial T1 and MSME reconstruction with physical FreeCAD stimulation rig models and Arduino trigger synchronization.
+distributions:
+  - role: source_repo
+    url: https://github.com/CRMSB/NMRBiomed_Loubrie_setup
+    reachability: public
+contact_ids:
+  - stephane-loubrie
+  - aurelien-trotier
+  - emeline-ribot
+citations:
+  - bibkey: loubrie2022muscle
+    role: primary_method
+last_verified: "2026-12-02"

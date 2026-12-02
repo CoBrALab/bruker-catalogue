@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cobralab.github.io/bruker-catalogue/sitemap-index.xml

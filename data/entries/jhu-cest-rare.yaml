@@ -1,0 +1,68 @@
+id: jhu-cest-rare
+title: cestRARE (Continuous-Wave CEST RARE)
+short_name: cestRARE
+categories:
+  - pulse_sequence
+summary: Continuous-wave CEST saturation transfer method with a RARE readout for quantitative Z-spectrum and creatine imaging in mouse brain and phantoms on ParaVision 6.0.1.
+research_group_ids:
+  - jhu-xu
+included_methods:
+  - cestRARE
+modalities:
+  - cest
+platforms:
+  - bruker_paravision
+nuclei:
+  - 1H
+readouts:
+  - rare_tse
+species_anatomy:
+  - mouse_brain
+  - phantom_calibration
+tags:
+  - online_recon
+paravision_support:
+  - generation: pv6
+    status: tested
+    versions:
+      - "6.0.1"
+    notes: Distributed as pre-compiled binary cestRARE_6.0.1.PvUserBinMethod.
+field_strength:
+  status: verified
+  values_tesla:
+    - 11.7
+  hardware_notes: Developed on a Bruker BioSpec 117/16 system.
+access:
+  mode: open_download
+  instructions: Download cestRARE_6.0.1.PvUserBinMethod from the Jiadi Xu Lab resources webpage (note that pages.jh.edu blocks external non-JHU IP ranges with Cloudflare HTTP 403). Cite the listed papers when publishing.
+  request_channels:
+    - direct
+  delivery_method: direct_archive
+licensing:
+  code_license: NONE
+  sequence_terms: bruker_pci
+  notes: Pre-compiled PV6.0.1 binary distributed without source code; authors request citation of the associated papers.
+usage_notes: Suitable for both in vivo brain metabolite Z-spectra and phantom characterization. For faster in vivo tissue imaging with short TE, see cestRAREst.
+strengths:
+  - Clean continuous-wave saturation with RARE readout yielding quantifiable CEST contrast.
+  - Reliable on both phantoms and 3D in vivo acquisitions.
+install_notes: |
+  1. Copy cestRARE_6.0.1.PvUserBinMethod to /opt/PV6.0.1/share/.
+  2. In ParaVision, select File -> Import -> Binary Method and choose the file.
+  3. Find the sequence under UserMethods and drag onto an exam card.
+distributions:
+  - role: binary_download
+    url: https://pages.jh.edu/jxu37/resource.html
+    reachability: network_restricted_403
+    notes: Cloudflare blocks external non-JHU IPs with HTTP 403.
+contact_ids:
+  - jiadi-xu
+family_id: jhu-xu-cest
+citations:
+  - bibkey: chen2017creatine
+    role: primary_method
+  - bibkey: chen2019creatine
+    role: application
+  - bibkey: chen2019highres
+    role: application
+last_verified: "2026-12-02"

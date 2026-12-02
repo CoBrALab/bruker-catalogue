@@ -1,0 +1,63 @@
+id: crmsb-gadgetron-mp2rage-cs
+title: Gadgetron CS-MP2RAGE Reference Reconstruction (Siemens 3 T)
+short_name: PAPER_MP2RAGE_CS
+categories:
+  - software
+summary: Docker-wrapped Gadgetron compressed-sensing MP2RAGE reconstruction pipeline and paired 3 T Siemens reference dataset maintained by CRMSB Bordeaux as a benchmark for Bruker CS-MP2RAGE developments.
+research_group_ids:
+  - crmsb-bordeaux
+modalities:
+  - t1_t2_relaxometry
+  - structural_anatomical
+platforms:
+  - siemens_reference
+nuclei:
+  - 1H
+readouts:
+  - flash_gre
+species_anatomy:
+  - human_reference
+tags:
+  - reconstruction
+  - compressed_sensing
+  - ismrmrd
+  - docker
+paravision_support:
+  - generation: unspecified
+    status: data_reader_only
+    notes: Siemens 3 T reference Gadgetron pipeline retained for continuity with CRMSB Bruker CS-MP2RAGE entries.
+field_strength:
+  status: verified
+  values_tesla:
+    - 3.0
+  hardware_notes: 3 T human Siemens benchmark dataset (not a Bruker ParaVision scanner sequence).
+access:
+  mode: open_download
+  instructions: Clone the public GitHub repository and optionally download the paired Siemens reference dataset from Zenodo (record 5059979).
+  request_channels:
+    - direct
+  delivery_method: public_repo
+licensing:
+  code_license: Apache-2.0
+  sequence_terms: open_source
+known_upstream_caveats:
+  - Targets 3 T Siemens human MP2RAGE data rather than Bruker ParaVision scanners; indexed solely as a continuity reference benchmark alongside CRMSB Bruker CS-MP2RAGE methods.
+distributions:
+  - role: source_repo
+    url: https://github.com/CRMSB/PAPER_MP2RAGE_CS
+    reachability: public
+  - role: dataset_archive
+    url: https://zenodo.org/records/5059979
+    reachability: public
+    notes: Paired 3 T Siemens CS-MP2RAGE reference dataset (Zenodo 10.5281/zenodo.5059979).
+contact_ids:
+  - aurelien-trotier
+family_id: crmsb-mp2rage-cs
+relations:
+  - target_id: crmsb-mp2rage-cs-pv6
+    type: alternative_to
+    notes: Clinical Siemens 3 T Gadgetron reference benchmark alongside Bruker CS-MP2RAGE.
+citations:
+  - bibkey: trotier2022csmp2rage
+    role: primary_method
+last_verified: "2026-12-02"

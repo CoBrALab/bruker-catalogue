@@ -1,0 +1,73 @@
+id: crmsb-mp2rage-cs-pv6
+title: MP2RAGE-CS for ParaVision 6 and 7
+short_name: a_MP2RAGE_CS
+categories:
+  - pulse_sequence
+  - software
+summary: Compressed-sensing and GRAPPA accelerated 3D MP2RAGE pulse sequence and reconstruction scripts for bias-free T1 mapping and mouse brain metastasis detection on ParaVision 6.0.1 and ParaVision 7.0.0.
+research_group_ids:
+  - crmsb-bordeaux
+included_methods:
+  - a_MP2RAGE_CS
+modalities:
+  - t1_t2_relaxometry
+  - structural_anatomical
+platforms:
+  - bruker_paravision
+nuclei:
+  - 1H
+readouts:
+  - flash_gre
+species_anatomy:
+  - mouse_brain
+  - tumor_oncology
+tags:
+  - compressed_sensing
+  - reconstruction
+  - matlab
+paravision_support:
+  - generation: pv6
+    status: tested
+    versions:
+      - "6.0.1"
+    notes: Pre-compiled PV6.0.1 binary method with integrated CS-mask generator.
+  - generation: pv7
+    status: tested
+    versions:
+      - "7.0.0"
+    notes: Added 2026-09-09 (SEQ/PV7/a_MP2RAGE_CS_7.0.0.PvUserBinMethod, ported by Eugene Kim).
+field_strength:
+  status: verified
+  values_tesla:
+    - 7.0
+access:
+  mode: open_with_agreement
+  instructions: Pre-compiled binaries and reconstruction code are downloadable from GitHub. Before using the sequence in a publication or requesting private source code, contact Aurélien Trotier at CRMSB Bordeaux to sign the sequence transfer agreement.
+  request_channels:
+    - direct
+    - email
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: transfer_agreement_required
+  notes: Public compiled binaries and reconstruction scripts without a repository LICENSE file; source code is private and requires signing the CRMSB sequence transfer agreement.
+usage_notes: Provides self-bias-corrected MP2RAGE T1w contrast and quantitative T1 maps with compressed-sensing or GRAPPA undersampling.
+strengths:
+  - Integrated CS-mask generator directly within the ParaVision method.
+  - Supports both PV6.0.1 and PV7.0.0 binary installations.
+install_notes: |
+  1. Copy the PV6.0.1 or PV7.0.0 .PvUserBinMethod file to /opt/PV6.0.1/share/ (or /opt/PV7.0.0/share/).
+  2. Import via ParaVision File -> Import -> Binary Method.
+distributions:
+  - role: binary_download
+    url: https://github.com/aTrotier/SEQ_BRUKER_A_MP2RAGE_CS_PUBLIC
+    reachability: public
+    notes: Contains PV6.0.1 and PV7.0.0 compiled binaries and reconstruction code.
+contact_ids:
+  - aurelien-trotier
+  - emeline-ribot
+family_id: crmsb-mp2rage-cs
+citations:
+  - bibkey: trotier2019mp2rage
+    role: primary_method
+last_verified: "2026-12-02"

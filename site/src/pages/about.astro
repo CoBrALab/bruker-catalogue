@@ -1,0 +1,258 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { loadCatalogue } from '../lib/catalogue';
+import { buildCollectionJsonLd } from '../lib/jsonld';
+import { buildIssueUrl, canonicalUrl, withBase } from '../lib/paths';
+
+const payload = loadCatalogue();
+const jsonLd = buildCollectionJsonLd(
+  'About the Bruker ParaVision MRI Sequence Catalogue',
+  'Project scope, Entry Categories, Bruker licensing disclaimer, Contact Consent policy, ParaVision installation overview, and how to cite.',
+  '/about/',
+  canonicalUrl('/'),
+  'AboutPage'
+);
+
+const CATALOGUE_APA =
+  'Devenyi, G. A., & CoBrALab. (2026). Bruker ParaVision MRI Sequence Catalogue [Data set]. GitHub. https://github.com/CoBrALab/bruker-catalogue';
+
+const CATALOGUE_BIB = `@misc{devenyi2026brukercatalogue,
+  author       = {Devenyi, Gabriel A. and {CoBrALab}},
+  title        = {Bruker ParaVision MRI Sequence Catalogue},
+  year         = {2026},
+  howpublished = {\\url{https://github.com/CoBrALab/bruker-catalogue}},
+  note         = {Website: \\url{https://cobralab.github.io/bruker-catalogue/}}
+}`;
+---
+
+<BaseLayout
+  title="About & How to Cite"
+  description="Scope, Entry Categories, Bruker PCI licensing disclaimer, Contact Consent and 7-day takedown policy, ParaVision install overview, and citation instructions."
+  canonicalPath="/about/"
+  activeNav="about"
+  localPreview={payload.local_preview}
+  jsonLd={jsonLd}
+>
+  <main class="mx-auto max-w-4xl px-4 py-6 space-y-6">
+    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+      <h1 class="text-2xl font-bold text-ink">About the Bruker ParaVision MRI Sequence Catalogue</h1>
+      <p class="text-sm leading-relaxed text-ink-muted">
+        The Bruker ParaVision MRI Sequence Catalogue is an open, static, schema-validated metadata
+        index built by <strong>CoBrALab</strong> to help preclinical MRI researchers discover
+        Bruker ParaVision resources, verified scholarly citations, and upstream author access steps
+        across ParaVision 5, 6, 7, and 360 systems.
+      </p>
+      <p class="text-sm leading-relaxed text-ink-muted">
+        This website is static and self-contained: it uses zero user accounts, zero tracking cookies,
+        and zero third-party analytics.
+      </p>
+    </section>
+
+    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+      <h2 class="text-lg font-bold text-ink">Six Entry Categories</h2>
+      <p class="text-xs text-ink-muted">
+        Hybrid resources carry every category that applies alongside granular sub-role tags:
+      </p>
+      <ul class="space-y-2 text-sm text-ink-muted list-disc pl-5">
+        <li>
+          <strong class="text-ink">Pulse Sequence:</strong> Custom Bruker ParaVision MRI user methods
+          (open download or request-to-access) that run on a scanner to acquire data.
+        </li>
+        <li>
+          <strong class="text-ink">Protocol:</strong> ParaVision scan programs, parameter files,
+          waveform sets, or reproducible parameter specifications built on stock or custom sequences.
+        </li>
+        <li>
+          <strong class="text-ink">Software &amp; Tools:</strong> Reconstruction, processing,
+          fitting, analysis, conversion, reader, viewer, QC, and utility software for Bruker
+          ParaVision acquisitions.
+        </li>
+        <li>
+          <strong class="text-ink">Framework &amp; Template:</strong> Sequence-development
+          scaffolds, pulse-sequence simulators or verifiers, and Pulseq-for-Bruker tools.
+        </li>
+        <li>
+          <strong class="text-ink">Reference Dataset:</strong> Phantom, official standard, or
+          benchmark Bruker ParaVision MRI datasets used to validate readers, converters, or
+          reconstruction code (excluding general biological or disease study cohorts).
+        </li>
+        <li>
+          <strong class="text-ink">Hardware &amp; CAD:</strong> 3D-printable animal holders,
+          cradles, cranial mounts, phantom CAD models, RF coil designs, and custom trigger or
+          stimulation rigs built for Bruker MRI systems.
+        </li>
+      </ul>
+    </section>
+
+    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+      <h2 class="text-lg font-bold text-ink">Bruker Licensing &amp; Binary Disclaimer</h2>
+      <p class="text-sm leading-relaxed text-ink-muted">
+        This Catalogue is an independent academic resource and is not affiliated with, endorsed by,
+        or supported by Bruker BioSpin. Bruker ParaVision user-method source code is governed by
+        Bruker licensing and the{' '}
+        <a
+          href="https://pci-community.com/t/faq-sharing-of-user-methods/631"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-accent hover:underline"
+        >
+          Bruker PCI-Community sharing FAQ ↗
+        </a>. This repository and website never host or redistribute Bruker sequence binaries,
+        proprietary vendor headers, or private source code — every entry links directly to the
+        upstream Research Group's public repository, webpage, archive, or request channel.
+      </p>
+      <p class="text-sm leading-relaxed text-ink-muted">
+        Every entry presents an original technical summary written for Bruker ParaVision users.
+        Verbatim paper abstracts are displayed only for published articles carrying verified
+        <code class="font-mono text-xs">CC-BY</code> or <code class="font-mono text-xs">CC0</code>
+        reuse licenses with attribution.
+      </p>
+    </section>
+
+    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+      <h2 class="text-lg font-bold text-ink">ParaVision Installation Overview</h2>
+      <ol class="list-decimal pl-5 space-y-2 text-sm text-ink-muted">
+        <li>
+          <strong class="text-ink">Pre-compiled binary (<code>.PvUserBinMethod</code>):</strong> Copy
+          to <code>/opt/PV6.0.1/share/</code> (or <code>/opt/PV360.X.X/share/</code>), open
+          ParaVision, choose <em>File → Import → Binary Method</em>, copy auxiliary RF/gradient wave
+          files to <code>/opt/PV6.0.1/exp/stan/nmr/lists/wave/</code>, and locate the method under{' '}
+          <em>UserMethods</em>.
+        </li>
+        <li>
+          <strong class="text-ink">Source method (<code>.PvUserSrcMethod</code> or C/C++ tree):</strong>{' '}
+          Import via <em>File → Import → Source Method</em> or place the source directory inside
+          <code>/opt/PV6.0.1/prog/curdir/$USER/ParaVision/methods/src/</code> and compile in
+          Workspace Explorer.
+        </li>
+        <li>
+          <strong class="text-ink">Request-to-access or PCI-Community share:</strong> Follow the
+          Research Group's public request form, GitHub Discussion/Issue portal, or Bruker
+          PCI-Community forum thread linked on the entry page.
+        </li>
+      </ol>
+    </section>
+
+    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+      <h2 class="text-lg font-bold text-ink">Contact Consent &amp; Seven-Day Takedown Policy</h2>
+      <p class="text-sm leading-relaxed text-ink-muted">
+        Author email addresses appear on this website <strong>only</strong> when the Contact owner
+        has granted explicit approval. When approval is not recorded, entry pages display neutral
+        attribution linking to the Research Group's public webpage, repository, or primary
+        publication.
+      </p>
+      <p class="text-sm leading-relaxed text-ink-muted">
+        Authors and Research Groups can approve or update their own Contact email, remove an email
+        address, or request full removal of a Catalogue Entry at any time through our{' '}
+        <a
+          href={buildIssueUrl('opt-out')}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-accent hover:underline"
+        >
+          Contact Consent / Opt-Out GitHub Issue Form ↗
+        </a>. Verified email removals and full entry takedowns are completed within{' '}
+        <strong>seven calendar days</strong>, and removed entries are permanently excluded from
+        future discovery sweeps.
+      </p>
+    </section>
+
+    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+      <h2 class="text-lg font-bold text-ink">How to Cite</h2>
+      <p class="text-sm text-ink-muted">
+        <strong>Always cite the original authors' papers first</strong> when using any sequence,
+        protocol, software tool, reference dataset, or hardware design indexed here. To cite the
+        Catalogue itself:
+      </p>
+
+      <div class="rounded-lg border border-border bg-surface p-4 space-y-2 text-xs">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-semibold text-ink">APA Citation</span>
+          <button
+            type="button"
+            data-copy-text={CATALOGUE_APA}
+            class="copy-btn rounded border border-border-strong bg-panel px-2.5 py-1 font-medium text-ink-muted hover:text-accent cursor-pointer"
+          >
+            Copy APA
+          </button>
+        </div>
+        <p class="text-ink">{CATALOGUE_APA}</p>
+      </div>
+
+      <div class="rounded-lg border border-border bg-surface p-4 space-y-2 text-xs">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-semibold text-ink">BibTeX</span>
+          <button
+            type="button"
+            data-copy-text={CATALOGUE_BIB}
+            class="copy-btn rounded border border-border-strong bg-panel px-2.5 py-1 font-medium text-ink-muted hover:text-accent cursor-pointer"
+          >
+            Copy BibTeX
+          </button>
+        </div>
+        <pre class="overflow-x-auto font-mono text-[11px] text-ink">{CATALOGUE_BIB}</pre>
+      </div>
+
+      <p class="text-xs text-ink-faint">
+        Catalogue metadata is licensed under CC-BY-4.0; website and script code is licensed under
+        MIT. Machine-readable exports: <a href={withBase('/catalogue.json')} class="text-accent hover:underline">/catalogue.json</a> and{' '}
+        <a href={withBase('/catalogue.bib')} class="text-accent hover:underline">/catalogue.bib</a>.
+      </p>
+    </section>
+
+    <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-3">
+      <h2 class="text-lg font-bold text-ink">Contribute</h2>
+      <div class="flex flex-wrap gap-2.5 text-xs font-medium">
+        <a
+          href={buildIssueUrl('submit')}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-md bg-accent px-3.5 py-2 text-white hover:bg-accent/90"
+        >
+          Submit a New Entry ↗
+        </a>
+        <a
+          href={buildIssueUrl('edit')}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-md border border-border-strong bg-surface px-3.5 py-2 text-ink hover:border-accent hover:text-accent"
+        >
+          Suggest a Correction ↗
+        </a>
+        <a
+          href={buildIssueUrl('opt-out')}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-md border border-border-strong bg-surface px-3.5 py-2 text-ink hover:border-accent hover:text-accent"
+        >
+          Contact Consent / Opt-Out ↗
+        </a>
+        <a
+          href={buildIssueUrl('bug')}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-md border border-border-strong bg-surface px-3.5 py-2 text-ink hover:border-accent hover:text-accent"
+        >
+          Report a Site Bug ↗
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script is:inline>
+    document.querySelectorAll('.copy-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var text = btn.getAttribute('data-copy-text') || '';
+        var orig = btn.textContent;
+        if (navigator.clipboard && text) {
+          navigator.clipboard.writeText(text).then(function () {
+            btn.textContent = 'Copied!';
+            setTimeout(function () {
+              btn.textContent = orig;
+            }, 1600);
+          });
+        }
+      });
+    });
+  </script>
+</BaseLayout>

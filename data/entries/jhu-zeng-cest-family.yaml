@@ -1,0 +1,66 @@
+id: jhu-zeng-cest-family
+title: JHU CEST & 15N Heteronuclear CEST Method Family (NMRTool)
+short_name: NMRTool
+categories:
+  - pulse_sequence
+summary: Multi-method repository containing eight ParaVision 5/6-era CEST and compressed-sensing RARE source methods, including fingerprinting-style fpEPI/fpRARE, HMQC-filtered RARE, and 15N heteronuclear CEST.
+research_group_ids:
+  - jhu-van-zijl-zeng
+included_methods:
+  - fpEPI
+  - fpRARE
+  - hmqcRARE
+  - hmqcRARE2
+  - N15cestRARE
+  - cscestRARE
+  - cscestRAREsingle
+  - csRARERandEnc
+modalities:
+  - cest
+  - mrf_fingerprinting
+platforms:
+  - bruker_paravision
+nuclei:
+  - 1H
+  - 15N
+readouts:
+  - rare_tse
+  - epi
+species_anatomy:
+  - whole_body_preclinical
+  - phantom_calibration
+tags:
+  - multi_method_archive
+  - compressed_sensing
+  - cpp_c
+paravision_support:
+  - generation: pv5
+    status: partial
+    notes: Historical PV5.x/PV6.0-era ParaVision method source trees.
+  - generation: pv6
+    status: partial
+    versions:
+      - "6.0.1"
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Clone the public GitHub repository zenghf/NMRTool containing the complete ParaVision method source directories.
+  request_channels:
+    - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+  notes: No LICENSE file is present in the upstream repository.
+strengths:
+  - Only publicly shared Bruker ParaVision implementation of 15N heteronuclear CEST (N15cestRARE).
+  - Bundles eight complete source method trees including early CS-CEST RARE variants.
+distributions:
+  - role: source_repo
+    url: https://github.com/zenghf/NMRTool
+    reachability: public
+citations:
+  - bibkey: zeng2016n15cest
+    role: primary_method
+last_verified: "2026-12-02"

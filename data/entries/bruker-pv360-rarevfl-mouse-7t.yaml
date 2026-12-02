@@ -1,0 +1,48 @@
+id: bruker-pv360-rarevfl-mouse-7t
+title: Bruker PV360 3D Isotropic T2 RARE-vfl Mouse Brain Protocol (7 T)
+short_name: RARE-vfl 7T Mouse
+categories:
+  - protocol
+summary: Official Bruker applications-staff ParaVision 360.3.5 scan program (.PvProtocols) for 3D isotropic T2-weighted variable-flip-angle RARE (RARE-vfl) mouse brain imaging at 7 T with a BGA20 gradient system.
+research_group_ids:
+  - bruker-official
+modalities:
+  - structural_anatomical
+platforms:
+  - bruker_paravision
+nuclei:
+  - 1H
+readouts:
+  - rare_tse
+species_anatomy:
+  - mouse_brain
+tags:
+  - parameter_specification
+paravision_support:
+  - generation: pv360
+    status: tested
+    subversions:
+      - pv360.3.5
+field_strength:
+  status: verified
+  values_tesla:
+    - 7.0
+  hardware_notes: Configured for a 7 T Bruker system equipped with BGA20 gradients.
+access:
+  mode: login_gated_forum
+  instructions: Log in to the Bruker PCI-Community forum and download the attached .PvProtocols file directly from topic /t/821.
+  request_channels:
+    - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+  notes: Shared by Bruker applications staff under Bruker PCI-Community forum terms.
+distributions:
+  - role: forum_topic
+    url: https://pci-community.com/t/821
+    reachability: login_gated
+    notes: Bruker PCI-Community forum thread hosting the PV360.3.5 .PvProtocols attachment.
+family_id: bruker-pv360-protocols
+last_verified: "2026-12-02"

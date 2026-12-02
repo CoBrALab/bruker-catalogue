@@ -1,0 +1,52 @@
+id: pv360-std-data-cecilyen
+title: PV360 v3.6 Standard Phantom Reference Datasets (PV360_StdData)
+short_name: PV360_StdData
+categories:
+  - reference_dataset
+summary: Ground-truth phantom reference archive containing 14 standard Bruker ParaVision 360 v3.6 acquisitions, each bundled with raw k-space, ParaVision reconstructed images, header files, DICOM, and NIfTI exports.
+research_group_ids:
+  - independent-contributors
+modalities:
+  - general_multi_modality
+  - structural_anatomical
+  - diffusion
+  - fmri_functional
+platforms:
+  - bruker_paravision
+nuclei:
+  - 1H
+readouts:
+  - rare_tse
+  - flash_gre
+  - epi
+  - bssfp_fisp
+species_anatomy:
+  - phantom_calibration
+tags:
+  - validation_fixture
+  - bids
+  - xnat_dicom
+paravision_support:
+  - generation: pv360
+    status: data_reader_only
+    subversions:
+      - pv360.3.6
+    notes: Acquired on a ParaVision 360 v3.6 system across 14 standard sequences.
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Download or clone the public GitHub repository cecilyen/PV360_StdData.
+  request_channels:
+    - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file is present in the upstream repository; author states the dataset is not endorsed or supported by Bruker.
+usage_notes: Ideal for unit-testing Bruker raw-data readers (BrkRaw, pvraw, brukerapi-python), BIDS converters, orientation transforms, and reconstruction regression suites without requiring scanner time.
+distributions:
+  - role: dataset_archive
+    url: https://github.com/cecilyen/PV360_StdData
+    reachability: public
+last_verified: "2026-12-02"

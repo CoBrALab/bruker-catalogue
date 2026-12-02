@@ -1,0 +1,78 @@
+id: frydman-dmi-ssfp
+title: ME-SSFP & CSI-SSFP for Deuterium Metabolic Imaging (DMI)
+short_name: CSI_SSFP / ME_SSFP
+categories:
+  - pulse_sequence
+summary: Sensitivity-enhanced multi-echo SSFP and chemical-shift-imaging SSFP ParaVision source methods for 2H Deuterium Metabolic Imaging (HDO, glucose, lactate, Glx) on ParaVision 6.0.1 and PV360.3.3.
+research_group_ids:
+  - frydman-weizmann
+included_methods:
+  - ME_SSFP
+  - weighted_average_ME_SSFP
+  - CSI_SSFP
+modalities:
+  - metabolic_dmi_hp
+  - ssfp_cardiac_motion
+  - spectroscopy_mrsi
+platforms:
+  - bruker_paravision
+nuclei:
+  - 2H
+readouts:
+  - bssfp_fisp
+  - csi_svs_spectroscopy
+species_anatomy:
+  - tumor_oncology
+  - liver_abdomen
+tags:
+  - multi_method_archive
+  - cpp_c
+paravision_support:
+  - generation: pv6
+    status: tested
+    versions:
+      - "6.0.1"
+    notes: Ships ME_SSFP, weighted_average_ME_SSFP, and CSI_SSFP source methods plus Word manuals.
+  - generation: pv360
+    status: tested
+    subversions:
+      - pv360.3.3
+    notes: Ships CSI_SSFP_Aug2023_360.3.3.PvUserSrcMethod.
+field_strength:
+  status: inferred
+  values_tesla:
+    - 7.0
+    - 9.4
+  calibration_warning: Echo times and spectral frequency offsets depend on static magnetic field strength and must be adapted when porting between 7 T, 9.4 T, or higher fields.
+access:
+  mode: open_download
+  instructions: Download the public archive directly from the Weizmann Frydman Group software webpage.
+  request_channels:
+    - direct
+  delivery_method: direct_archive
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+  notes: Publicly downloadable .PvUserSrcMethod source methods without an explicit SPDX license file.
+strengths:
+  - Weighted-average CSI-SSFP raises SNR roughly 4x over standard ME-SSFP for 2H metabolic mapping.
+  - Ships complete PV6.0.1 and PV360.3.3 source methods with manuals.
+install_notes: |
+  1. Extract me-ssfp_and_csi-ssfp_sequences_and_manuals.zip.
+  2. In ParaVision, import the desired .PvUserSrcMethod via File -> Import -> Source Method.
+  3. Compile in Workspace Explorer -> Methods Development.
+distributions:
+  - role: direct_archive
+    url: https://www.weizmann.ac.il/chembiophys/Frydman_group/sites/chemphys.Frydman_group/files/uploads/me-ssfp_and_csi-ssfp_sequences_and_manuals.zip
+    reachability: public
+  - role: documentation
+    url: https://www.weizmann.ac.il/chembiophys/Frydman_group/software
+    reachability: public
+contact_ids:
+  - elton-montrazi
+  - lucio-frydman
+family_id: frydman-dmi
+citations:
+  - bibkey: montrazi2023dmi
+    role: primary_method
+last_verified: "2026-12-02"
