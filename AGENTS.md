@@ -6,6 +6,10 @@
 - **Never commit or publish unapproved personal contact information.** Direct contact details (such as email addresses) for contacts whose **Contact Consent** is not `approved` must stay strictly local and must never appear in tracked files, public branches (`research/*`), or public GitHub Issues.
 - Use the canonical domain vocabulary in `GLOSSARY.md`.
 
+## Reference Files
+
+- Product specification: `docs/SPEC.md`
+
 ## Agent skills
 
 ### Issue tracker
