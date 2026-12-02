@@ -1,5 +1,2316 @@
 {
   "generated_at": "2026-12-02",
-  "publications": {},
+  "publications": {
+    "alves2026mrs4brain": {
+      "bibkey": "alves2026mrs4brain",
+      "doi": "10.1007/s10334-026-01351-w",
+      "doi_url": "https://doi.org/10.1007/s10334-026-01351-w",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Brain",
+        "Humans",
+        "Reproducibility of Results",
+        "Deuterium",
+        "Software",
+        "Magnetic Resonance Spectroscopy",
+        "Image Processing, Computer-Assisted",
+        "Animals",
+        "Protons",
+        "Magnetic Resonance Imaging",
+        "Algorithms",
+        "Diffusion Magnetic Resonance Imaging",
+        "Proton Magnetic Resonance Spectroscopy"
+      ],
+      "oa_url": "https://doi.org/10.1007/s10334-026-01351-w",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687256/",
+      "pmcid": "PMC13687256",
+      "pmid": "41949812",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41949812/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Alves, Brayan (2026), Magnetic Resonance Materials in Physics, Biology and Medicine, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "OBJECTIVES: Magnetic resonance spectroscopic imaging (MRSI) is a non-invasive technique for probing metabolism. MRSI enables spatial mapping of metabolite distributions, offering insights into regional metabolic heterogeneity that single-voxel spectroscopy (SVS) cannot capture. However, MRSI produces large multidimensional datasets and requires complex processing pipelines, limiting reproducibility and accessibility. While human studies benefit from advanced processing tools, similar developments in preclinical research remain scarce, highlighting a demand for practical tools accessible to non-experts.\u00a0Furthermore, recent advances in deuterium-based MRSI have opened metabolic pathway studies, introducing additional dimensions for kinetic information and specific positional labeling, thus substantially increasing dataset complexity and analysis demands. METHODS: To address these needs, we introduce the MRS4Brain Toolbox, a freely available MATLAB-based platform for preclinical MRSI supporting proton, deuterium, and other nuclei, with extended functionalities for SVS and diffusion-weighted spectroscopy. RESULTS: The toolbox integrates reconstruction, preprocessing, quantification, quality control, brain segmentation automatically overlaid on metabolite maps, modeling, and statistical analysis into unified workflows accessible via a graphical interface. CONCLUSION: By streamlining data processing and reducing technical barriers, MRS4Brain Toolbox promotes reproducibility, harmonization, and broader adoption of basic and advanced spectroscopic techniques in preclinical studies, ultimately facilitating translational metabolic research."
+      }
+    },
+    "andersson2003topup": {
+      "bibkey": "andersson2003topup",
+      "doi": "10.1016/S1053-8119(03)00336-7",
+      "doi_url": "https://doi.org/10.1016/S1053-8119(03)00336-7",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Brain",
+        "Brain Mapping",
+        "Echo-Planar Imaging",
+        "Humans",
+        "Image Processing, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Models, Statistical"
+      ],
+      "oa_url": "https://doi.org/10.1016/s1053-8119(03)00336-7",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "14568458",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/14568458/",
+      "verbatim_abstract": null
+    },
+    "andersson2016eddy": {
+      "bibkey": "andersson2016eddy",
+      "doi": "10.1016/j.neuroimage.2015.10.019",
+      "doi_url": "https://doi.org/10.1016/j.neuroimage.2015.10.019",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Algorithms",
+        "Artifacts",
+        "Diffusion Magnetic Resonance Imaging",
+        "Humans",
+        "Image Interpretation, Computer-Assisted",
+        "Movement"
+      ],
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1053811915009209/pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4692656/",
+      "pmcid": "PMC4692656",
+      "pmid": "26481672",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26481672/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Andersson, Jesper L. R. (2016), NeuroImage, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "In this paper we describe a method for retrospective estimation and correction of eddy current (EC)-induced distortions and subject movement in diffusion imaging. In addition a susceptibility-induced field can be supplied and will be incorporated into the calculations in a way that accurately reflects that the two fields (susceptibility- and EC-induced) behave differently in the presence of subject movement. The method is based on registering the individual volumes to a model free prediction of what each volume should look like, thereby enabling its use on high b-value data where the contrast is vastly different in different volumes. In addition we show that the linear EC-model commonly used is insufficient for the data used in the present paper (high spatial and angular resolution data acquired with Stejskal-Tanner gradients on a 3T Siemens Verio, a 3T Siemens Connectome Skyra or a 7T Siemens Magnetome scanner) and that a higher order model performs significantly better. The method is already in extensive practical use and is used by four major projects (the WU-UMinn HCP, the MGH HCP, the UK Biobank and the Whitehall studies) to correct for distortions and subject movement."
+      }
+    },
+    "andersson2016outlier": {
+      "bibkey": "andersson2016outlier",
+      "doi": "10.1016/j.neuroimage.2016.06.058",
+      "doi_url": "https://doi.org/10.1016/j.neuroimage.2016.06.058",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Artifacts",
+        "Brain",
+        "Diffusion Magnetic Resonance Imaging",
+        "Humans",
+        "Image Enhancement",
+        "Image Interpretation, Computer-Assisted",
+        "Motion",
+        "Pattern Recognition, Automated",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity"
+      ],
+      "oa_url": "https://nottingham-repository.worktribe.com/preview/819706/olr.pdf",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "27393418",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/27393418/",
+      "verbatim_abstract": null
+    },
+    "beneliezer2011spen": {
+      "bibkey": "beneliezer2011spen",
+      "doi": "10.1002/nbm.1673",
+      "doi_url": "https://doi.org/10.1002/nbm.1673",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Brain",
+        "Imaging, Three-Dimensional",
+        "Magnetic Resonance Imaging",
+        "Mice",
+        "Phantoms, Imaging",
+        "Time Factors"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5040489/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5040489/",
+      "pmcid": "PMC5040489",
+      "pmid": "21360603",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/21360603/",
+      "verbatim_abstract": null
+    },
+    "brkraw2020zenodo": {
+      "bibkey": "brkraw2020zenodo",
+      "doi": "10.5281/zenodo.3818614",
+      "doi_url": "https://doi.org/10.5281/zenodo.3818614",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "ineligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [],
+      "oa_url": "https://zenodo.org/record/3818615",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": null,
+      "pubmed_url": null,
+      "verbatim_abstract": null
+    },
+    "brossard2020mp3": {
+      "bibkey": "brossard2020mp3",
+      "doi": "10.3389/fninf.2020.594799",
+      "doi_url": "https://doi.org/10.3389/fninf.2020.594799",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fninf.2020.594799/pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7701116/",
+      "pmcid": "PMC7701116",
+      "pmid": "33304261",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33304261/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Brossard, Cl\\'ement (2020), Frontiers in Neuroinformatics, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "This article presents an open source software able to convert, display, and process medical images. It differentiates itself from the existing software by its ability to design complex processing pipelines and to wisely execute them on a large databases. An MP3 pipeline can contain unlimited homemade or ready-made processes and can be carried out with a parallel execution system. As a viewer, MP3 allows display of up to four images together and to draw Regions Of Interest (ROI). Two applications showing the strengths of the software are presented as examples: a preclinical study involving Magnetic Resonance Imaging (MRI) data and a clinical one involving Computed Tomography (CT) images. MP3 is downloadable at https://github.com/nifm-gin/MP3."
+      }
+    },
+    "chen2014acidocest": {
+      "bibkey": "chen2014acidocest",
+      "doi": "10.1002/mrm.25053",
+      "doi_url": "https://doi.org/10.1002/mrm.25053",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Acidosis",
+        "Animals",
+        "Bicarbonates",
+        "Contrast Media",
+        "Hydrogen-Ion Concentration",
+        "Iohexol",
+        "Magnetic Resonance Imaging",
+        "Mammary Neoplasms, Experimental",
+        "Mice",
+        "X-Ray Microtomography"
+      ],
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/4033731",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4033731/",
+      "pmcid": "PMC4033731",
+      "pmid": "24281951",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24281951/",
+      "verbatim_abstract": null
+    },
+    "chen2017creatine": {
+      "bibkey": "chen2017creatine",
+      "doi": "10.1002/nbm.3834",
+      "doi_url": "https://doi.org/10.1002/nbm.3834",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Brain",
+        "Creatine",
+        "Female",
+        "Magnetic Resonance Spectroscopy",
+        "Mice",
+        "Mice, Inbred BALB C",
+        "Mice, Knockout",
+        "Phosphocreatine"
+      ],
+      "oa_url": "https://europepmc.org/articles/PMC5685917",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5685917/",
+      "pmcid": "PMC5685917",
+      "pmid": "28961344",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/28961344/",
+      "verbatim_abstract": null
+    },
+    "chen2019creatine": {
+      "bibkey": "chen2019creatine",
+      "doi": "10.1002/mrm.27514",
+      "doi_url": "https://doi.org/10.1002/mrm.27514",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Animals",
+        "Contrast Media",
+        "Creatine",
+        "Female",
+        "Guanidinoacetate N-Methyltransferase",
+        "Magnetic Resonance Spectroscopy",
+        "Mice",
+        "Mice, Inbred BALB C",
+        "Models, Theoretical",
+        "Muscle, Skeletal",
+        "Phantoms, Imaging",
+        "Phosphocreatine"
+      ],
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/6258268",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258268/",
+      "pmcid": "PMC6258268",
+      "pmid": "30246265",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/30246265/",
+      "verbatim_abstract": null
+    },
+    "chen2019highres": {
+      "bibkey": "chen2019highres",
+      "doi": "10.1002/nbm.4168",
+      "doi_url": "https://doi.org/10.1002/nbm.4168",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Brain",
+        "Brain Mapping",
+        "Creatine",
+        "Female",
+        "Magnetic Resonance Imaging",
+        "Mice, Inbred BALB C",
+        "Signal Processing, Computer-Assisted"
+      ],
+      "oa_url": "https://doi.org/10.1002/nbm.4168",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "31461196",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31461196/",
+      "verbatim_abstract": null
+    },
+    "chen2019protein": {
+      "bibkey": "chen2019protein",
+      "doi": "10.1016/j.neuroimage.2018.12.018",
+      "doi_url": "https://doi.org/10.1016/j.neuroimage.2018.12.018",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Alzheimer Disease",
+        "Animals",
+        "Biomarkers",
+        "Disease Models, Animal",
+        "Magnetic Resonance Imaging",
+        "Mice",
+        "Mice, Inbred C57BL",
+        "Mice, Transgenic",
+        "Neuroimaging",
+        "Protein Aggregates"
+      ],
+      "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S1053811918321621",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6401270/",
+      "pmcid": "PMC6401270",
+      "pmid": "30553917",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/30553917/",
+      "verbatim_abstract": null
+    },
+    "chen2020dglucose": {
+      "bibkey": "chen2020dglucose",
+      "doi": "10.1177/0271678X20941264",
+      "doi_url": "https://doi.org/10.1177/0271678X20941264",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Alzheimer Disease",
+        "Animals",
+        "Blood-Brain Barrier",
+        "Brain",
+        "Carbohydrate Metabolism, Inborn Errors",
+        "Cost-Benefit Analysis",
+        "Disease Models, Animal",
+        "Feasibility Studies",
+        "Female",
+        "Glucose",
+        "Glymphatic System",
+        "Magnetic Resonance Imaging",
+        "Mice",
+        "Mice, Inbred BALB C",
+        "Mice, Inbred C57BL",
+        "Monosaccharide Transport Proteins",
+        "Sensitivity and Specificity",
+        "Tauopathies",
+        "tau Proteins"
+      ],
+      "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/0271678X20941264",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8054725/",
+      "pmcid": "PMC8054725",
+      "pmid": "32669023",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32669023/",
+      "verbatim_abstract": null
+    },
+    "chen2020highsensitivity": {
+      "bibkey": "chen2020highsensitivity",
+      "doi": "10.1002/mrm.28380",
+      "doi_url": "https://doi.org/10.1002/mrm.28380",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Amides",
+        "Animals",
+        "Magnetic Resonance Imaging",
+        "Mice"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7722217/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7722217/",
+      "pmcid": "PMC7722217",
+      "pmid": "32597519",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32597519/",
+      "verbatim_abstract": null
+    },
+    "chen2020phosphocreatine": {
+      "bibkey": "chen2020phosphocreatine",
+      "doi": "10.1038/s41467-020-14874-0",
+      "doi_url": "https://doi.org/10.1038/s41467-020-14874-0",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Diagnostic Tests, Routine",
+        "Humans",
+        "Magnetic Resonance Imaging",
+        "Muscle, Skeletal",
+        "Muscular Diseases",
+        "Neural Networks, Computer",
+        "Phosphocreatine"
+      ],
+      "oa_url": "https://www.nature.com/articles/s41467-020-14874-0.pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7044432/",
+      "pmcid": "PMC7044432",
+      "pmid": "32102999",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32102999/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Chen, Lin (2020), Nature Communications, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Phosphocreatine (PCr) plays a vital role in neuron and myocyte energy homeostasis. Currently, there are no routine diagnostic tests to noninvasively map PCr distribution with clinically relevant spatial resolution and scan time. Here, we demonstrate that artificial neural network-based chemical exchange saturation transfer (ANNCEST) can be used to rapidly quantify PCr concentration with robust immunity to commonly seen MRI interferences. High-quality PCr mapping of human skeletal muscle, as well as the information of exchange rate, magnetic field and radio-frequency transmission inhomogeneities, can be obtained within 1.5\u2009min on a 3\u2009T standard MRI scanner using ANNCEST. For further validation, we apply ANNCEST to measure the PCr concentrations in exercised skeletal muscle. The ANNCEST outcomes strongly correlate with those from 31P magnetic resonance spectroscopy (R\u2009=\u20090.813, p\u2009<\u20090.001, t test). These results suggest that ANNCEST has potential as a cost-effective and widely available method for measuring PCr and diagnosing related diseases."
+      }
+    },
+    "chen2026pulseq": {
+      "bibkey": "chen2026pulseq",
+      "doi": "10.1002/mrm.70548",
+      "doi_url": "https://doi.org/10.1002/mrm.70548",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Reproducibility of Results",
+        "Magnetic Resonance Imaging",
+        "Image Processing, Computer-Assisted",
+        "Phantoms, Imaging",
+        "Workflow",
+        "Humans",
+        "Software",
+        "Algorithms",
+        "Brain"
+      ],
+      "oa_url": "https://doi.org/10.1002/mrm.70548",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13619859/",
+      "pmcid": "PMC13619859",
+      "pmid": "42558037",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42558037/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Chen, Qingping (2026), Magnetic Resonance in Medicine, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "PURPOSE: Reproducibility in MRI is limited by variability in data acquisition, formatting, and reconstruction across sites and vendors. This work aimed to mitigate these challenges through an open-source, vendor-independent workflow originally developed for the 2023-24 ISMRM Repeat It with Me: Reproducibility Team Challenge. METHODS: Pulseq, extended with advanced features including LABELs and Sequence Definitions for k-space description and execution instructions, was used to harmonize data acquisition. Pulseq-generated raw k-space data were converted into the MRD format using these metadata. Open-source, vendor-independent image reconstruction and post-processing were performed with Gadgetron. Additionally, vendor-native online reconstructions on Siemens platforms (ICE and OpenRecon) were enabled for Pulseq-based sequences. The workflow was validated using MPRAGE and EPI protocols in phantoms and in vivo across nine scanners from five sites and four vendors. Vendor-native acquisition and reconstruction protocols were executed for comparison. RESULTS: Pulseq-based sequences executed successfully on all systems, with all data converted and reconstructed without errors. Pulseq-based, Gadgetron-reconstructed images showed good agreement with corresponding vendor-native images across scanners; however, qualitative and quantitative differences remained. Despite detailed natural-language descriptions and meticulous console configuration, vendor-native protocols introduced subtle but notable cross-platform differences in sequence execution and reconstruction. In contrast, the proposed workflow achieved highly consistent sequence execution via Pulseq and standardized reconstruction through Gadgetron across scanners. CONCLUSION: We established an open-source MRI workflow that harmonizes data acquisition, formatting, and reconstruction across sites and vendors. This workflow represents a critical step toward fully open and reproducible MRI, facilitating transparency, standardization, and collaboration across the research community."
+      }
+    },
+    "choi2024linescan": {
+      "bibkey": "choi2024linescan",
+      "doi": "10.1126/sciadv.adl0999",
+      "doi_url": "https://doi.org/10.1126/sciadv.adl0999",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "ineligible",
+        "pmc_permissions": "ineligible"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Mice",
+        "Animals",
+        "Magnetic Resonance Imaging",
+        "Cerebral Cortex",
+        "Neurons",
+        "Thalamus",
+        "Vibrissae",
+        "Oxygen",
+        "Brain Mapping"
+      ],
+      "oa_url": "https://doi.org/10.1126/sciadv.adl0999",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10971415/",
+      "pmcid": "PMC10971415",
+      "pmid": "38536912",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38536912/",
+      "verbatim_abstract": null
+    },
+    "cohen2018cestmrf": {
+      "bibkey": "cohen2018cestmrf",
+      "doi": "10.1002/mrm.27221",
+      "doi_url": "https://doi.org/10.1002/mrm.27221",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Amines",
+        "Animals",
+        "Arginine",
+        "Brain",
+        "Gray Matter",
+        "Hydrogen-Ion Concentration",
+        "Image Enhancement",
+        "Image Interpretation, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Male",
+        "Monte Carlo Method",
+        "Phantoms, Imaging",
+        "Protons",
+        "Rats",
+        "Rats, Wistar",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity",
+        "White Matter"
+      ],
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/6234098",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6234098/",
+      "pmcid": "PMC6234098",
+      "pmid": "29756286",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29756286/",
+      "verbatim_abstract": null
+    },
+    "dealmeidamartins2018dr": {
+      "bibkey": "dealmeidamartins2018dr",
+      "doi": "10.1038/s41598-018-19826-9",
+      "doi_url": "https://doi.org/10.1038/s41598-018-19826-9",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://www.nature.com/articles/s41598-018-19826-9.pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5802831/",
+      "pmcid": "PMC5802831",
+      "pmid": "29410433",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/29410433/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from de Almeida Martins, Jo\\~ao P. (2018), Scientific Reports, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Despite their widespread use in non-invasive studies of porous materials, conventional MRI methods yield ambiguous results for microscopically heterogeneous materials such as brain tissue. While the forward link between microstructure and MRI observables is well understood, the inverse problem of separating the signal contributions from different microscopic pores is notoriously difficult. Here, we introduce an experimental protocol where heterogeneity is resolved by establishing 6D correlations between the individual values of isotropic diffusivity, diffusion anisotropy, orientation of the diffusion tensor, and relaxation rates of distinct populations. Such procedure renders the acquired signal highly specific to the sample's microstructure, and allows characterization of the underlying pore space without prior assumptions on the number and nature of distinct microscopic environments. The experimental feasibility of the suggested method is demonstrated on a sample designed to mimic the properties of nerve tissue. If matched to the constraints of whole body scanners, this protocol could allow for the unconstrained determination of the different types of tissue that compose the living human brain."
+      }
+    },
+    "gonzalezalday2026resomapper": {
+      "bibkey": "gonzalezalday2026resomapper",
+      "doi": "10.1016/j.jneumeth.2026.110950",
+      "doi_url": "https://doi.org/10.1016/j.jneumeth.2026.110950",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S0165027026002803/pdf",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "43003351",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43003351/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Gonz\\'alez-Alday, Raquel (2027), Journal of Neuroscience Methods, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "BACKGROUND: Quantitative magnetic resonance imaging (qMRI) provides insights into tissue microstructure and physiology, making it a tool in preclinical research. However, its processing often requires coding expertise. NEW METHOD: We present Resomapper, an open-source, cross-platform tool designed to simplify multiparametric MRI analysis. Resomapper integrates libraries into a user-friendly workflow that supports T1, T2, and T2* relaxometry mapping, magnetization transfer imaging, and diffusion tensor imaging. It incorporates preprocessing steps -including denoising, Gibbs artifact removal, and bias correction- and enables interactive and automated processing. RESULTS: Resomapper was applied to a multiparametric 7\u202fT dataset of healthy mouse brain, generating T1, T2, T2*, magnetization transfer ratio and diffusion tensor maps. The values fell within the ranges reported in the literature and reproduced the differences between grey and white matter regions, illustrating its use in a preclinical study. COMPARISON WITH EXISTING METHODS: Resomapper distinguishes itself from qMRI tools not through novel algorithms, but through its integration of established, validated libraries into a single, streamlined pipeline for data conversion, preprocessing and parametric mapping. Maps showed excellent agreement with qMRLab for T2 and were consistent with DSI Studio for mean and axial diffusivity, while systematic differences in radial diffusivity and fractional anisotropy were attributable to the tensor fitting methods. Its design prioritizes reproducibility and standardization, and its Python implementation makes the tool straightforward to install, inspect, and adapt, even for researchers without extensive coding backgrounds. CONCLUSIONS: By improving accessibility, reproducibility, and standardization, Resomapper aims to facilitate broader adoption of qMRI in preclinical imaging despite current methodological challenges."
+      }
+    },
+    "gottwald2025hypermri": {
+      "bibkey": "gottwald2025hypermri",
+      "doi": "10.1002/mrm.30544",
+      "doi_url": "https://doi.org/10.1002/mrm.30544",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Animals",
+        "Mice",
+        "Pancreatic Neoplasms",
+        "Carcinoma, Pancreatic Ductal",
+        "Carbon Isotopes",
+        "Phantoms, Imaging",
+        "Hydrogen-Ion Concentration",
+        "Imaging, Three-Dimensional",
+        "Magnetic Resonance Spectroscopy",
+        "Biopsy",
+        "Pyruvic Acid",
+        "Kidney",
+        "Lasers",
+        "Signal-To-Noise Ratio",
+        "Magnetic Resonance Imaging"
+      ],
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mrm.30544",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12202722/",
+      "pmcid": "PMC12202722",
+      "pmid": "40312850",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40312850/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Gottwald, Wolfgang (2025), Magnetic Resonance in Medicine, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "PURPOSE: To develop and evaluate sequences for multi-voxel magnetic resonance spectroscopy using hyperpolarized molecules. METHODS: A standard single voxel PRESS sequence was extended to acquire multiple voxels consecutively. Its SNR was compared against a 2D FID-CSI with both 1H and hyperpolarized 13C nuclei in phantoms and in a healthy mouse at 7T. This sequence was also used to determine tumor pH and metabolic activity in an endogenous murine pancreatic ductal adenocarcinoma model. Furthermore, a semi-LASER sequence, using adiabatic full passage RF pulses for refocusing, was implemented. Multi-voxel PRESS and semi-LASER were then compared in healthy mice for measuring metabolic activity and pH using hyperpolarized [1-13C]pyruvate and [1,5-13C2]Z-OMPD, respectively. RESULTS: Multi-voxel PRESS and semi-LASER detected 13C metabolites in mouse kidneys and endogenous pancreatic ductal adenocarcinoma (PDAC) tumors with SNR comparable to that of standard 2D FID-CSI. They enable fast MRS with a high spectral resolution that is highly customizable to recover spectra from regions not coverable by a single CSI slice. CONCLUSION: For the first time, we show hyperpolarized MRS using multi-voxel PRESS and semi-LASER sequences for hyperpolarized 13C-labeled\u00a0molecules. By implementing a semi-LASER sequence using adiabatic full passage refocusing pulses, RF saturation was reduced. Semi-LASER allows flexible overlapping of voxel refocusing planes, while for PRESS, signal from these regions is attenuated."
+      }
+    },
+    "grandjean2023standardrat": {
+      "bibkey": "grandjean2023standardrat",
+      "doi": "10.1038/s41593-023-01286-8",
+      "doi_url": "https://doi.org/10.1038/s41593-023-01286-8",
+      "license_conflict": true,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "ineligible"
+      },
+      "license_status": "conflict_omitted",
+      "mesh_terms": [
+        "Rats",
+        "Animals",
+        "Brain",
+        "Brain Mapping",
+        "Consensus",
+        "Neuroimaging",
+        "Magnetic Resonance Imaging"
+      ],
+      "oa_url": "https://www.nature.com/articles/s41593-023-01286-8.pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493189/",
+      "pmcid": "PMC10493189",
+      "pmid": "36973511",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36973511/",
+      "verbatim_abstract": null
+    },
+    "gunwhy2024tristan": {
+      "bibkey": "gunwhy2024tristan",
+      "doi": "10.1007/s10334-024-01192-5",
+      "doi_url": "https://doi.org/10.1007/s10334-024-01192-5",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Animals",
+        "Rats",
+        "Magnetic Resonance Imaging",
+        "Male",
+        "Liver",
+        "Reproducibility of Results",
+        "Contrast Media",
+        "Rats, Wistar",
+        "Gadolinium DTPA",
+        "Rifampin"
+      ],
+      "oa_url": "https://doi.org/10.1007/s10334-024-01192-5",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11417070/",
+      "pmcid": "PMC11417070",
+      "pmid": "39105950",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39105950/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Gunwhy, Ebony R. (2024), Magnetic Resonance Materials in Physics, Biology and Medicine, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "OBJECTIVE: Previous studies have revealed a substantial between-centre variability in DCE-MRI biomarkers of hepatocellular function in rats. This study aims to identify the main sources of variability by comparing data measured at different centres and field strengths, at different days in the same subjects, and over the course of several months in the same centre. MATERIALS AND METHODS: 13 substudies were conducted across three facilities on two 4.7\u00a0T and two 7\u00a0T scanners using a 3D spoiled gradient echo acquisition. All substudies included 3-6 male Wistar-Han rats each, either scanned once with vehicle (n\u2009=\u200976) or twice with either vehicle (n\u2009=\u200919) or 10\u00a0mg/kg of rifampicin (n\u2009=\u200913) at follow-up. Absolute values, between-centre reproducibility, within-subject repeatability, detection limits, and effect sizes were derived for hepatocellular uptake rate (Ktrans) and biliary excretion rate (kbh). Sources of variability were identified using analysis of variance and stratification by centre, field strength, and time period. RESULTS: Data showed significant differences between substudies of 31% for Ktrans (p\u2009=\u20090.013) and 43% for kbh (p\u2009<\u20090.001). Within-subject differences were substantially smaller for kbh (8%) but less so for Ktrans (25%). Rifampicin-induced inhibition was safely above the detection limits, with an effect size of 75\u2009\u00b1\u20093% in Ktrans and 67\u2009\u00b1\u20098% in kbh. Most of the variability in individual data was accounted for by between-subject (Ktrans\u2009=\u200923.5%; kbh\u2009=\u200942.5%) and between-centre (Ktrans\u2009=\u200944.9%; kbh\u2009=\u200950.9%) variability, substantially more than the between-day variation (Ktrans\u2009=\u20090.1%; kbh\u2009=\u20095.6%). Significant differences in kbh were found between field strengths at the same centre, between centres at the same field strength, and between repeat experiments over 2\u00a0months apart in the same centre. DISCUSSION: Between-centre bias caused by factors such as hardware differences, subject preparations, and operator dependence is the main source of variability in DCE-MRI of liver function in rats, closely followed by biological between-subject differences. Future method development should focus on reducing these sources of error to minimise the sample sizes needed to detect more subtle levels of inhibition."
+      }
+    },
+    "hennig2003traps": {
+      "bibkey": "hennig2003traps",
+      "doi": "10.1002/mrm.10391",
+      "doi_url": "https://doi.org/10.1002/mrm.10391",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Computer Simulation",
+        "Echo-Planar Imaging",
+        "Humans",
+        "Image Enhancement",
+        "Magnetic Resonance Imaging",
+        "Numerical Analysis, Computer-Assisted",
+        "Signal Processing, Computer-Assisted"
+      ],
+      "oa_url": "https://doi.org/10.1002/mrm.10391",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "12594756",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/12594756/",
+      "verbatim_abstract": null
+    },
+    "hennig2004epg": {
+      "bibkey": "hennig2004epg",
+      "doi": "10.1002/mrm.10675",
+      "doi_url": "https://doi.org/10.1002/mrm.10675",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Adipose Tissue",
+        "Algorithms",
+        "Ankle Joint",
+        "Body Water",
+        "Heart",
+        "Humans",
+        "Image Enhancement",
+        "Image Processing, Computer-Assisted",
+        "Knee Joint",
+        "Least-Squares Analysis",
+        "Magnetic Resonance Imaging",
+        "Pelvis"
+      ],
+      "oa_url": "https://doi.org/10.1002/mrm.10675",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "14705043",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/14705043/",
+      "verbatim_abstract": null
+    },
+    "hertanu2022ihmt1": {
+      "bibkey": "hertanu2022ihmt1",
+      "doi": "10.1002/mrm.29139",
+      "doi_url": "https://doi.org/10.1002/mrm.29139",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Brain",
+        "Image Processing, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Mice",
+        "Myelin Sheath",
+        "White Matter"
+      ],
+      "oa_url": "https://hal.science/hal-03529187",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "35037302",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35037302/",
+      "verbatim_abstract": null
+    },
+    "hertanu2022ihmt2": {
+      "bibkey": "hertanu2022ihmt2",
+      "doi": "10.1002/mrm.29140",
+      "doi_url": "https://doi.org/10.1002/mrm.29140",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Image Processing, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Myelin Sheath",
+        "Protons",
+        "White Matter"
+      ],
+      "oa_url": "https://hal.science/hal-03529600",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "35001427",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35001427/",
+      "verbatim_abstract": null
+    },
+    "hertanu2023cuprizone": {
+      "bibkey": "hertanu2023cuprizone",
+      "doi": "10.1016/j.neuroimage.2022.119785",
+      "doi_url": "https://doi.org/10.1016/j.neuroimage.2022.119785",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "ineligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Mice",
+        "Cuprizone",
+        "Demyelinating Diseases",
+        "Remyelination",
+        "Magnetic Resonance Imaging",
+        "Myelin Sheath",
+        "Mice, Inbred C57BL",
+        "Disease Models, Animal"
+      ],
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1053811922009065/pdf",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "36464096",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/36464096/",
+      "verbatim_abstract": null
+    },
+    "hike2024linescan": {
+      "bibkey": "hike2024linescan",
+      "doi": "10.52294/001c.92792",
+      "doi_url": "https://doi.org/10.52294/001c.92792",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://apertureneuro.org/article/92792.pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12270417/",
+      "pmcid": "PMC12270417",
+      "pmid": "40677423",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40677423/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Hike, David (2024), Aperture Neuro, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Recently, there has been a growing interest in ultra-fast fMRI mapping. We are providing an optimized pulse sequence method for a 2D line-scanning technique, allowing for the detection of dynamic MRI signals with a high temporal resolution (6 ms). This work addresses an intriguing observation using MRI to directly detect neuronal activity in the brain; a topic that has been investigated by many scientists in the past few decades. This FLASH-based fMRI pulse sequence enables the ultrafast sampling of signals by reshuffling single k-space line acquisitions across multiple repetitions as a function of time for a given block design stimulation paradigm."
+      }
+    },
+    "huang2020glucose": {
+      "bibkey": "huang2020glucose",
+      "doi": "10.1126/sciadv.aba3884",
+      "doi_url": "https://doi.org/10.1126/sciadv.aba3884",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "ineligible",
+        "pmc_permissions": "ineligible"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Alzheimer Disease",
+        "Amyloid beta-Peptides",
+        "Animals",
+        "Brain",
+        "Glucose",
+        "Magnetic Resonance Imaging",
+        "Mice",
+        "Mice, Transgenic",
+        "Plaque, Amyloid"
+      ],
+      "oa_url": "https://advances.sciencemag.org/content/advances/6/20/eaba3884.full.pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7220384/",
+      "pmcid": "PMC7220384",
+      "pmid": "32426510",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32426510/",
+      "verbatim_abstract": null
+    },
+    "hung2022varfliprare": {
+      "bibkey": "hung2022varfliprare",
+      "doi": "10.58530/2022/1713",
+      "doi_url": "https://doi.org/10.58530/2022/1713",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "ineligible"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Depression, Postpartum",
+        "Pregnancy",
+        "Noise",
+        "Adult",
+        "Self-Injurious Behavior",
+        "China",
+        "Prenatal Exposure Delayed Effects",
+        "Cohort Studies",
+        "Young Adult",
+        "Suicidal Ideation"
+      ],
+      "oa_url": "https://doi.org/10.58530/2022/1713",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13791516/",
+      "pmcid": "PMC13791516",
+      "pmid": "43069191",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43069191/",
+      "verbatim_abstract": null
+    },
+    "ioanas2020samri": {
+      "bibkey": "ioanas2020samri",
+      "doi": "10.3389/fninf.2020.00005",
+      "doi_url": "https://doi.org/10.3389/fninf.2020.00005",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fninf.2020.00005/pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7026488/",
+      "pmcid": "PMC7026488",
+      "pmid": "32116629",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32116629/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Ioanas, Horea-Ioan (2020), Frontiers in Neuroinformatics, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Large-scale research integration is contingent on seamless access to data in standardized formats. Standards enable researchers to understand external experiment structures, pool results, and apply homogeneous preprocessing and analysis workflows. Particularly, they facilitate these features without the need for numerous potentially confounding compatibility add-ons. In small animal magnetic resonance imaging, an overwhelming proportion of data is acquired via the ParaVision software of the Bruker Corporation. The original data structure is predominantly transparent, but fundamentally incompatible with modern pipelines. Additionally, it sources metadata from free-field operator input, which diverges strongly between laboratories and researchers. In this article we present an open-source workflow which automatically converts and reposits data from the ParaVision structure into the widely supported and openly documented Brain Imaging Data Structure (BIDS). Complementing this workflow we also present operator guidelines for appropriate ParaVision data input, and a programmatic walk-through detailing how preexisting scans with uninterpretable metadata records can easily be made compliant after the acquisition."
+      }
+    },
+    "javed2026semilaser": {
+      "bibkey": "javed2026semilaser",
+      "doi": "10.3390/app16083788",
+      "doi_url": "https://doi.org/10.3390/app16083788",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://doi.org/10.3390/app16083788",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": null,
+      "pubmed_url": null,
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Javed, Zoona (2026), Applied Sciences, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": false,
+        "source_api": "crossref",
+        "text": "Background: Magnetic resonance spectroscopic imaging (MRSI) offers valuable metabolic information for assessing brain tumor progression and therapeutic response, but its performance in rodent models is often hindered by the low signal-to-noise ratio (SNR) and spatially heterogeneous spectral quality, particularly in peripheral voxels. These issues reduce the number of usable spectra available for quantitative and classifier-based analyses. To address this, we implemented a multi-voxel MRSI-semiLASER sequence\u2014widely recommended in clinical practice\u2014on a 7T Bruker Biospec system running ParaVision 5.1 to improve spectral homogeneity in mouse brain tumor studies. Results: Compared with the vendor CSI-PRESS sequence, MRSI-semiLASER produced more uniform spectra across the grid and achieved up to a 1.2-fold SNR increase in murine glioma, enabling a 20% reduction in slice thickness without compromising spectral quality. Importantly, the sequence produced a substantial gain in the proportion of spectra amenable to analysis, particularly in outer grid voxels that frequently fail with CSI-PRESS. The implemented MRSI-semiLASER sequence and instructions are openly available to the community. Conclusions: MRSI-semiLASER improves spectral homogeneity, increases the proportion of usable spectra, and supports higher spatial detail. These technical improvements may enhance data yield per subject and may facilitate future applications such as more robust pattern recognition workflows and greater data efficiency in longitudinal studies, although such aspects were not evaluated here."
+      }
+    },
+    "koay2011spiral": {
+      "bibkey": "koay2011spiral",
+      "doi": "10.1016/j.jocs.2010.12.003",
+      "doi_url": "https://doi.org/10.1016/j.jocs.2010.12.003",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3079956/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3079956/",
+      "pmcid": "PMC3079956",
+      "pmid": "21516173",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/21516173/",
+      "verbatim_abstract": null
+    },
+    "lam2021cardiaccest": {
+      "bibkey": "lam2021cardiaccest",
+      "doi": "10.1088/1361-6560/ac0e78",
+      "doi_url": "https://doi.org/10.1088/1361-6560/ac0e78",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Animals",
+        "Artifacts",
+        "Image Interpretation, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Mice",
+        "Phantoms, Imaging",
+        "Signal-To-Noise Ratio"
+      ],
+      "oa_url": "https://iopscience.iop.org/article/10.1088/1361-6560/ac0e78/pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12132091/",
+      "pmcid": "PMC12132091",
+      "pmid": "34167100",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34167100/",
+      "verbatim_abstract": null
+    },
+    "layton2017pulseq": {
+      "bibkey": "layton2017pulseq",
+      "doi": "10.1002/mrm.26235",
+      "doi_url": "https://doi.org/10.1002/mrm.26235",
+      "license_conflict": true,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "conflict_omitted",
+      "mesh_terms": [
+        "Equipment Design",
+        "Image Interpretation, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Pilot Projects",
+        "Signal Processing, Computer-Assisted",
+        "Software"
+      ],
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mrm.26235",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "27271292",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/27271292/",
+      "verbatim_abstract": null
+    },
+    "lee2021dwbir": {
+      "bibkey": "lee2021dwbir",
+      "doi": "10.1002/mrm.28751",
+      "doi_url": "https://doi.org/10.1002/mrm.28751",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Artifacts",
+        "Diffusion Magnetic Resonance Imaging",
+        "Echo-Planar Imaging",
+        "Motion",
+        "Rats",
+        "Rats, Sprague-Dawley",
+        "Spinal Cord"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8369385/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8369385/",
+      "pmcid": "PMC8369385",
+      "pmid": "33720450",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33720450/",
+      "verbatim_abstract": null
+    },
+    "lee2024pcasl": {
+      "bibkey": "lee2024pcasl",
+      "doi": "10.1002/nbm.5115",
+      "doi_url": "https://doi.org/10.1002/nbm.5115",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Rats, Sprague-Dawley",
+        "Male",
+        "Magnetic Resonance Angiography",
+        "Perfusion Imaging",
+        "Spin Labels",
+        "Rats",
+        "Cervical Cord",
+        "Spinal Cord"
+      ],
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/nbm.5115",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11078600/",
+      "pmcid": "PMC11078600",
+      "pmid": "38355219",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38355219/",
+      "verbatim_abstract": null
+    },
+    "loubrie2022muscle": {
+      "bibkey": "loubrie2022muscle",
+      "doi": "10.1002/nbm.4620",
+      "doi_url": "https://doi.org/10.1002/nbm.4620",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Age Factors",
+        "Animals",
+        "Electric Stimulation",
+        "Female",
+        "Magnetic Resonance Imaging",
+        "Muscle, Skeletal",
+        "Phantoms, Imaging",
+        "Rats",
+        "Rats, Wistar"
+      ],
+      "oa_url": "https://doi.org/10.1002/nbm.4620",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "34585794",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34585794/",
+      "verbatim_abstract": null
+    },
+    "meyer2021pcasl": {
+      "bibkey": "meyer2021pcasl",
+      "doi": "10.1177/0271678X20982396",
+      "doi_url": "https://doi.org/10.1177/0271678X20982396",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Carotid Arteries",
+        "Disease Models, Animal",
+        "Female",
+        "Magnetic Resonance Angiography",
+        "Male",
+        "Perfusion Imaging",
+        "Rats",
+        "Rats, Sprague-Dawley",
+        "Spin Labels",
+        "Spinal Cord",
+        "Spinal Cord Injuries",
+        "Vertebral Artery"
+      ],
+      "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/0271678X20982396",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8327111/",
+      "pmcid": "PMC8327111",
+      "pmid": "33509036",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33509036/",
+      "verbatim_abstract": null
+    },
+    "michel2021hpmr": {
+      "bibkey": "michel2021hpmr",
+      "doi": "10.1016/j.jmr.2021.106927",
+      "doi_url": "https://doi.org/10.1016/j.jmr.2021.106927",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Carbon Isotopes",
+        "Echo-Planar Imaging",
+        "Image Processing, Computer-Assisted",
+        "Kidney",
+        "Magnetic Resonance Imaging",
+        "Mice",
+        "Phantoms, Imaging",
+        "Pyruvic Acid",
+        "Signal-To-Noise Ratio"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8009829/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8009829/",
+      "pmcid": "PMC8009829",
+      "pmid": "33607386",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33607386/",
+      "verbatim_abstract": null
+    },
+    "mohanta2026cesttools": {
+      "bibkey": "mohanta2026cesttools",
+      "doi": "10.5281/zenodo.23670168",
+      "doi_url": "https://doi.org/10.5281/zenodo.23670168",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://doi.org/10.5281/zenodo.23670167",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": null,
+      "pubmed_url": null,
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Mohanta, Zinia (2026), Zenodo, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": false,
+        "source_api": "openalex",
+        "text": "Software Validation Status Version 0.1.0 has undergone preliminary functional testing using experimental Bruker MRI datasets. Successful testing includes data import and visualization, ROI-based analysis, and preliminary CEST/WASSR processing. The applications are intended for rapid research-oriented data assessment and quality control. Comprehensive quantitative validation across different acquisition protocols, offset configurations, and imaging conditions remains ongoing."
+      }
+    },
+    "montrazi2023dmi": {
+      "bibkey": "montrazi2023dmi",
+      "doi": "10.1038/s41598-023-47301-7",
+      "doi_url": "https://doi.org/10.1038/s41598-023-47301-7",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Mice",
+        "Humans",
+        "Animals",
+        "Deuterium",
+        "Pancreatitis",
+        "Acute Disease",
+        "Disease Models, Animal",
+        "Magnetic Resonance Imaging",
+        "Pancreatic Neoplasms",
+        "Lactic Acid",
+        "Pyruvic Acid"
+      ],
+      "oa_url": "https://www.nature.com/articles/s41598-023-47301-7.pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10652017/",
+      "pmcid": "PMC10652017",
+      "pmid": "37968574",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37968574/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Montrazi, Elton T. (2023), Scientific Reports, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Deuterium metabolic imaging (DMI) is a promising tool for investigating a tumor's biology, and eventually contribute in cancer diagnosis and prognosis. In DMI, [6,6'-2H2]-glucose is taken up and metabolized by different tissues, resulting in the formation of HDO but also in an enhanced formation of [3,3'-2H2]-lactate at the tumor site as a result of the Warburg effect. Recent studies have shown DMI's suitability to highlight pancreatic cancer in murine models by [3,3'-2H2]-lactate formation; an important question is whether DMI can also differentiate between these tumors and pancreatitis. This differentiation is critical, as these two diseases are hard to distinguish today radiologically, but have very different prognoses requiring distinctive treatments. Recent studies have shown the limitations that hyperpolarized MRI faces when trying to distinguish these pancreatic diseases by monitoring the [1-13C1]-pyruvate\u2192[1-13C1]-lactate conversion. In this work, we explore DMI's capability to achieve such differentiation. Initial tests used a multi-echo (ME) SSFP sequence, to identify any metabolic differences between tumor and acute pancreatitis models that had been previously elicited very similar [1-13C1]-pyruvate\u2192[1-13C1]-lactate conversion rates. Although ME-SSFP provides approximately 5 times greater signal-to-noise ratio (SNR) than the standard chemical shift imaging (CSI) experiment used in DMI, no lactate signal was observed in the pancreatitis model. To enhance lactate sensitivity further, we developed a new, weighted-average, CSI-SSFP approach for DMI. Weighted-average CSI-SSFP improved DMI's SNR by another factor of 4 over ME-SSFP-a sensitivity enhancement that sufficed to evidence natural abundance 2H fat in abdominal images, something that had escaped the previous approaches even at ultrahigh (15.2\u00a0T) MRI fields. Despite these efforts to enhance DMI's sensitivity, no lactate signal could be detected in acute pancreatitis models (n\u2009=\u200910; [3,3'-2H2]-lactate limit of detection\u2009<\u2009100\u00a0\u00b5M; 15.2\u00a0T). This leads to the conclusion that pancreatic tumors and acute pancreatitis may be clearly distinguished by DMI, based on their different abilities to generate deuterated lactate."
+      }
+    },
+    "mosso2024dwspecial": {
+      "bibkey": "mosso2024dwspecial",
+      "doi": "10.1002/mrm.29805",
+      "doi_url": "https://doi.org/10.1002/mrm.29805",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "ineligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Rats",
+        "Animals",
+        "Glutamine",
+        "Brain",
+        "Magnetic Resonance Spectroscopy",
+        "Glutamic Acid",
+        "Diffusion Magnetic Resonance Imaging"
+      ],
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mrm.29805",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "37771277",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37771277/",
+      "verbatim_abstract": null
+    },
+    "narvaez2022mmd": {
+      "bibkey": "narvaez2022mmd",
+      "doi": "10.3389/fphy.2021.793966",
+      "doi_url": "https://doi.org/10.3389/fphy.2021.793966",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fphy.2021.793966/pdf",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": null,
+      "pubmed_url": null,
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Narvaez, Omar (2022), Frontiers in Physics, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": false,
+        "source_api": "crossref",
+        "text": "Diverse approaches such as oscillating gradients, tensor-valued encoding, and diffusion-relaxation correlation have been used to study microstructure and heterogeneity in healthy and pathological biological tissues. Recently, acquisition schemes with free gradient waveforms exploring both the frequency-dependent and tensorial aspects of the encoding spectrum b ( \u03c9 ) have enabled estimation of nonparametric distributions of frequency-dependent diffusion tensors. These \u201c D ( \u03c9 )-distributions\u201d allow investigation of restricted diffusion for each distinct component resolved in the diffusion tensor trace, anisotropy, and orientation dimensions. Likewise, multidimensional methods combining longitudinal and transverse relaxation rates, R 1 and R 2, with ( \u03c9 -independent) D -distributions capitalize on the component resolution offered by the diffusion dimensions to investigate subtle differences in relaxation properties of sub-voxel water populations in the living human brain, for instance nerve fiber bundles with different orientations. By measurements on an ex vivo rat brain, we here demonstrate a \u201cmassively multidimensional\u201d diffusion-relaxation correlation protocol joining all the approaches mentioned above. Images acquired as a function of the magnitude, normalized anisotropy, orientation, and frequency content of b ( \u03c9 ), as well as the repetition time and echo time, yield nonparametric D ( \u03c9 )- R 1 - R 2 -distributions via a Monte Carlo data inversion algorithm. The obtained per-voxel distributions are converted to parameter maps commonly associated with conventional lower-dimensional methods as well as unique statistical descriptors reporting on the correlations between restriction, anisotropy, and relaxation."
+      }
+    },
+    "nehrke2009afi": {
+      "bibkey": "nehrke2009afi",
+      "doi": "10.1002/mrm.21592",
+      "doi_url": "https://doi.org/10.1002/mrm.21592",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Brain",
+        "Humans",
+        "Image Enhancement",
+        "Image Interpretation, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Phantoms, Imaging",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity"
+      ],
+      "oa_url": "https://doi.org/10.1002/mrm.21592",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "19097210",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/19097210/",
+      "verbatim_abstract": null
+    },
+    "niedbalski2021jmro": {
+      "bibkey": "niedbalski2021jmro",
+      "doi": "10.1016/j.jmro.2021.100013",
+      "doi_url": "https://doi.org/10.1016/j.jmro.2021.100013",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "ineligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [],
+      "oa_url": "https://doi.org/10.1016/j.jmro.2021.100013",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8372031/",
+      "pmcid": "PMC8372031",
+      "pmid": "34414381",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34414381/",
+      "verbatim_abstract": null
+    },
+    "niedbalski2021ute": {
+      "bibkey": "niedbalski2021ute",
+      "doi": "10.1002/nbm.4302",
+      "doi_url": "https://doi.org/10.1002/nbm.4302",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Female",
+        "Image Processing, Computer-Assisted",
+        "Lung",
+        "Magnetic Resonance Imaging",
+        "Male",
+        "Mice, Inbred C57BL",
+        "Phantoms, Imaging",
+        "Respiration",
+        "Xenon Isotopes"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7702724/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7702724/",
+      "pmcid": "PMC7702724",
+      "pmid": "32285574",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32285574/",
+      "verbatim_abstract": null
+    },
+    "nossa2026mrs4brain": {
+      "bibkey": "nossa2026mrs4brain",
+      "doi": "10.1007/s10334-026-01352-9",
+      "doi_url": "https://doi.org/10.1007/s10334-026-01352-9",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Animals",
+        "Brain",
+        "Protons",
+        "Magnetic Resonance Imaging",
+        "Deuterium",
+        "Humans",
+        "Reproducibility of Results",
+        "Image Processing, Computer-Assisted",
+        "Magnetic Resonance Spectroscopy",
+        "Signal-To-Noise Ratio",
+        "Rats",
+        "Workflow",
+        "Mice"
+      ],
+      "oa_url": "https://doi.org/10.1007/s10334-026-01352-9",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13687300/",
+      "pmcid": "PMC13687300",
+      "pmid": "41949813",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41949813/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Nossa, Gianna (2026), Magnetic Resonance Materials in Physics, Biology and Medicine, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "MR experiments are essential for studying brain metabolism, yet preclinical MRSI remains underdeveloped, with significant limitations in SNR, acquisition speed, and automated data processing. Although recent advances-such as accelerated sequences, denoising strategies, and ultra-high-field systems-have begun to reduce these barriers; preclinical MRSI still lags far behind the human research field in accessibility and routine use. Based on our expertise, we have created this guide that outlines a complete workflow for acquiring and analyzing high-quality fast-proton and deuterium-based MRSI data in rodent brains at ultra-high fields (9.4\u00a0T and 14.1\u00a0T), enabling novice users to perform reliable experiments using optimized MRSI sequences (FID-MRSI, SE-MRSI, and PRESS-MRSI) and standardized processing pipelines, while also highlighting strategies to further improve acquisition speed, coverage, and reproducibility. Overall, this paper provides a strong foundation for future methodological advances that will expand metabolic imaging capabilities and deepen insights into brain metabolism and disease."
+      }
+    },
+    "pallast2019aidamri": {
+      "bibkey": "pallast2019aidamri",
+      "doi": "10.3389/fninf.2019.00042",
+      "doi_url": "https://doi.org/10.3389/fninf.2019.00042",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fninf.2019.00042/pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6559195/",
+      "pmcid": "PMC6559195",
+      "pmid": "31231202",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/31231202/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Pallast, Niklas (2019), Frontiers in Neuroinformatics, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Magnetic resonance imaging (MRI) is a key technology in multimodal animal studies of brain connectivity and disease pathology. In vivo MRI provides non-invasive, whole brain macroscopic images containing structural and functional information, thereby complementing invasive in vivo high-resolution microscopy and ex vivo molecular techniques. Brain mapping, the correlation of corresponding regions between multiple brains in a standard brain atlas system, is widely used in human MRI. For small animal MRI, however, there is no scientific consensus on pre-processing strategies and atlas-based neuroinformatics. Thus, it remains difficult to compare and validate results from different pre-clinical studies which were processed using custom-made code or individual adjustments of clinical MRI software and without a standard brain reference atlas. Here, we describe AIDAmri, a novel Atlas-based Imaging Data Analysis pipeline to process structural and functional mouse brain data including anatomical MRI, fiber tracking using diffusion tensor imaging (DTI) and functional connectivity analysis using resting-state functional MRI (rs-fMRI). The AIDAmri pipeline includes automated pre-processing steps, such as raw data conversion, skull-stripping and bias-field correction as well as image registration with the Allen Mouse Brain Reference Atlas (ARA). Following a modular structure developed in Python scripting language, the pipeline integrates established and newly developed algorithms. Each processing step was optimized for efficient data processing requiring minimal user-input and user programming skills. The raw data is analyzed and results transferred to the ARA coordinate system in order to allow an efficient and highly-accurate region-based analysis. AIDAmri is intended to fill the gap of a missing open-access and cross-platform toolbox for the most relevant mouse brain MRI sequences thereby facilitating data processing in large cohorts and multi-center studies."
+      }
+    },
+    "perlman2022mrfdl": {
+      "bibkey": "perlman2022mrfdl",
+      "doi": "10.1038/s41551-021-00809-7",
+      "doi_url": "https://doi.org/10.1038/s41551-021-00809-7",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "ineligible"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Apoptosis",
+        "Contrast Media",
+        "Deep Learning",
+        "Humans",
+        "Magnetic Resonance Imaging",
+        "Magnetic Resonance Spectroscopy",
+        "Mice",
+        "Oncolytic Virotherapy",
+        "Protons"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9091056/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9091056/",
+      "pmcid": "PMC9091056",
+      "pmid": "34764440",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34764440/",
+      "verbatim_abstract": null
+    },
+    "perlman2023mrfreview": {
+      "bibkey": "perlman2023mrfreview",
+      "doi": "10.1002/nbm.4710",
+      "doi_url": "https://doi.org/10.1002/nbm.4710",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Artificial Intelligence",
+        "Magnetic Resonance Imaging",
+        "Protons",
+        "Image Processing, Computer-Assisted",
+        "Algorithms"
+      ],
+      "oa_url": "https://doi.org/10.1002/nbm.4710",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9808671/",
+      "pmcid": "PMC9808671",
+      "pmid": "35141967",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35141967/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Perlman, Or (2023), NMR in Biomedicine, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Chemical exchange saturation transfer (CEST) MRI has positioned itself as a promising contrast mechanism, capable of providing molecular information at sufficient resolution and amplified sensitivity. However, it has not yet become a routinely employed clinical technique, due to a variety of confounding factors affecting its contrast-weighted image interpretation and the inherently long scan time. CEST MR fingerprinting (MRF) is a novel approach for addressing these challenges, allowing simultaneous quantitation of several proton exchange parameters using rapid acquisition schemes. Recently, a number of deep-learning algorithms have been developed to further boost the performance and speed of CEST and semi-solid macromolecule magnetization transfer (MT) MRF. This review article describes the fundamental theory behind semisolid MT/CEST-MRF and its main applications. It then details supervised and unsupervised learning approaches for MRF image reconstruction and describes artificial intelligence (AI)-based pipelines for protocol optimization. Finally, practical considerations are discussed, and future perspectives are given, accompanied by basic demonstration code and data."
+      }
+    },
+    "ribot2015sgbssfp": {
+      "bibkey": "ribot2015sgbssfp",
+      "doi": "10.1002/jmri.24688",
+      "doi_url": "https://doi.org/10.1002/jmri.24688",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Cell Line, Tumor",
+        "Cell Tracking",
+        "Contrast Media",
+        "Female",
+        "Ferric Compounds",
+        "Image Enhancement",
+        "Image Interpretation, Computer-Assisted",
+        "Imaging, Three-Dimensional",
+        "Liver Neoplasms",
+        "Melanoma",
+        "Mice",
+        "Mice, Inbred C57BL",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity",
+        "Staining and Labeling"
+      ],
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jmri.24688",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "24989944",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24989944/",
+      "verbatim_abstract": null
+    },
+    "schmidt2014multislice": {
+      "bibkey": "schmidt2014multislice",
+      "doi": "10.1002/mrm.24714",
+      "doi_url": "https://doi.org/10.1002/mrm.24714",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Artifacts",
+        "Brain",
+        "Humans",
+        "Image Enhancement",
+        "Image Interpretation, Computer-Assisted",
+        "Information Storage and Retrieval",
+        "Magnetic Resonance Imaging",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity",
+        "Spatio-Temporal Analysis"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5040490/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5040490/",
+      "pmcid": "PMC5040490",
+      "pmid": "23468061",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/23468061/",
+      "verbatim_abstract": null
+    },
+    "sheth2012cestfisp": {
+      "bibkey": "sheth2012cestfisp",
+      "doi": "10.1002/mrm.23038",
+      "doi_url": "https://doi.org/10.1002/mrm.23038",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Artifacts",
+        "Contrast Media",
+        "Coordination Complexes",
+        "Female",
+        "Hydrogen-Ion Concentration",
+        "Image Enhancement",
+        "Image Processing, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Mammary Neoplasms, Experimental",
+        "Mice",
+        "Mice, SCID",
+        "Muscle, Skeletal",
+        "Organometallic Compounds",
+        "Ytterbium"
+      ],
+      "oa_url": "http://europepmc.org/articles/PMC3572795",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572795/",
+      "pmcid": "PMC3572795",
+      "pmid": "22028287",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/22028287/",
+      "verbatim_abstract": null
+    },
+    "solomon2017spendti": {
+      "bibkey": "solomon2017spendti",
+      "doi": "10.1002/mrm.26197",
+      "doi_url": "https://doi.org/10.1002/mrm.26197",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Animals",
+        "Brain",
+        "Breast",
+        "Diffusion Tensor Imaging",
+        "Female",
+        "Image Enhancement",
+        "Image Interpretation, Computer-Assisted",
+        "Mice",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity",
+        "Signal Processing, Computer-Assisted"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5270884/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5270884/",
+      "pmcid": "PMC5270884",
+      "pmid": "26968710",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26968710/",
+      "verbatim_abstract": null
+    },
+    "soustelle2023qmt": {
+      "bibkey": "soustelle2023qmt",
+      "doi": "10.1002/mrm.29678",
+      "doi_url": "https://doi.org/10.1002/mrm.29678",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Reproducibility of Results",
+        "Magnetic Resonance Imaging",
+        "White Matter",
+        "Gray Matter",
+        "Models, Theoretical",
+        "Protons",
+        "Macromolecular Substances",
+        "Brain"
+      ],
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mrm.29678",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "37154400",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37154400/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Soustelle, Lucas (2023), Magnetic Resonance in Medicine, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "PURPOSE: To demonstrate the bias in quantitative MT (qMT) measures introduced by the presence of dipolar order and on-resonance saturation (ONRS) effects using magnetization transfer (MT) spoiled gradient-recalled (SPGR) acquisitions, and propose changes to the acquisition and analysis strategies to remove these biases. METHODS: The proposed framework consists of SPGR sequences prepared with simultaneous dual-offset frequency-saturation pulses to cancel out dipolar order and associated relaxation (T1D ) effects in Z-spectrum acquisitions, and a matched quantitative MT (qMT) mathematical model that includes ONRS effects of readout pulses. Variable flip angle and MT data were fitted jointly to simultaneously estimate qMT parameters (macromolecular proton fraction [MPF], T2,f , T2,b , R, and free pool T1 ). This framework is compared with standard qMT and investigated in terms of reproducibility, and then further developed to follow a joint single-point qMT methodology for combined estimation of MPF and T1 . RESULTS: Bland-Altman analyses demonstrated a systematic underestimation of MPF (-2.5% and -1.3%, on average, in white and gray matter, respectively) and overestimation of T1 (47.1\u2009ms and 38.6\u2009ms, on average, in white and gray matter, respectively) if both ONRS and dipolar order effects are ignored. Reproducibility of the proposed framework is excellent (\u0394MPF\u2009=\u2009-0.03% and \u0394T1 \u2009=\u2009-19.0\u2009ms). The single-point methodology yielded consistent MPF and T1 values with respective maximum relative average bias of -0.15% and\u2009-3.5\u2009ms found in white matter. CONCLUSION: The influence of acquisition strategy and matched mathematical model with regard to ONRS and dipolar order effects in qMT-SPGR frameworks has been investigated. The proposed framework holds promise for improved accuracy with reproducibility."
+      }
+    },
+    "sui2021amide": {
+      "bibkey": "sui2021amide",
+      "doi": "10.1002/mrm.28770",
+      "doi_url": "https://doi.org/10.1002/mrm.28770",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Amides",
+        "Brain",
+        "Gray Matter",
+        "Magnetic Resonance Imaging",
+        "Phantoms, Imaging"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8076068/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8076068/",
+      "pmcid": "PMC8076068",
+      "pmid": "33772859",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33772859/",
+      "verbatim_abstract": null
+    },
+    "szczepankiewicz2026resq": {
+      "bibkey": "szczepankiewicz2026resq",
+      "doi": "10.1002/nbm.70344",
+      "doi_url": "https://doi.org/10.1002/nbm.70344",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Male",
+        "Prostatic Neoplasms",
+        "Humans",
+        "Animals",
+        "Cell Line, Tumor",
+        "Diffusion Magnetic Resonance Imaging",
+        "Mice",
+        "Time Factors",
+        "Anisotropy",
+        "Heterografts"
+      ],
+      "oa_url": "https://doi.org/10.1002/nbm.70344",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13311205/",
+      "pmcid": "PMC13311205",
+      "pmid": "42366513",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42366513/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Szczepankiewicz, Filip (2026), NMR in Biomedicine, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Tensor-valued diffusion encoding employs gradient waveforms that enable unique sensitivity to microstructural features of tissue, but the interpretation of signal and parameters may be confounded by diffusion-time dependence. We introduce a framework for restriction-weighted q-space trajectory imaging (ResQ) that incorporates diffusion-time effects via the restriction-weighting tensor, and we evaluate it in a longitudinal study of prostate cancer xenografts treated by external radiotherapy. We proposed a novel gradient waveform design for tensor-valued encoding with controlled restriction weighting and applied a set of four waveforms at a 9.4\u2009T preclinical MRI system. Mice were inoculated with human prostate cancer cells (LNCaP) and assigned to groups that were untreated controls or treated by external beam irradiation. ResQ produced parameters that describe the diffusion process in terms of the mean diffusivity (D), isotropic diffusional variance (VDi), and microscopic diffusion anisotropy (VDa) as well as their diffusion-time dependence (\u0394D, \u0394VDi, \u0394VDa). Analyses were performed to characterize parameters longitudinally and across groups. To highlight the consequences of ignoring restriction effects, we compared ResQ to analogous parameters estimated by q-space trajectory imaging (QTI). ResQ revealed clear diffusion-time dependence across all tumors, with significant longitudinal differences between treated and untreated groups, most prominent in D, \u0394D, and VDi. The ResQ signal representation captured the signal dynamics, whereas QTI did not. Neglecting diffusion-time dependence in QTI led to substantial parameter bias, most notably a pronounced overestimation of microscopic diffusion anisotropy. Diffusion-time effects are non-negligible in prostate cancer and must be considered when using tensor-valued diffusion encoding. The ResQ framework enables controlled restriction weighting and improved interpretability of diffusion MRI parameters compared with approaches that ignore the effects of restriction. This provides a more principled approach for tensor-valued diffusion encoding and may enable novel imaging biomarkers that disentangle diffusivity, isotropic diffusional variance, microscopic anisotropy, and their diffusion-time dependence."
+      }
+    },
+    "topgaard2017mddmri": {
+      "bibkey": "topgaard2017mddmri",
+      "doi": "10.1016/j.jmr.2016.12.007",
+      "doi_url": "https://doi.org/10.1016/j.jmr.2016.12.007",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "ineligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Animals",
+        "Brain",
+        "Diffusion Magnetic Resonance Imaging",
+        "Humans",
+        "Imaging, Three-Dimensional",
+        "Magnetic Resonance Spectroscopy"
+      ],
+      "oa_url": "https://www.sciencedirect.com/science/article/pii/S1090780716302701/pdf",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "28040623",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/28040623/",
+      "verbatim_abstract": null
+    },
+    "trotier2019mp2rage": {
+      "bibkey": "trotier2019mp2rage",
+      "doi": "10.1002/mrm.27438",
+      "doi_url": "https://doi.org/10.1002/mrm.27438",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Animals",
+        "Brain",
+        "Brain Neoplasms",
+        "Breast Neoplasms",
+        "Cell Line, Tumor",
+        "Data Compression",
+        "Female",
+        "Gadolinium",
+        "Humans",
+        "Image Enhancement",
+        "Image Interpretation, Computer-Assisted",
+        "Image Processing, Computer-Assisted",
+        "Imaging, Three-Dimensional",
+        "Magnetic Resonance Imaging",
+        "Magnetic Resonance Spectroscopy",
+        "Mice",
+        "Mice, Nude",
+        "Neoplasm Metastasis",
+        "Neoplasm Transplantation",
+        "Phantoms, Imaging",
+        "Poisson Distribution",
+        "Prospective Studies",
+        "Reproducibility of Results"
+      ],
+      "oa_url": "https://doi.org/10.1002/mrm.27438",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "30198115",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/30198115/",
+      "verbatim_abstract": null
+    },
+    "trotier2022csmp2rage": {
+      "bibkey": "trotier2022csmp2rage",
+      "doi": "10.1097/RLI.0000000000000849",
+      "doi_url": "https://doi.org/10.1097/RLI.0000000000000849",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "ineligible",
+        "pmc_permissions": "proprietary_notice"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Brain",
+        "Gray Matter",
+        "Humans",
+        "Magnetic Resonance Imaging",
+        "Neuroimaging"
+      ],
+      "oa_url": "https://doi.org/10.1097/rli.0000000000000849",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9390231/",
+      "pmcid": "PMC9390231",
+      "pmid": "35030106",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35030106/",
+      "verbatim_abstract": null
+    },
+    "trotier2024subspace": {
+      "bibkey": "trotier2024subspace",
+      "doi": "10.1002/mrm.30146",
+      "doi_url": "https://doi.org/10.1002/mrm.30146",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Mice",
+        "Brain",
+        "Imaging, Three-Dimensional",
+        "Phantoms, Imaging",
+        "Algorithms",
+        "Brain Neoplasms",
+        "Magnetic Resonance Imaging",
+        "Reproducibility of Results",
+        "Image Processing, Computer-Assisted"
+      ],
+      "oa_url": "https://doi.org/10.1002/mrm.30146",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "38725149",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38725149/",
+      "verbatim_abstract": null
+    },
+    "varma2015ihmt": {
+      "bibkey": "varma2015ihmt",
+      "doi": "10.1002/mrm.25174",
+      "doi_url": "https://doi.org/10.1002/mrm.25174",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Adult",
+        "Biomarkers",
+        "Brain",
+        "Female",
+        "Humans",
+        "Image Interpretation, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Male",
+        "Myelin Sheath",
+        "Nerve Fibers, Myelinated",
+        "Proton Magnetic Resonance Spectroscopy",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4378005/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4378005/",
+      "pmcid": "PMC4378005",
+      "pmid": "24604578",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24604578/",
+      "verbatim_abstract": null
+    },
+    "vladimirov2025molecularmrf": {
+      "bibkey": "vladimirov2025molecularmrf",
+      "doi": "10.1038/s41596-025-01152-w",
+      "doi_url": "https://doi.org/10.1038/s41596-025-01152-w",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "ineligible"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Magnetic Resonance Imaging",
+        "Humans",
+        "Molecular Imaging",
+        "Deep Learning",
+        "Animals",
+        "Image Processing, Computer-Assisted",
+        "Brain",
+        "Hydrogen-Ion Concentration"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265842/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12265842/",
+      "pmcid": "PMC12265842",
+      "pmid": "40169753",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40169753/",
+      "verbatim_abstract": null
+    },
+    "weigandwhittier2025cardiaccest": {
+      "bibkey": "weigandwhittier2025cardiaccest",
+      "doi": "10.1002/mrm.30382",
+      "doi_url": "https://doi.org/10.1002/mrm.30382",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Mice",
+        "Magnetic Resonance Imaging",
+        "Heart",
+        "Electrocardiography",
+        "Image Processing, Computer-Assisted",
+        "Algorithms",
+        "Respiratory-Gated Imaging Techniques",
+        "Mice, Inbred C57BL",
+        "Phantoms, Imaging"
+      ],
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mrm.30382",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11785487/",
+      "pmcid": "PMC11785487",
+      "pmid": "39607872",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39607872/",
+      "verbatim_abstract": null
+    },
+    "weigandwhittier2026precat": {
+      "bibkey": "weigandwhittier2026precat",
+      "doi": "10.48550/arXiv.2605.00511",
+      "doi_url": "https://doi.org/10.48550/arXiv.2605.00511",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13142558/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13142558/",
+      "pmcid": "PMC13142558",
+      "pmid": "42094269",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42094269/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Weigand-Whittier, Jonah (2026), licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "PURPOSE: As interest in CEST-MRI grows, particularly in the preclinical setting, the necessity for standardized and easy-to-use acquisition and data analysis pipelines has become apparent. While vendors have increasingly introduced support for CEST acquisitions on both clinical and preclinical hardware, image post-processing and analysis pipelines remain siloed based on privately developed code. We aim to develop an easy-to-use, open-source graphical user interface toolbox for pre-clinical CEST-MRI data analysis (Preclinical CEST-MRI Analysis Tool; Pre-CAT), supporting multiple acquisition types, organ systems, and CEST contrast mechanisms. METHODS: Pre-CAT was developed in Python and utilizes the Numpy, Scipy, and Matplotlib libraries for data analysis and plotting. Inbuilt data processing steps include image loading, reconstruction, post-processing, and segmentation. Pre-CAT also supports data analysis for QUESP, CEST-MRF, and field mapping experiments using consensus protocols and methods. Pre-CAT's web interface and GUI were developed using Streamlit, an open-source Python framework. Pre-CAT is hosted and accessible online and can be downloaded for local installation to complete the data analysis pipeline in roughly one minute using modern hardware. RESULTS: Pre-CAT analysis pipelines for Z-spectroscopy, CEST-MRF, and quantitative CEST (QUESP/QUEST) are demonstrated. CONCLUSION: With the introduction of Pre-CAT, we aim to standardize the preclinical CEST-MRI data analysis pipeline, fostering collaboration across research sites and reducing methodological redundancy. Pre-CAT is open-source and relatively modular, encouraging the addition of new methods and protocols."
+      }
+    },
+    "weigel2012diffusion": {
+      "bibkey": "weigel2012diffusion",
+      "doi": "10.1002/mrm.23105",
+      "doi_url": "https://doi.org/10.1002/mrm.23105",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Brain",
+        "Evoked Potentials",
+        "Humans",
+        "Image Enhancement",
+        "Image Interpretation, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Phantoms, Imaging",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity",
+        "Spin Labels"
+      ],
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/3278556",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3278556/",
+      "pmcid": "PMC3278556",
+      "pmid": "21826730",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/21826730/",
+      "verbatim_abstract": null
+    },
+    "witzel2008sirs": {
+      "bibkey": "witzel2008sirs",
+      "doi": "10.1016/j.neuroimage.2008.05.010",
+      "doi_url": "https://doi.org/10.1016/j.neuroimage.2008.05.010",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Brain",
+        "Brain Mapping",
+        "Evoked Potentials",
+        "Feasibility Studies",
+        "Humans",
+        "Image Enhancement",
+        "Image Interpretation, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Neurons",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity"
+      ],
+      "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2579748/",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2579748/",
+      "pmcid": "PMC2579748",
+      "pmid": "18684643",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/18684643/",
+      "verbatim_abstract": null
+    },
+    "xu2016spil": {
+      "bibkey": "xu2016spil",
+      "doi": "10.1002/mrm.25641",
+      "doi_url": "https://doi.org/10.1002/mrm.25641",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Animals",
+        "Blood Flow Velocity",
+        "Brain",
+        "Brain Ischemia",
+        "Cerebrovascular Circulation",
+        "Female",
+        "Image Enhancement",
+        "Image Interpretation, Computer-Assisted",
+        "Magnetic Resonance Angiography",
+        "Mice",
+        "Mice, Inbred BALB C",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity",
+        "Signal Processing, Computer-Assisted",
+        "Spin Labels"
+      ],
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mrm.25641",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4558394/",
+      "pmcid": "PMC4558394",
+      "pmid": "25732958",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/25732958/",
+      "verbatim_abstract": null
+    },
+    "xu2017onvdmp": {
+      "bibkey": "xu2017onvdmp",
+      "doi": "10.1002/mrm.26165",
+      "doi_url": "https://doi.org/10.1002/mrm.26165",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Female",
+        "Glucose",
+        "Gray Matter",
+        "Hair Preparations",
+        "Image Processing, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Mice",
+        "Mice, Inbred BALB C",
+        "Phantoms, Imaging",
+        "Protons",
+        "Signal Processing, Computer-Assisted",
+        "White Matter"
+      ],
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/5191984",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5191984/",
+      "pmcid": "PMC5191984",
+      "pmid": "26900759",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/26900759/",
+      "verbatim_abstract": null
+    },
+    "yarnykh2007afi": {
+      "bibkey": "yarnykh2007afi",
+      "doi": "10.1002/mrm.21120",
+      "doi_url": "https://doi.org/10.1002/mrm.21120",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Adult",
+        "Algorithms",
+        "Humans",
+        "Imaging, Three-Dimensional",
+        "Magnetic Resonance Imaging",
+        "Male",
+        "Phantoms, Imaging",
+        "Signal Processing, Computer-Assisted",
+        "Whole Body Imaging"
+      ],
+      "oa_url": "https://doi.org/10.1002/mrm.21120",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "17191242",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/17191242/",
+      "verbatim_abstract": null
+    },
+    "yarnykh2012mpf": {
+      "bibkey": "yarnykh2012mpf",
+      "doi": "10.1002/mrm.23224",
+      "doi_url": "https://doi.org/10.1002/mrm.23224",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Adult",
+        "Algorithms",
+        "Computer Simulation",
+        "Female",
+        "Humans",
+        "Image Enhancement",
+        "Image Interpretation, Computer-Assisted",
+        "Macromolecular Substances",
+        "Magnetic Resonance Imaging",
+        "Magnetic Resonance Spectroscopy",
+        "Middle Aged",
+        "Models, Biological",
+        "Models, Statistical",
+        "Multiple Sclerosis",
+        "Protons",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity"
+      ],
+      "oa_url": "http://europepmc.org/articles/PMC3311766",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3311766/",
+      "pmcid": "PMC3311766",
+      "pmid": "22190042",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/22190042/",
+      "verbatim_abstract": null
+    },
+    "yon2020dtdspen": {
+      "bibkey": "yon2020dtdspen",
+      "doi": "10.1002/nbm.4355",
+      "doi_url": "https://doi.org/10.1002/nbm.4355",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Algorithms",
+        "Animals",
+        "Brain",
+        "Diffusion Magnetic Resonance Imaging",
+        "Female",
+        "Image Processing, Computer-Assisted",
+        "Magnetic Fields",
+        "Mice, Inbred C57BL"
+      ],
+      "oa_url": "https://doi.org/10.1002/nbm.4355",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7583469/",
+      "pmcid": "PMC7583469",
+      "pmid": "32812669",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32812669/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Yon, Maxime (2020), NMR in Biomedicine, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Diffusion tensor distribution (DTD) imaging builds on principles from diffusion, solid-state and low-field NMR spectroscopies, to quantify the contents of heterogeneous voxels as nonparametric distributions, with tensor \"size\", \"shape\" and orientation having direct relations to corresponding microstructural properties of biological tissues. The approach requires the acquisition of multiple images as a function of the magnitude, shape and direction of the diffusion-encoding gradients, leading to long acquisition times unless fast image read-out techniques like EPI are employed. While in previous in vivo human brain studies performed at 3 T this proved a viable option, porting these measurements to very high magnetic fields and/or to heterogeneous organs induces B0 - and B1 -inhomogeneity artifacts that challenge the limits of EPI. To overcome such challenges, we demonstrate here that high spatial resolution DTD of mouse brain can be carried out at 15.2 T with a surface-cryoprobe, by relying on SPatiotemporal ENcoding (SPEN) imaging sequences. These new acquisition and data-processing protocols are demonstrated with measurements on in vivo mouse brain, and validated with synthetic phantoms designed to mimic the diffusion properties of white matter, gray matter and cerebrospinal fluid. While still in need of full extensions to 3D mappings and of scanning additional animals to extract more general physiological conclusions, this work represents another step towards the model-free, noninvasive in vivo characterization of tissue microstructure and heterogeneity in animal models, at \u22480.1 mm resolutions."
+      }
+    },
+    "yu2014linescan": {
+      "bibkey": "yu2014linescan",
+      "doi": "10.1038/nmeth.2730",
+      "doi_url": "https://doi.org/10.1038/nmeth.2730",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Animals",
+        "Brain Mapping",
+        "Cerebral Cortex",
+        "Image Processing, Computer-Assisted",
+        "Magnetic Resonance Imaging",
+        "Male",
+        "Manganese",
+        "Motor Cortex",
+        "Neuronal Plasticity",
+        "Neurons",
+        "Optics and Photonics",
+        "Rats",
+        "Rats, Sprague-Dawley",
+        "Time Factors"
+      ],
+      "oa_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/4276040",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4276040/",
+      "pmcid": "PMC4276040",
+      "pmid": "24240320",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24240320/",
+      "verbatim_abstract": null
+    },
+    "zeng2016n15cest": {
+      "bibkey": "zeng2016n15cest",
+      "doi": "10.1021/jacs.6b06421",
+      "doi_url": "https://doi.org/10.1021/jacs.6b06421",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "unknown",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Magnetic Resonance Imaging",
+        "Nitrogen Isotopes",
+        "Protons",
+        "Water"
+      ],
+      "oa_url": "https://doi.org/10.1021/jacs.6b06421",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "27548755",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/27548755/",
+      "verbatim_abstract": null
+    },
+    "zhou2020glycogen": {
+      "bibkey": "zhou2020glycogen",
+      "doi": "10.1073/pnas.1909921117",
+      "doi_url": "https://doi.org/10.1073/pnas.1909921117",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "ineligible"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Fasting",
+        "Glycogen",
+        "Liver",
+        "Magnetic Resonance Imaging",
+        "Mice",
+        "Protons",
+        "Water"
+      ],
+      "oa_url": "https://www.pnas.org/content/pnas/117/6/3144.full.pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7022182/",
+      "pmcid": "PMC7022182",
+      "pmid": "32001509",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32001509/",
+      "verbatim_abstract": null
+    }
+  },
   "schema_version": 1
 }

@@ -14,6 +14,7 @@ import datetime
 import json
 import os
 import re
+import sys
 import time
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -23,9 +24,15 @@ from urllib.parse import quote, urlparse
 import httpx
 import yaml
 
-from scripts.refresh_publications import parse_bibtex_entries
+if __package__ in (None, ""):
+    _repo_root = str(Path(__file__).resolve().parent.parent)
+    if _repo_root not in sys.path:
+        sys.path.insert(0, _repo_root)
+
+from scripts.refresh_publications import parse_bibtex_entries  # noqa: E402
 
 GITHUB_REPO_RE = re.compile(r"^https?://github\.com/([^/]+)/([^/?#]+?)(?:\.git)?/?$", re.I)
+GITHUB_USER_RE = re.compile(r"^https?://github\.com/([^/?#]+)/?$", re.I)
 
 
 @dataclass(frozen=True)
@@ -116,6 +123,8 @@ class HttpLinkCheckClient:
 
     def __init__(self, timeout: float = 15.0, github_token: str | None = None) -> None:
         self._github_token = github_token or os.environ.get("GITHUB_TOKEN")
+        self._http_cache: dict[str, HttpCheckResult] = {}
+        self._github_cache: dict[tuple[str, str], GitHubRepoResult] = {}
         self._client = httpx.Client(
             timeout=timeout,
             follow_redirects=True,
@@ -130,6 +139,9 @@ class HttpLinkCheckClient:
         self._client.close()
 
     def check_github_repo(self, owner: str, repo: str) -> GitHubRepoResult:
+        cache_key = (owner.lower(), repo.lower())
+        if cache_key in self._github_cache:
+            return self._github_cache[cache_key]
         headers: dict[str, str] = {"Accept": "application/vnd.github+json"}
         if self._github_token:
             headers["Authorization"] = f"Bearer {self._github_token}"
@@ -138,13 +150,17 @@ class HttpLinkCheckClient:
             resp = self._client.get(url, headers=headers)
             if resp.status_code == 200:
                 payload = resp.json()
-                return GitHubRepoResult(
+                result = GitHubRepoResult(
                     status_code=200,
                     full_name=payload.get("full_name"),
                     archived=bool(payload.get("archived", False)),
                     pushed_at=payload.get("pushed_at"),
                 )
-            return GitHubRepoResult(status_code=resp.status_code)
+                self._github_cache[cache_key] = result
+                return result
+            result = GitHubRepoResult(status_code=resp.status_code)
+            self._github_cache[cache_key] = result
+            return result
         except httpx.HTTPError as exc:
             return GitHubRepoResult(status_code=0, error=str(exc))
 
@@ -164,6 +180,24 @@ class HttpLinkCheckClient:
             return DoiCheckResult(ok=False, error=str(exc))
 
     def check_http(self, url: str) -> HttpCheckResult:
+        if url in self._http_cache:
+            return self._http_cache[url]
+        gh_user = GITHUB_USER_RE.match(url.strip())
+        if gh_user:
+            owner = gh_user.group(1)
+            headers: dict[str, str] = {"Accept": "application/vnd.github+json"}
+            if self._github_token:
+                headers["Authorization"] = f"Bearer {self._github_token}"
+            try:
+                resp = self._client.get(
+                    f"https://api.github.com/users/{quote(owner)}", headers=headers
+                )
+                result = HttpCheckResult(status_code=resp.status_code, final_url=url)
+                self._http_cache[url] = result
+                return result
+            except httpx.HTTPError as exc:
+                return HttpCheckResult(status_code=None, error=str(exc))
+
         last_exc: Exception | None = None
         for attempt in range(2):
             try:
@@ -171,7 +205,9 @@ class HttpLinkCheckClient:
                 if resp.status_code in (403, 405, 501):
                     resp = self._client.get(url)
                 if resp.status_code < 500 or attempt == 1:
-                    return HttpCheckResult(status_code=resp.status_code, final_url=str(resp.url))
+                    result = HttpCheckResult(status_code=resp.status_code, final_url=str(resp.url))
+                    self._http_cache[url] = result
+                    return result
             except httpx.HTTPError as exc:
                 last_exc = exc
             time.sleep(0.5)
@@ -306,6 +342,16 @@ def _check_single_url(
                 source,
                 url,
                 f"Unexpected HTTP {http_res.status_code}",
+            )
+        )
+    elif http_res.status_code >= 500:
+        findings.append(
+            LinkFinding(
+                "warning",
+                "http_transient_5xx",
+                source,
+                url,
+                f"HTTP {http_res.status_code} (transient/server response)",
             )
         )
     elif http_res.status_code >= 400:

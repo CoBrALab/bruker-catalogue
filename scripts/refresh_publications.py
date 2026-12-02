@@ -259,14 +259,14 @@ def _reconstruct_openalex_abstract(inv_index: dict[str, list[int]] | None) -> st
 class HttpScholarlyClient:
     """Live HTTP client for Crossref, OpenAlex, and PubMed/PMC E-utilities."""
 
-    def __init__(self, timeout: float = 20.0, delay_seconds: float = 0.2) -> None:
+    def __init__(self, timeout: float = 20.0, delay_seconds: float = 0.36) -> None:
         self._delay = delay_seconds
         self._client = httpx.Client(
             timeout=timeout,
             follow_redirects=True,
             headers={
                 "User-Agent": (
-                    "BrukerCatalogueMetadataBot/1.0 (https://github.com/CoBrALab/bruker-catalogue)"
+                    "BrukerCatalogueMetadata/1.0 (https://github.com/CoBrALab/bruker-catalogue)"
                 )
             },
         )
@@ -274,26 +274,37 @@ class HttpScholarlyClient:
     def close(self) -> None:
         self._client.close()
 
-    def _get_json(self, url: str) -> dict[str, Any] | None:
-        time.sleep(self._delay)
-        try:
-            resp = self._client.get(url)
-            if resp.status_code != 200:
+    def _request_with_retry(self, url: str) -> httpx.Response | None:
+        for attempt in range(2):
+            time.sleep(self._delay)
+            try:
+                resp = self._client.get(url)
+            except httpx.HTTPError:
+                if attempt == 0:
+                    time.sleep(1.0)
+                    continue
                 return None
+            if resp.status_code == 200:
+                return resp
+            if resp.status_code in (429, 500, 502, 503, 504) and attempt == 0:
+                time.sleep(1.2)
+                continue
+            return None
+        return None
+
+    def _get_json(self, url: str) -> dict[str, Any] | None:
+        resp = self._request_with_retry(url)
+        if resp is None:
+            return None
+        try:
             data = resp.json()
             return data if isinstance(data, dict) else None
-        except (httpx.HTTPError, json.JSONDecodeError):
+        except json.JSONDecodeError:
             return None
 
     def _get_text(self, url: str) -> str | None:
-        time.sleep(self._delay)
-        try:
-            resp = self._client.get(url)
-            if resp.status_code != 200:
-                return None
-            return resp.text
-        except httpx.HTTPError:
-            return None
+        resp = self._request_with_retry(url)
+        return resp.text if resp is not None else None
 
     def fetch_crossref(self, doi: str) -> CrossrefRecord | None:
         data = self._get_json(f"https://api.crossref.org/works/{quote(doi, safe='')}")
@@ -342,7 +353,7 @@ class HttpScholarlyClient:
         if not resolved_pmid and doi:
             esearch = self._get_json(
                 "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi"
-                f"?db=pubmed&retmode=json&term={quote(doi, safe='')}[DOI]"
+                f"?db=pubmed&retmode=json&tool=bruker-catalogue&term={quote(doi, safe='')}[DOI]"
             )
             if esearch:
                 idlist = (esearch.get("esearchresult") or {}).get("idlist") or []
@@ -353,7 +364,7 @@ class HttpScholarlyClient:
 
         xml_text = self._get_text(
             "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
-            f"?db=pubmed&retmode=xml&id={quote(resolved_pmid, safe='')}"
+            f"?db=pubmed&retmode=xml&tool=bruker-catalogue&id={quote(resolved_pmid, safe='')}"
         )
         if not xml_text:
             return None
@@ -389,7 +400,7 @@ class HttpScholarlyClient:
         if pmcid:
             pmc_xml = self._get_text(
                 "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi"
-                f"?db=pmc&retmode=xml&id={quote(pmcid, safe='')}"
+                f"?db=pmc&retmode=xml&tool=bruker-catalogue&id={quote(pmcid, safe='')}"
             )
             if pmc_xml:
                 try:
