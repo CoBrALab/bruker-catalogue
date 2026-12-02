@@ -1,0 +1,75 @@
+id: crmsb-pulseq-sequence-suite
+title: Bruker Pulseq Sequence Library, Unit-Test Suite & RF Shapes
+short_name: Bruker_pulseq_sequence
+categories:
+- framework_template
+- protocol
+summary: CRMSB PyPulseq development and unit-test suite covering GRE, SE, RARE, MP2RAGE,
+  UTE, 2D spiral, and RARE-MRE generators, interpreter compatibility tests, and a
+  24-file Bruker RF shape library.
+research_group_ids:
+- crmsb-bordeaux
+- pulseq-preclinical
+modalities:
+- general_multi_modality
+- t1_t2_relaxometry
+- ute_zte_short_t2
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+nuclei:
+- 1H
+readouts:
+- pulseq_arbitrary
+- flash_gre
+- rare_tse
+- ute_radial
+- spiral
+tags:
+- pulseq
+- rf_shape_library
+- python
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+- generation: pv360
+  status: partial
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+- generation: hardware_independent
+  status: tested
+field_strength:
+  status: universal
+  hardware_notes: Example scripts target typical BioSpec gradients (300 mT/m, 2000
+    T/m/s, 10 us raster) and enforce Bruker 100 ns dwell-time multiples.
+access:
+  mode: open_download
+  instructions: Clone the public GitHub repository Pierrickkk/Bruker_pulseq_sequence.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+strengths:
+- Includes unit tests for gradient polarity, adiabatic RF pulses, multiple ADCs, delay
+  lists, and nested loops.
+- Ships 24 drop-in Bruker RF pulse shapes (BIBP, Gauss, Hermite, Mao, Sech, Sinc)
+  usable in any ParaVision method.
+distributions:
+- role: source_repo
+  url: https://github.com/Pierrickkk/Bruker_pulseq_sequence
+  reachability: public
+contact_ids:
+- aurelien-trotier
+family_id: pulseq-bruker
+relations:
+- target_id: mcw-bruker-pulseq
+  type: validates
+citations:
+- bibkey: layton2017pulseq
+  role: background_methodology
+last_verified: '2026-12-02'

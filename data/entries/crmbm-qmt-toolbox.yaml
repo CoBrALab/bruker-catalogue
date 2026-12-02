@@ -1,0 +1,51 @@
+id: crmbm-qmt-toolbox
+title: CRMBM qMT (Joint Single-Point qMT, VFA-T1 & MTsat CLI)
+short_name: lsoustelle/qMT
+categories:
+- software
+summary: Python and C++ CLI toolbox for voxel-wise joint single-point quantitative
+  MT (T1,f and MPF), VFA-T1, and MTsat mapping with optional B1 map registration.
+research_group_ids:
+- crmbm-marseille
+modalities:
+- magnetization_transfer
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+tags:
+- analysis
+- python
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone the public GitHub repository lsoustelle/qMT.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/lsoustelle/qMT
+  reachability: public
+contact_ids:
+- lucas-soustelle
+relations:
+- target_id: crmbm-mt-spgr
+  type: processes
+- target_id: crmbm-afi-b1
+  type: processes
+citations:
+- bibkey: soustelle2023qmt
+  role: primary_method
+last_verified: '2026-12-02'

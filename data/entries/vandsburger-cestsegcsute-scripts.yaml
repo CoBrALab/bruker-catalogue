@@ -1,0 +1,57 @@
+id: vandsburger-cestsegcsute-scripts
+title: cestsegCSUTE Cardiac CEST Processing Scripts
+short_name: cestsegCSUTE_scripts
+categories:
+- software
+summary: Python reconstruction and analysis scripts companion to the Vandsburger Lab
+  ungated cardiac CEST radial FLASH pulse sequence.
+research_group_ids:
+- uc-berkeley-vandsburger
+modalities:
+- cest
+- ssfp_cardiac_motion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+- ute_radial
+species_anatomy:
+- heart_cardiac
+- liver_abdomen
+tags:
+- reconstruction
+- analysis
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+  versions:
+  - 6.0.1
+field_strength:
+  status: inferred
+  values_tesla:
+  - 7.0
+access:
+  mode: open_download
+  instructions: Clone jweigandwhittier/cestsegCSUTE_scripts from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/jweigandwhittier/cestsegCSUTE_scripts
+  reachability: public
+contact_ids:
+- moriel-vandsburger
+relations:
+- target_id: vandsburger-cardiac-cest
+  type: processes
+citations:
+- bibkey: weigandwhittier2025cardiaccest
+  role: companion_software
+last_verified: '2026-12-02'

@@ -1,0 +1,66 @@
+id: crmbm-afi-b1
+title: CRMBM AFI (Actual Flip Angle B1+ Mapping)
+short_name: AFI
+categories:
+- pulse_sequence
+summary: Dual-TR Actual Flip Angle Imaging (AFI) sequence generating relative 3D transmit
+  B1+ field maps to support quantitative VFA-T1 and single-point qMT workflows on
+  PV6.0.1 and PV7.
+research_group_ids:
+- crmbm-marseille
+included_methods:
+- AFI
+modalities:
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+species_anatomy:
+- whole_body_preclinical
+- phantom_calibration
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+- generation: pv7
+  status: tested
+  versions:
+  - 7.0.0
+field_strength:
+  status: unspecified
+access:
+  mode: request_access
+  instructions: Submit the academic EULA request form on the CRMBM Marseille AFI resource
+    page.
+  request_channels:
+  - web_form
+  - transfer_office
+  delivery_method: email_archive
+  requires_eula: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: eula_required
+  acknowledgement_text: This product has been developed with the contribution of the
+    Central Nervous System research team of the CRMBM UMR 7339.
+distributions:
+- role: documentation
+  url: https://crmbm.univ-amu.fr/resources/b1-mapping-actual-flip-angle-bruker/
+  reachability: public
+contact_ids:
+- lucas-soustelle
+- amu-drv-valorisation
+family_id: crmbm-sequences
+relations:
+- target_id: crmbm-mt-spgr
+  type: calibrates_for
+  notes: Supplies B1+ maps for VFA-T1 and single-point qMT fitting.
+citations:
+- bibkey: yarnykh2007afi
+  role: background_methodology
+- bibkey: nehrke2009afi
+  role: background_methodology
+last_verified: '2026-12-02'

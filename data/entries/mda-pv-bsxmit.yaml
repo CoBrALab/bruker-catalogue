@@ -1,0 +1,67 @@
+id: mda-pv-bsxmit
+title: bsSinglePulse (Bloch-Siegert Transmit-Gain B1 Calibration for 13C/129Xe)
+short_name: PV-BSXmit
+categories:
+- pulse_sequence
+- software
+summary: ParaVision 6.0.1 Bloch-Siegert shift source method, Fermi pulse shape, and
+  automated MATLAB transmit-gain calibration macro for non-proton nuclei (13C, hyperpolarized
+  129Xe) with minimal thermal signal.
+research_group_ids:
+- mda-mrsl
+included_methods:
+- bsSinglePulse
+modalities:
+- b0_b1_calibration
+- metabolic_dmi_hp
+platforms:
+- bruker_paravision
+nuclei:
+- 13C
+- 129Xe
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- phantom_calibration
+- whole_body_preclinical
+tags:
+- rf_shape_library
+- analysis
+- matlab
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  os_target: CentOS 5.11
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+access:
+  mode: open_download
+  instructions: Clone mda-mrsl/PV-BSXmit from GitHub and import bsSinglePulse_6.0.1.PvUserSrcMethod
+    in ParaVision 6.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+  notes: Public repository without a LICENSE file (distinct from sibling mda-mrsl/PV6-HPMR
+    which carries MIT).
+install_notes: Import bsSinglePulse_6.0.1.PvUserSrcMethod via File -> Import -> Source
+  Method, copy FERMI_BlochSiegert.exc to exp/lists/wave, and compile the MATLAB calibration
+  macro.
+distributions:
+- role: source_repo
+  url: https://github.com/mda-mrsl/PV-BSXmit
+  reachability: public
+contact_ids:
+- james-bankson
+relations:
+- target_id: mda-pv6-hpmr
+  type: calibrates_for
+  notes: Automates transmit-gain calibration for 13C/129Xe hpMR acquisitions.
+last_verified: '2026-12-02'

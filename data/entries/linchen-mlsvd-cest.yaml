@@ -1,0 +1,47 @@
+id: linchen-mlsvd-cest
+title: MLSVD-CEST (Multilinear SVD Denoising for CEST MRI)
+short_name: MLSVD-CEST
+categories:
+- software
+summary: MATLAB multilinear singular-value decomposition denoising pipeline for high-sensitivity
+  spatiotemporal CEST mapping on Bruker datasets.
+research_group_ids:
+- xiamen-lin-chen
+- jhu-xu
+modalities:
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+tags:
+- analysis
+- denoising
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+access:
+  mode: open_download
+  instructions: Clone the public GitHub repository LinChenMRI/MLSVD-CEST.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/LinChenMRI/MLSVD-CEST
+  reachability: public
+relations:
+- target_id: jhu-cest-rare
+  type: processes
+citations:
+- bibkey: chen2020highsensitivity
+  role: primary_method
+last_verified: '2026-12-02'

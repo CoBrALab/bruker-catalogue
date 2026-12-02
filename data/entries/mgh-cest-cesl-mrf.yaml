@@ -1,0 +1,82 @@
+id: mgh-cest-cesl-mrf
+title: CEST / CESL Magnetic Resonance Fingerprinting Sequences (PV6 & PV360.3.5)
+short_name: BrukerCESTmethod_MRF
+categories:
+- pulse_sequence
+- protocol
+summary: Public ParaVision 6.0.1 (EPI and RARE) and PV360.3.5 (EPI with CEST and CESL
+  spin-lock) fingerprinting pulse sequences and MRF schedules from MGH Martinos and
+  Tel Aviv collaborators.
+research_group_ids:
+- mgh-martinos-cest
+- tau-momentum
+included_methods:
+- cest_MRF_EPI
+- cest_MRF_RARE
+modalities:
+- cest
+- mrf_fingerprinting
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+- rare_tse
+species_anatomy:
+- rodent_brain
+- tumor_oncology
+- phantom_calibration
+tags:
+- waveform_design
+- python
+- matlab
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: EPI and RARE sequence zips on OSF (osf.io/52bsg) and GitHub.
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.5
+  notes: PV360.3.5 EPI source-files_for_import adding CESL spin-lock in GitHub repo.
+field_strength:
+  status: unspecified
+  hardware_notes: Validation studies ran at 4.7 T to 7 T.
+access:
+  mode: open_download
+  instructions: Download PV6 EPI/RARE archives and install PDF from OSF (osf.io/52bsg)
+    or download PV6 and PV360.3.5 files plus MRF schedules from dkorenchan/BrukerCESTmethod_processingPipeline.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+known_upstream_caveats:
+- OSF cest_MRF_EPI.zip (2025-01-17) is newer than the copy inside the GitHub repository.
+- As of November 2026, the bundled MATLAB processing code in dkorenchan/BrukerCESTmethod_processingPipeline
+  is deprecated in favor of cdhakan/ocean and momentum-laboratory/molecular-mrf.
+distributions:
+- role: osf_project
+  url: https://osf.io/52bsg/
+  reachability: public
+  notes: PV6 EPI and RARE sequence archives and installation PDF.
+- role: source_repo
+  url: https://github.com/dkorenchan/BrukerCESTmethod_processingPipeline
+  reachability: public
+  notes: PV6 and PV360.3.5 sequences, MRF schedules, and legacy MATLAB scripts.
+contact_ids:
+- christian-farrar
+- or-perlman
+family_id: cest-mrf
+citations:
+- bibkey: cohen2018cestmrf
+  role: primary_method
+- bibkey: perlman2022mrfdl
+  role: application
+- bibkey: perlman2023mrfreview
+  role: background_methodology
+last_verified: '2026-12-02'

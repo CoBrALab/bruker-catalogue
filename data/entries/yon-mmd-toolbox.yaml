@@ -1,0 +1,71 @@
+id: yon-mmd-toolbox
+title: MMD (Massively Multidimensional Diffusion-Relaxation MRI for Bruker)
+short_name: maximeYon/MMD
+categories:
+- software
+summary: MATLAB port of Daniel Topgaard's md-dmri toolbox tailored for Bruker PV6
+  and PV360 DTI-EPI, FSL topup/MP-PCA preprocessing, Diffusion Tensor Distributions
+  (DTD), and frequency-dependent D-R1-R2 correlation.
+research_group_ids:
+- lund-topgaard-yon
+modalities:
+- diffusion
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+- rare_tse
+- mese_msme
+- spiral
+species_anatomy:
+- rodent_brain
+- ex_vivo_tissue
+- phantom_calibration
+tags:
+- analysis
+- distortion_correction
+- denoising
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+  versions:
+  - 6.0.1
+- generation: pv360
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone maximeYon/MMD from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/maximeYon/MMD
+  reachability: public
+contact_ids:
+- maxime-yon
+family_id: yon-mmd
+relations:
+- target_id: yon-my-dti-epi
+  type: processes
+- target_id: frydman-spen-dtd-pv6
+  type: processes
+citations:
+- bibkey: narvaez2022mmd
+  role: primary_method
+- bibkey: topgaard2017mddmri
+  role: background_methodology
+- bibkey: dealmeidamartins2018dr
+  role: background_methodology
+- bibkey: yon2020dtdspen
+  role: application
+last_verified: '2026-12-02'

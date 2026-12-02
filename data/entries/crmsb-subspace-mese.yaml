@@ -1,0 +1,69 @@
+id: crmsb-subspace-mese
+title: Subspace MESE 3D T2 Mapping (PV6.0.1 & PV360)
+short_name: PAPER_subspace_MESE
+categories:
+- pulse_sequence
+- software
+summary: Accelerated 3D multi-echo spin-echo (MESE) pulse sequence binaries for ParaVision
+  6.0.1 and PV360.3.5/3.6 paired with Julia MRIReco.jl subspace-constrained T2 reconstruction
+  and CS6/CS8/CS10 protocols.
+research_group_ids:
+- crmsb-bordeaux
+included_methods:
+- a_MSME_CS
+- a_MESE_CS_360
+modalities:
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- mese_msme
+species_anatomy:
+- mouse_brain
+- tumor_oncology
+tags:
+- compressed_sensing
+- reconstruction
+- julia
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+field_strength:
+  status: verified
+  values_tesla:
+  - 4.7
+access:
+  mode: open_with_agreement
+  instructions: Pre-compiled PV6.0.1 and PV360 binaries and Julia reconstruction scripts
+    are public on GitHub. Contact Aurélien Trotier at CRMSB Bordeaux to sign the sequence
+    transfer agreement for publication use or private source access.
+  request_channels:
+  - direct
+  - email
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: transfer_agreement_required
+  notes: MIT LICENSE covers the Julia reconstruction package; CRMSB requires signing
+    a transfer agreement for publication use of the compiled Bruker sequences.
+distributions:
+- role: binary_download
+  url: https://github.com/CRMSB/PAPER_subspace_MESE
+  reachability: public
+contact_ids:
+- aurelien-trotier
+- nadege-corbin
+- emeline-ribot
+citations:
+- bibkey: trotier2024subspace
+  role: primary_method
+last_verified: '2026-12-02'

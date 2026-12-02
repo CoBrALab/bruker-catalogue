@@ -1,0 +1,66 @@
+id: preclinical-pulseq-utils
+title: PreclinicalPulseq Utilities (PyPulseq Generators & Offline Recon)
+short_name: bruker_pulseq_utils
+categories:
+- framework_template
+- software
+summary: PyPulseq sequence generators (including a working 3D MP2RAGE notebook) and
+  Julia/Python offline reconstruction notebooks built to exercise the collaborative
+  Bruker Pulseq interpreter.
+research_group_ids:
+- pulseq-preclinical
+modalities:
+- general_multi_modality
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+nuclei:
+- 1H
+readouts:
+- pulseq_arbitrary
+- flash_gre
+tags:
+- pulseq
+- reconstruction
+- python
+- julia
+paravision_support:
+- generation: pv6
+  status: experimental
+  versions:
+  - 6.0.1
+- generation: pv360
+  status: experimental
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+- generation: hardware_independent
+  status: experimental
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone PreclinicalPulseq/bruker_pulseq_utils from GitHub (requires
+    PyPulseq >= 1.5.0 dev).
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+known_upstream_caveats:
+- Upstream README marks scripts as work-in-progress; verify gradient/RF safety limits
+  before running on a scanner.
+distributions:
+- role: source_repo
+  url: https://github.com/PreclinicalPulseq/bruker_pulseq_utils
+  reachability: public
+family_id: pulseq-bruker
+relations:
+- target_id: mcw-bruker-pulseq
+  type: validates
+citations:
+- bibkey: layton2017pulseq
+  role: background_methodology
+last_verified: '2026-12-02'

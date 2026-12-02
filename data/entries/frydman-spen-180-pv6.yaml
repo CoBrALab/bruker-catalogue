@@ -1,0 +1,82 @@
+id: frydman-spen-180-pv6
+title: SPEN-180 for ParaVision 6 (T2*-Refocused Ultrafast SPEN)
+short_name: mySPEN180
+categories:
+- pulse_sequence
+- software
+summary: Fully T2*-refocused 180-degree chirp SPEN ParaVision 6.0.x source method
+  supporting single-shot or interleaved 2D/3D diffusion, CEST, and multi-echo imaging,
+  bundled with an online MATLAB SPEN reconstruction app.
+research_group_ids:
+- frydman-weizmann
+included_methods:
+- mySPEN180
+modalities:
+- structural_anatomical
+- diffusion
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- spen_raser
+species_anatomy:
+- rodent_brain
+- whole_body_preclinical
+- phantom_calibration
+tags:
+- online_recon
+- reconstruction
+- matlab
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  os_target: CentOS 5.11 or CentOS 7
+  notes: Separate tar archives for CentOS 5 and CentOS 7 PV6.0.x hosts.
+field_strength:
+  status: verified
+  range_tesla:
+    min: 3.0
+    max: 15.2
+access:
+  mode: open_download
+  instructions: Download the CentOS 5 or CentOS 7 tar archive and Maxime Yon's instructions
+    directly from the Weizmann Frydman Group software page.
+  request_channels:
+  - direct
+  delivery_method: direct_archive
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+distributions:
+- role: direct_archive
+  url: https://www.weizmann.ac.il/chemphys/Frydman_group/sites/chemphys.Frydman_group/files/uploads/Software/spen_pv60x_centos5.tar
+  reachability: public
+  notes: CentOS 5.11 archive (standard PV6.0.1 host).
+- role: direct_archive
+  url: https://www.weizmann.ac.il/chemphys/Frydman_group/sites/chemphys.Frydman_group/files/uploads/Software/spen_pv60x_centos7.tar
+  reachability: public
+  notes: CentOS 7 archive.
+- role: documentation
+  url: https://www.weizmann.ac.il/chembiophys/Frydman_group/software
+  reachability: public
+contact_ids:
+- maxime-yon
+- lucio-frydman
+family_id: frydman-spen
+relations:
+- target_id: frydman-spen-pv5
+  type: supersedes
+  notes: ParaVision 6 T2*-refocused 180-degree chirp evolution of PV5 SPEN.
+citations:
+- bibkey: beneliezer2011spen
+  role: background_methodology
+- bibkey: schmidt2014multislice
+  role: primary_method
+- bibkey: solomon2017spendti
+  role: primary_method
+last_verified: '2026-12-02'

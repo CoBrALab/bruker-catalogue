@@ -1,0 +1,57 @@
+id: douglas-reversed-dti-epi
+title: reversedDtiEpi (Reversed Phase-Encode DTI-EPI for FSL topup)
+short_name: reversedDtiEpi
+categories:
+- pulse_sequence
+summary: Modified Bruker stock DtiEpi ParaVision 6.0.1 source method adding a Reverse
+  Phase Encoding toggle with corrected image orientation and PE spatial offset for
+  FSL topup distortion correction on a 7 T BioSpec 70/30.
+research_group_ids:
+- douglas-cic
+included_methods:
+- reversedDtiEpi
+modalities:
+- diffusion
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- rodent_brain
+- whole_body_preclinical
+tags:
+- distortion_correction
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: Developed with Bruker support and tested on Douglas CIC BioSpec
+    70/30 USR.
+access:
+  mode: request_access
+  instructions: Private GitHub repository containing method source and rebuildable
+    reversedDtiEpi_6.0.1.PvUserSrcMethod; contact Jérémie Fouquet at Douglas Cerebral
+    Imaging Centre to request access.
+  request_channels:
+  - email
+  delivery_method: private_github_repo
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+contact_ids:
+- jeremie-fouquet
+relations:
+- target_id: crmbm-dw-frepi
+  type: alternative_to
+- target_id: yon-my-dti-epi
+  type: alternative_to
+last_verified: '2026-12-02'

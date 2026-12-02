@@ -1,0 +1,48 @@
+id: blochchainlab-bruker-waveforms
+title: BlochChainLab Bruker Diffusion Waveform Utilities
+short_name: blochchainlab/bruker
+categories:
+- software
+summary: Python and MATLAB utilities (make_waveform.m, fix_gp_norm.py, fslbvec2budde.py)
+  for generating, normalizing, and converting arbitrary diffusion gradient waveforms
+  for mcw_DWEpiWavev7.
+research_group_ids:
+- mcw-budde
+- independent-contributors
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+tags:
+- waveform_design
+- utility_script
+- python
+- matlab
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: universal
+  hardware_notes: Example scripts default to gmax = 0.66 T/m matching MCW's 9.4 T
+    BioSpec gradient set.
+access:
+  mode: open_download
+  instructions: Clone the public GitHub repository blochchainlab/bruker.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/blochchainlab/bruker
+  reachability: public
+relations:
+- target_id: mcw-dw-epi-wave-v7
+  type: designs_waveforms_for
+last_verified: '2026-12-02'

@@ -1,0 +1,61 @@
+id: frydman-spen-dtd-pv6
+title: SPEN-DTD (Spatiotemporal Encoding Diffusion Tensor Distribution)
+short_name: mySPEN180DWwave
+categories:
+- pulse_sequence
+summary: Fully T2*-refocused SPEN-180 ParaVision 6.0.x source method extended with
+  b-tensor diffusion gradient waveforms for non-parametric Diffusion Tensor Distribution
+  (DTD) mouse brain microstructure imaging at ultrahigh field.
+research_group_ids:
+- frydman-weizmann
+- lund-topgaard-yon
+included_methods:
+- mySPEN180DWwave
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- spen_raser
+species_anatomy:
+- mouse_brain
+tags:
+- waveform_design
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 15.2
+  hardware_notes: Demonstrated in vivo at 15.2 T with a surface cryoprobe.
+access:
+  mode: open_download
+  instructions: Download spen_dtd_sequence.zip directly from the Weizmann Frydman
+    Group software webpage.
+  request_channels:
+  - direct
+  delivery_method: direct_archive
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+distributions:
+- role: direct_archive
+  url: https://www.weizmann.ac.il/chemphys/Frydman_group/sites/chemphys.Frydman_group/files/uploads/Software/spen_dtd_sequence.zip
+  reachability: public
+contact_ids:
+- maxime-yon
+- lucio-frydman
+family_id: frydman-spen
+relations:
+- target_id: frydman-spen-180-pv6
+  type: variant_of
+citations:
+- bibkey: yon2020dtdspen
+  role: primary_method
+last_verified: '2026-12-02'

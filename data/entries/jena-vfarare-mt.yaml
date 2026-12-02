@@ -1,0 +1,59 @@
+id: jena-vfarare-mt
+title: Jena Variable Flip Angle RARE with MT & FOV-SAT Prep (kh_vFRARE_ES_MT)
+short_name: kh_vFRARE_ES_MT
+categories:
+- pulse_sequence
+summary: Preparation-enabled variant of Jena kh_varFlipRARE_ES adding Bruker magnetization
+  transfer (MT), FOV-TSAT, and FOV-DSAT modules for 9.4 T mouse brain MRI on ParaVision
+  6.0.1.
+research_group_ids:
+- jena-reichenbach
+included_methods:
+- kh_vFRARE_ES_MT
+modalities:
+- structural_anatomical
+- magnetization_transfer
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+species_anatomy:
+- mouse_brain
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  calibration_warning: Flip-angle trains were tuned for mouse brain T2 at 9.4 T; recalibrate
+    when adapting to other fields.
+access:
+  mode: request_access
+  instructions: 'Private binary share; contact Karl-Heinz Herrmann at Jena University
+    Hospital (ISMRM 2022 abstract #1713).'
+  request_channels:
+  - email
+  delivery_method: email_archive
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+limitations:
+- Example protocols shipped for plain kh_varFlipRARE_ES must be re-applied manually
+  for the MT variant.
+contact_ids:
+- karl-heinz-herrmann
+family_id: vfa-rare
+relations:
+- target_id: jena-vfarare
+  type: variant_of
+  notes: Adds MT, FOV-TSAT, and FOV-DSAT preparation modules.
+citations:
+- bibkey: hung2022varfliprare
+  role: primary_method
+last_verified: '2026-12-02'

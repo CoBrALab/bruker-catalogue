@@ -1,0 +1,48 @@
+id: pv-template-mrf
+title: PvTemplate (ParaVision Method Skeleton & Example MRF Pulse Program)
+short_name: PvTemplate
+categories:
+- framework_template
+- pulse_sequence
+summary: Minimal, complete ParaVision 6.x C method development scaffold (backbone.c,
+  initMeth.c, parsRelations.c, layouts) bundled with an example MR Fingerprinting
+  pulse program (MRF.ppg).
+research_group_ids:
+- independent-contributors
+included_methods:
+- PvTemplate
+- MRF
+modalities:
+- general_multi_modality
+- mrf_fingerprinting
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- pulseq_arbitrary
+tags:
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.x
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone the canonical renamed GitHub repository rui-luo1002/PvTemplate
+    (formerly RyanShanghaitech/PvTemplate).
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/rui-luo1002/PvTemplate
+  reachability: public
+  notes: Canonical URL after GitHub owner rename from RyanShanghaitech/PvTemplate.
+last_verified: '2026-12-02'

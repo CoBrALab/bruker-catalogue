@@ -1,0 +1,48 @@
+id: bruker-pv360-rarevfl-rat-94t
+title: Bruker PV360 3D Isotropic T2 RARE-vfl Rat Brain Protocol (9.4 T)
+short_name: RARE-vfl 9.4T Rat
+categories:
+- protocol
+summary: Official Bruker applications-staff ParaVision 360.3.6 scan program (.PvProtocols)
+  for 3D isotropic T2-weighted RARE-vfl rat brain imaging at 9.4 T with BGA12 gradients.
+research_group_ids:
+- bruker-official
+modalities:
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+species_anatomy:
+- rat_brain
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.6
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: Configured for 9.4 T Bruker system with BGA12 gradients.
+access:
+  mode: login_gated_forum
+  instructions: Log in to the Bruker PCI-Community forum and download the attached
+    .PvProtocols archive from topic /t/822.
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/822
+  reachability: login_gated
+family_id: bruker-pv360-protocols
+last_verified: '2026-12-02'

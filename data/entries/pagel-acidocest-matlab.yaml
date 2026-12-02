@@ -1,0 +1,55 @@
+id: pagel-acidocest-matlab
+title: acidoCEST MRI MATLAB Analysis Pipeline
+short_name: acidoCEST_MRI_Matlab
+categories:
+- software
+summary: GPL-3.0 MATLAB analysis pipeline from the Pagel CAMEL lab for fitting Bruker
+  acidoCEST Z-spectra and generating tumor extracellular pH (pHe) maps.
+research_group_ids:
+- mda-pagel-camel
+modalities:
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+species_anatomy:
+- tumor_oncology
+tags:
+- analysis
+- matlab
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+  versions:
+  - '5.1'
+- generation: pv6
+  status: data_reader_only
+  versions:
+  - 6.0.1
+field_strength:
+  status: inferred
+  values_tesla:
+  - 7.0
+access:
+  mode: open_download
+  instructions: Clone CAMEL-MartyPagel/acidoCEST_MRI_Matlab from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/CAMEL-MartyPagel/acidoCEST_MRI_Matlab
+  reachability: public
+contact_ids:
+- mark-pagel
+relations:
+- target_id: pagel-acidocest-sequences
+  type: processes
+citations:
+- bibkey: chen2014acidocest
+  role: companion_software
+last_verified: '2026-12-02'

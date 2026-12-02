@@ -1,0 +1,51 @@
+id: crmsb-mese-radial-moco-dataset
+title: CRMSB 3D Radial MESE Motion-Correction Benchmark Dataset (ISMRMRD)
+short_name: Zenodo 10908742
+categories:
+- reference_dataset
+summary: Public ISMRMRD 3D radial multi-echo spin-echo datasets with and without deliberate
+  motion used to validate the CRMSB Reco_MESE_RAD motion-correction pipeline.
+research_group_ids:
+- crmsb-bordeaux
+modalities:
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+- siemens_reference
+nuclei:
+- 1H
+readouts:
+- ute_radial
+- mese_msme
+species_anatomy:
+- human_reference
+tags:
+- validation_fixture
+- motion_correction
+- ismrmrd
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+field_strength:
+  status: verified
+  values_tesla:
+  - 3.0
+access:
+  mode: open_download
+  instructions: Download directly from Zenodo record 10908742.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/10908742
+  reachability: public
+contact_ids:
+- nadege-corbin
+relations:
+- target_id: crmsb-mese-radial-moco
+  type: validates
+last_verified: '2026-12-02'

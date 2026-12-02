@@ -1,0 +1,46 @@
+id: niedbalski-preclinical-ute-recon
+title: Preclinical Spiral & Radial UTE MATLAB Reconstruction
+short_name: Preclinical_UTE_Recon
+categories:
+- software
+summary: MATLAB reconstruction toolbox for spiral and 3D radial Bruker Ultra-short
+  Echo Time (UTE) acquisitions acquired with custom CCHMC CPIR / Niedbalski UTE sequences.
+research_group_ids:
+- cchmc-cpir
+modalities:
+- ute_zte_short_t2
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+- 129Xe
+readouts:
+- ute_radial
+- spiral
+species_anatomy:
+- lung_thorax
+- whole_body_preclinical
+tags:
+- reconstruction
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+  versions:
+  - 6.0.1
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Clone pniedbalski3/Preclinical_UTE_Recon from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/pniedbalski3/Preclinical_UTE_Recon
+  reachability: public
+last_verified: '2026-12-02'

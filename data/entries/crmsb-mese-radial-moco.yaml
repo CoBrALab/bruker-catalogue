@@ -1,0 +1,61 @@
+id: crmsb-mese-radial-moco
+title: 3D Radial MESE Motion-Corrected Reconstruction & Trajectory Designer
+short_name: Reco_MESE_RAD
+categories:
+- software
+summary: Offline MATLAB/Gadgetron retrospective motion-correction reconstruction (Reco_MESE_RAD)
+  and Python undersampling trajectory designer (MESE_MOCO_traj) for 3D radial multi-echo
+  spin-echo T2 mapping.
+research_group_ids:
+- crmsb-bordeaux
+modalities:
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+- siemens_reference
+nuclei:
+- 1H
+readouts:
+- ute_radial
+- mese_msme
+species_anatomy:
+- human_reference
+- whole_body_preclinical
+tags:
+- reconstruction
+- motion_correction
+- ismrmrd
+- matlab
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+  versions:
+  - 6.0.1
+  notes: Updated 2026-11-20; offline reconstruction tested on 3 T human and preclinical
+    Bruker radial MESE data.
+field_strength:
+  status: verified
+  values_tesla:
+  - 3.0
+access:
+  mode: open_download
+  instructions: Clone both public GitHub repositories CRMSB/Reco_MESE_RAD and CRMSB/MESE_MOCO_traj.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/CRMSB/Reco_MESE_RAD
+  reachability: public
+- role: companion_repo
+  url: https://github.com/CRMSB/MESE_MOCO_traj
+  reachability: public
+  notes: Python random-undersampling trajectory generator.
+contact_ids:
+- nadege-corbin
+- aurelien-trotier
+last_verified: '2026-12-02'

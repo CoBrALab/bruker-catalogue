@@ -1,0 +1,44 @@
+id: sjtu-spen-recon-demos
+title: SPEN & xSPEN Reconstruction Reference Demos
+short_name: SpatiotemporalEncodingMRI
+categories:
+- software
+summary: MATLAB reference reconstruction demos for Spatiotemporal Encoding (SPEN)
+  and cross-term SPEN (xSPEN) MRI datasets developed by Zhiyong Zhang (SJTU).
+research_group_ids:
+- sjtu-zhang
+modalities:
+- structural_anatomical
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- spen_raser
+tags:
+- reconstruction
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone ZZhangMRI/SpatiotemporalEncodingMRI from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/ZZhangMRI/SpatiotemporalEncodingMRI
+  reachability: public
+family_id: frydman-spen
+relations:
+- target_id: frydman-spen-180-pv6
+  type: reconstructs
+last_verified: '2026-12-02'

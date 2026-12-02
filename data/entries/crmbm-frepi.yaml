@@ -1,0 +1,67 @@
+id: crmbm-frepi
+title: CRMBM frEPI (Forward/Reverse Phase-Encode EPI for fMRI)
+short_name: frEPI
+categories:
+- pulse_sequence
+summary: Non-diffusion forward/reverse phase-encode EPI sequence producing opposite-distortion
+  image pairs for FSL topup B0 susceptibility correction in preclinical fMRI on PV6.0.1
+  and PV7.
+research_group_ids:
+- crmbm-marseille
+included_methods:
+- frEPI
+modalities:
+- fmri_functional
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- whole_body_preclinical
+- rodent_brain
+tags:
+- distortion_correction
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+- generation: pv7
+  status: tested
+  versions:
+  - 7.0.0
+field_strength:
+  status: unspecified
+access:
+  mode: request_access
+  instructions: Submit the academic EULA request form on the CRMBM Marseille frEPI
+    resource page.
+  request_channels:
+  - web_form
+  - transfer_office
+  delivery_method: email_archive
+  requires_eula: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: eula_required
+  acknowledgement_text: This product has been developed with the contribution of the
+    Central Nervous System research team of the CRMBM UMR 7339.
+distributions:
+- role: documentation
+  url: https://crmbm.univ-amu.fr/resources/frepi-bruker/
+  reachability: public
+contact_ids:
+- lucas-soustelle
+- amu-drv-valorisation
+family_id: crmbm-sequences
+relations:
+- target_id: crmbm-dw-frepi
+  type: variant_of
+  notes: Non-diffusion fMRI sibling of DW-frEPI.
+citations:
+- bibkey: andersson2003topup
+  role: background_methodology
+last_verified: '2026-12-02'

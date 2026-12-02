@@ -1,0 +1,48 @@
+id: linchen-ad-onvdmp
+title: AD-OnVDMP (Dynamic Glucose Enhancement Post-Processing)
+short_name: AD-OnVDMP
+categories:
+- software
+summary: MATLAB post-processing pipeline for analyzing brain parenchyma and CSF D-glucose
+  uptake and clearance curves from Bruker onVDMP-DGE acquisitions.
+research_group_ids:
+- xiamen-lin-chen
+- jhu-xu
+modalities:
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+species_anatomy:
+- mouse_brain
+tags:
+- analysis
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+access:
+  mode: open_download
+  instructions: Clone the public GitHub repository LinChenMRI/AD-OnVDMP.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/LinChenMRI/AD-OnVDMP
+  reachability: public
+relations:
+- target_id: jhu-onvdmp-dge
+  type: processes
+citations:
+- bibkey: chen2020dglucose
+  role: primary_method
+last_verified: '2026-12-02'

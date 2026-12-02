@@ -1,0 +1,52 @@
+id: crmbm-ihmt-proc
+title: CRMBM ihmt_proc (ihMTsat Processing & Denoising Pipeline)
+short_name: ihmt_proc
+categories:
+- software
+summary: Python and Bash ihMT processing pipeline performing MP-PCA denoising, 3D
+  degibbs, ihMTsat fitting, and optional motion correction for CRMBM ihMT acquisitions.
+research_group_ids:
+- crmbm-marseille
+modalities:
+- magnetization_transfer
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+tags:
+- analysis
+- denoising
+- motion_correction
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone lsoustelle/ihmt_proc from GitHub (note that the optional ihMT-MoCo
+    component carries separate CRMBM licensing).
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: custom
+  sequence_terms: eula_required
+  notes: Custom AMU/CNRS copyright license (LICENSE) with separate licensing for the
+    optional ihMT-MoCo module.
+distributions:
+- role: source_repo
+  url: https://github.com/lsoustelle/ihmt_proc
+  reachability: public
+contact_ids:
+- lucas-soustelle
+relations:
+- target_id: crmbm-ihmt
+  type: processes
+citations:
+- bibkey: hertanu2022ihmt1
+  role: companion_software
+last_verified: '2026-12-02'

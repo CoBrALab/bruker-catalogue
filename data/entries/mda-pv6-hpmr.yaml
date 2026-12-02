@@ -1,0 +1,66 @@
+id: mda-pv6-hpmr
+title: hpMR (Hyperpolarized 13C / 129Xe EPI, IDEAL & Spectral-Spatial Method)
+short_name: PV6-HPMR
+categories:
+- pulse_sequence
+- software
+summary: MIT-licensed ParaVision 6.0.1 hyperpolarized 13C and 129Xe source method
+  (hpMR) bundling snapshot-EPI, IDEAL multi-echo chemical-shift encoding, spectral-spatial
+  RF excitations, and MATLAB design/recon tools.
+research_group_ids:
+- mda-mrsl
+included_methods:
+- hpMR
+modalities:
+- metabolic_dmi_hp
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 13C
+- 129Xe
+readouts:
+- epi
+- spiral
+- csi_svs_spectroscopy
+species_anatomy:
+- tumor_oncology
+- whole_body_preclinical
+tags:
+- waveform_design
+- rf_shape_library
+- reconstruction
+- matlab
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  os_target: CentOS 5.11
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+access:
+  mode: open_download
+  instructions: Clone mda-mrsl/PV6-HPMR from GitHub, copy hpMR/ into methods/src,
+    and compile in ParaVision 6.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+install_notes: Copy hpMR/ to ${PVHOME}/prog/curdir/${USER}/ParaVision/methods/src
+  and compile in PV6; copy gradient waveforms to exp/lists/gp and RF shapes to exp/lists/wave.
+distributions:
+- role: source_repo
+  url: https://github.com/mda-mrsl/PV6-HPMR
+  reachability: public
+contact_ids:
+- james-bankson
+citations:
+- bibkey: michel2021hpmr
+  role: primary_method
+last_verified: '2026-12-02'

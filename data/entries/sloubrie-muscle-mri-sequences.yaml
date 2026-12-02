@@ -1,0 +1,63 @@
+id: sloubrie-muscle-mri-sequences
+title: Multi-Parametric Skeletal Muscle MRI Sequences (sl_radialT1_2D, sl_trigMSME)
+short_name: SEQ_Bruk_MP-MRI_muscle
+categories:
+- pulse_sequence
+summary: Public ParaVision 6.0.1 C source method bundle containing 2D radial T1 Look-Locker
+  (sl_radialT1_2D), respiratory-triggered MSME T2 mapping (sl_trigMSME), and triggered
+  single-pulse methods for stimulated rat muscle MRI.
+research_group_ids:
+- crmsb-bordeaux
+included_methods:
+- sl_radialT1_2D
+- sl_trigMSME
+- sl_trigSINGLEPULSE
+modalities:
+- t1_t2_relaxometry
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- ute_radial
+- mese_msme
+species_anatomy:
+- skeletal_muscle
+tags:
+- multi_method_archive
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 4.7
+  - 7.0
+access:
+  mode: open_download
+  instructions: Clone sloubrie/SEQ_Bruk_MP-MRI_muscle into .../ParaVision/methods/src/
+    and compile in ParaVision 6.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/sloubrie/SEQ_Bruk_MP-MRI_muscle
+  reachability: public
+contact_ids:
+- stephane-loubrie
+relations:
+- target_id: crmsb-loubrie-muscle-setup
+  type: reconstructs
+  notes: Paired offline MATLAB recon, FreeCAD stimulation rig, and Arduino trigger.
+citations:
+- bibkey: loubrie2022muscle
+  role: primary_method
+last_verified: '2026-12-02'

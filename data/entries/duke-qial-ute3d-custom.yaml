@@ -1,0 +1,50 @@
+id: duke-qial-ute3d-custom
+title: qialUTE3D (3D UTE with Arbitrary File-Loaded k-Space Trajectories)
+short_name: qialUTE3D
+categories:
+- pulse_sequence
+summary: Modified Bruker stock UTE3D ParaVision 6.0.1 C source method reading arbitrary
+  user-supplied 3D k-space trajectories from file, bundled with a Python Fibonacci-sphere
+  trajectory generator.
+research_group_ids:
+- duke-qial
+included_methods:
+- qialUTE3D
+modalities:
+- ute_zte_short_t2
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- ute_radial
+species_anatomy:
+- whole_body_preclinical
+- phantom_calibration
+tags:
+- waveform_design
+- cpp_c
+- python
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Clone andersonion/Bruker_UTE3D_custom_trajectory into .../ParaVision/methods/src/
+    and compile in Workspace Explorer.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/andersonion/Bruker_UTE3D_custom_trajectory
+  reachability: public
+family_id: duke-qial-ute3d
+last_verified: '2026-12-02'

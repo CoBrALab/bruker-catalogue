@@ -1,0 +1,64 @@
+id: jhu-cest-ute
+title: cestUTE (Steady-State Ultra-Short Echo Time CEST)
+short_name: cestUTE
+categories:
+- pulse_sequence
+- protocol
+summary: Steady-state CEST with a motion-robust UTE readout and example NOE protocol
+  for body organs and mouse brain protein-aggregation or glycogen imaging on ParaVision
+  6.0.1.
+research_group_ids:
+- jhu-xu
+included_methods:
+- cestUTE
+modalities:
+- cest
+- ute_zte_short_t2
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- ute_radial
+species_anatomy:
+- mouse_brain
+- liver_abdomen
+- heart_cardiac
+tags:
+- motion_correction
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Ships cestUTE_6.0.1.PvUserBinMethod and UTECEST_NOE_6.0.1.PvProtocols.
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+access:
+  mode: open_download
+  instructions: Download binary and example NOE protocol from the Jiadi Xu Lab webpage
+    (Cloudflare returns HTTP 403 outside JHU IP ranges).
+  request_channels:
+  - direct
+  delivery_method: direct_archive
+licensing:
+  code_license: NONE
+  sequence_terms: bruker_pci
+strengths:
+- UTE readout suppresses physiological Z-spectrum fluctuations in brain and moving
+  abdominal/cardiac organs.
+distributions:
+- role: binary_download
+  url: https://pages.jh.edu/jxu37/resource.html
+  reachability: network_restricted_403
+contact_ids:
+- jiadi-xu
+family_id: jhu-xu-cest
+citations:
+- bibkey: chen2019protein
+  role: primary_method
+- bibkey: zhou2020glycogen
+  role: application
+last_verified: '2026-12-02'

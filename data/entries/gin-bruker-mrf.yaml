@@ -1,0 +1,48 @@
+id: gin-bruker-mrf
+title: Bruker-MRF (FISP Magnetic Resonance Fingerprinting for ParaVision 7)
+short_name: Bruker-MRF
+categories:
+- pulse_sequence
+summary: Openly shared ParaVision 7.0.0.b.105 FISP Magnetic Resonance Fingerprinting
+  source method (.PvUserSrcMethod) from the Grenoble Institut des Neurosciences (GIN)
+  for simultaneous T1 and T2 mapping.
+research_group_ids:
+- nifm-gin
+included_methods:
+- MRF_FISP
+modalities:
+- mrf_fingerprinting
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- bssfp_fisp
+species_anatomy:
+- whole_body_preclinical
+- rodent_brain
+paravision_support:
+- generation: pv7
+  status: tested
+  versions:
+  - 7.0.0.b.105
+  notes: Distributed as .PvUserSrcMethod requiring compilation on PV7; not directly
+    compatible with PV6.0.1.
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Download the .PvUserSrcMethod file from nifm-gin/Bruker-MRF on GitHub
+    and import via ParaVision 7 File -> Import -> Source Method.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/nifm-gin/Bruker-MRF
+  reachability: public
+last_verified: '2026-12-02'

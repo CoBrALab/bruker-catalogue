@@ -1,0 +1,69 @@
+id: jhu-cest-rarest
+title: cestRAREst (Short-Echo Continuous-Wave CEST)
+short_name: cestRAREst
+categories:
+- pulse_sequence
+summary: Continuous-wave CEST method paired with a short-echo RARE (RAREst) readout
+  for rapid in vivo tissue CEST imaging on ParaVision 6.0.1.
+research_group_ids:
+- jhu-xu
+included_methods:
+- cestRAREst
+modalities:
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+species_anatomy:
+- mouse_brain
+- skeletal_muscle
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  notes: Distributed as pre-compiled cestRAREst_6.0.1.PvUserBinMethod.
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+  calibration_warning: Saturation durations and calibrations were tuned for 11.7 T;
+    recalibrate when adapting to lower fields.
+access:
+  mode: open_download
+  instructions: Download cestRAREst_6.0.1.PvUserBinMethod from the Jiadi Xu Lab webpage
+    (requires JHU-accessible IP; Cloudflare blocks external IPs with HTTP 403).
+  request_channels:
+  - direct
+  delivery_method: direct_archive
+licensing:
+  code_license: NONE
+  sequence_terms: bruker_pci
+strengths:
+- Short TE reduces scan time and T2 blurring in vivo.
+limitations:
+- Explicitly not recommended for phantom acquisitions; use cestRARE for phantoms.
+install_notes: Copy cestRAREst_6.0.1.PvUserBinMethod to /opt/PV6.0.1/share/ and import
+  via File -> Import -> Binary Method.
+distributions:
+- role: binary_download
+  url: https://pages.jh.edu/jxu37/resource.html
+  reachability: network_restricted_403
+contact_ids:
+- jiadi-xu
+family_id: jhu-xu-cest
+relations:
+- target_id: jhu-cest-rare
+  type: variant_of
+  notes: Short-echo tissue variant of cestRARE.
+citations:
+- bibkey: chen2017creatine
+  role: primary_method
+- bibkey: chen2019creatine
+  role: application
+- bibkey: chen2019highres
+  role: application
+last_verified: '2026-12-02'

@@ -1,0 +1,48 @@
+id: bruker-pv360-casl-mouse-3t
+title: Bruker PV360 CASL Perfusion Mouse Brain Scan Program (3 T)
+short_name: CASL 3T Mouse
+categories:
+- protocol
+summary: Official Bruker applications-staff ParaVision 360.3.2 scan program (.PvProtocols)
+  for continuous ASL (CASL) mouse brain perfusion imaging at 3 T using a volume coil.
+research_group_ids:
+- bruker-official
+modalities:
+- perfusion_asl
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- mouse_brain
+tags:
+- parameter_specification
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.2
+field_strength:
+  status: verified
+  values_tesla:
+  - 3.0
+  hardware_notes: Configured for 3 T Bruker scanner with volume coil.
+access:
+  mode: login_gated_forum
+  instructions: Log in to the Bruker PCI-Community forum and download the attached
+    .PvProtocols file from topic /t/51.
+  request_channels:
+  - pci_forum
+  delivery_method: forum_attachment
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/51
+  reachability: login_gated
+family_id: bruker-pv360-protocols
+last_verified: '2026-12-02'

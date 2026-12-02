@@ -1,0 +1,61 @@
+id: mcw-dw-epi-wave-v8
+title: DWEpiWave v8 (Per-Image .dwseq Arbitrary-Waveform DWI)
+short_name: mcw_DWEpiWavev8
+categories:
+- pulse_sequence
+summary: Rewritten arbitrary-waveform diffusion method providing per-image control
+  of waveform shape, amplitude, direction, mixing time, TE, and TR via a Pulseq-style
+  .dwseq file on ParaVision 6.0.1.
+research_group_ids:
+- mcw-budde
+included_methods:
+- mcw_DWEpiWavev8
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- rat_brain
+- spinal_cord
+tags:
+- waveform_design
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: inferred
+  values_tesla:
+  - 9.4
+access:
+  mode: request_access
+  instructions: 'Private GitHub source repository. Request access via Discussion #1
+    on mdbudde/mcw_Preclinical_MRIsequences or contact Matthew Budde.'
+  request_channels:
+  - github_discussion
+  - email
+  delivery_method: private_github_repo
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+usage_notes: Reads .dwseq text schedules placed in .../exp/lists/dwseq/ and copies
+  the schedule to the scan data folder for offline reconstruction; removes v7's shelled-acquisition
+  restriction.
+distributions:
+- role: documentation
+  url: https://github.com/mdbudde/mcw_Preclinical_MRIsequences
+  reachability: public
+contact_ids:
+- matt-budde
+family_id: mcw-diffusion-wave
+relations:
+- target_id: mcw-dw-epi-wave-v7
+  type: supersedes
+  notes: Per-image .dwseq redesign of DWEpiWave v7.
+last_verified: '2026-12-02'

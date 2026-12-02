@@ -1,0 +1,48 @@
+id: linchen-anncest
+title: ANNCEST (Artificial Neural Network CEST Quantification)
+short_name: ANNCEST
+categories:
+- software
+summary: MATLAB artificial neural network framework for rapid CEST parameter and B0/B1
+  quantification directly from Bruker Z-spectra.
+research_group_ids:
+- xiamen-lin-chen
+- jhu-xu
+modalities:
+- cest
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+tags:
+- analysis
+- deep_learning
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+access:
+  mode: open_download
+  instructions: Clone the public GitHub repository LinChenMRI/ANNCEST.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/LinChenMRI/ANNCEST
+  reachability: public
+relations:
+- target_id: jhu-cest-rare
+  type: processes
+citations:
+- bibkey: chen2020phosphocreatine
+  role: primary_method
+last_verified: '2026-12-02'

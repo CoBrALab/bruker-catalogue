@@ -1,0 +1,58 @@
+id: standardrat-fmri-protocol
+title: StandardRat (Consensus Rat Resting-State fMRI Bruker Protocol)
+short_name: StandardRat
+categories:
+- protocol
+summary: MultiRat Consortium consensus rat resting-state fMRI acquisition protocol
+  providing Bruker ParaVision 6 parameter cards, slice/shim placement guides, and
+  BrkRaw/BIDS scan sheets.
+research_group_ids:
+- radboud-multirat
+modalities:
+- fmri_functional
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- rat_brain
+tags:
+- parameter_specification
+- bids
+- qc
+paravision_support:
+- generation: pv6
+  status: tested
+  notes: Bruker PV6 guide (Buker_guide.md) adaptable across PV6/PV7/PV360 stock EPI.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  range_tesla:
+    min: 4.7
+    max: 11.7
+  hardware_notes: 7 T reference parameter cards with multi-field guidance across 4.7
+    T to 11.7 T.
+access:
+  mode: open_download
+  instructions: Download Bruker protocol guides and parameter sheets directly from
+    grandjeanlab/StandardRat on GitHub (also discussed on PCI-Community /t/648).
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: Apache-2.0
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/grandjeanlab/StandardRat
+  reachability: public
+- role: forum_topic
+  url: https://pci-community.com/t/648
+  reachability: login_gated
+citations:
+- bibkey: grandjean2023standardrat
+  role: primary_method
+last_verified: '2026-12-02'

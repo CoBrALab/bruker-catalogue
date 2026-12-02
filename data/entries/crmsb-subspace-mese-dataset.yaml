@@ -1,0 +1,59 @@
+id: crmsb-subspace-mese-dataset
+title: CRMSB Subspace MESE Bruker Reference Datasets (Fully Sampled & CS6/8/10)
+short_name: Zenodo 10610639
+categories:
+- reference_dataset
+summary: Public Bruker raw 3D MESE T2-mapping reference datasets (fully sampled, CS6,
+  CS8, and CS10) reproducing the CRMSB Subspace MESE Julia reconstruction benchmarks.
+research_group_ids:
+- crmsb-bordeaux
+modalities:
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- mese_msme
+species_anatomy:
+- mouse_brain
+tags:
+- validation_fixture
+- compressed_sensing
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+  versions:
+  - 6.0.1
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+field_strength:
+  status: verified
+  values_tesla:
+  - 4.7
+access:
+  mode: open_download
+  instructions: Download directly from Zenodo record 10610639.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/10610639
+  reachability: public
+contact_ids:
+- aurelien-trotier
+- nadege-corbin
+relations:
+- target_id: crmsb-subspace-mese
+  type: validates
+citations:
+- bibkey: trotier2024subspace
+  role: dataset
+last_verified: '2026-12-02'

@@ -1,0 +1,69 @@
+id: crmbm-dw-frepi
+title: CRMBM DW-frEPI (Diffusion Forward/Reverse EPI for topup/eddy)
+short_name: DW-frEPI
+categories:
+- pulse_sequence
+summary: Diffusion-weighted EPI method with forward/reverse phase-encode switching,
+  spherical spiral and file-loaded multi-shell q-space sampling, and b0-only mode
+  ready for FSL topup and eddy on PV6.0.1 and PV7.
+research_group_ids:
+- crmbm-marseille
+included_methods:
+- DW-frEPI
+modalities:
+- diffusion
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- whole_body_preclinical
+- rodent_brain
+tags:
+- distortion_correction
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+- generation: pv7
+  status: tested
+  versions:
+  - 7.0.0
+field_strength:
+  status: unspecified
+access:
+  mode: request_access
+  instructions: Submit the academic EULA request form on the CRMBM Marseille frEPI
+    resource page specifying PV6.0.1 or PV7; files arrive by email.
+  request_channels:
+  - web_form
+  - transfer_office
+  delivery_method: email_archive
+  requires_eula: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: eula_required
+  acknowledgement_text: This product has been developed with the contribution of the
+    Central Nervous System research team of the CRMBM UMR 7339.
+distributions:
+- role: documentation
+  url: https://crmbm.univ-amu.fr/resources/frepi-bruker/
+  reachability: public
+contact_ids:
+- lucas-soustelle
+- amu-drv-valorisation
+family_id: crmbm-sequences
+citations:
+- bibkey: koay2011spiral
+  role: background_methodology
+- bibkey: andersson2003topup
+  role: background_methodology
+- bibkey: andersson2016eddy
+  role: background_methodology
+- bibkey: andersson2016outlier
+  role: background_methodology
+last_verified: '2026-12-02'

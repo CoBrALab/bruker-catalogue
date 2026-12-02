@@ -1,0 +1,68 @@
+id: yon-my-dti-epi
+title: my_DtiEpi (Forward/Reverse DTI-EPI & Multidimensional Diffusion Source Method)
+short_name: my_DtiEpi
+categories:
+- pulse_sequence
+summary: ParaVision 6.0.1 DTI-EPI source method (my_DtiEpi_6.0.1.PvUserSrcMethod)
+  supporting forward/reverse phase-encode pairs and multidimensional diffusion-relaxation
+  correlation acquisitions under a Bruker evaluation-only license.
+research_group_ids:
+- lund-topgaard-yon
+included_methods:
+- my_DtiEpi
+modalities:
+- diffusion
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- rodent_brain
+- heart_cardiac
+- ex_vivo_tissue
+- phantom_calibration
+tags:
+- distortion_correction
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: unspecified
+access:
+  mode: open_with_agreement
+  instructions: Download my_DtiEpi_6.0.1.PvUserSrcMethod and the bundled Bruker evaluation-only
+    License.pdf from Maxime Yon's public Google Drive folder (also discussed on PCI-Community
+    /t/928).
+  request_channels:
+  - direct
+  - pci_forum
+  delivery_method: direct_archive
+licensing:
+  code_license: NONE
+  sequence_terms: evaluation_only
+  notes: Bundled License.pdf specifies a Bruker evaluation-only license.
+known_upstream_caveats:
+- Stock ParaVision online reconstruction displays reversed phase-encode images flipped/shifted;
+  correct offline using maximeYon/MMD or maximeYon/Bruker_EPI_Reco.
+distributions:
+- role: direct_archive
+  url: https://drive.google.com/drive/folders/1fqWPnweEFRE8KA4dJMBm1hzxSmkecoPy
+  reachability: public
+- role: forum_topic
+  url: https://pci-community.com/t/928
+  reachability: login_gated
+contact_ids:
+- maxime-yon
+family_id: yon-mmd
+citations:
+- bibkey: narvaez2022mmd
+  role: primary_method
+- bibkey: topgaard2017mddmri
+  role: background_methodology
+last_verified: '2026-12-02'

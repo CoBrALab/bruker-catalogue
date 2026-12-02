@@ -1,0 +1,67 @@
+id: montrazi-dmi-specrecon
+title: RK-SpecRecon & SK-SpecRecon (DMI ME-SSFP / CSI-SSFP Reconstruction)
+short_name: pro_DMI_SSFP_RK_SK_SpecRecon
+categories:
+- software
+- reference_dataset
+summary: MATLAB regularized and subspace-constrained kinetic spectral reconstruction
+  package (with bundled Bruker CSI-SSFP mouse tumor/pancreas example data) for separating
+  2H HDO, glucose, and lactate maps.
+research_group_ids:
+- frydman-weizmann
+modalities:
+- metabolic_dmi_hp
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+nuclei:
+- 2H
+readouts:
+- bssfp_fisp
+- csi_svs_spectroscopy
+species_anatomy:
+- tumor_oncology
+- liver_abdomen
+tags:
+- reconstruction
+- analysis
+- validation_fixture
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+  versions:
+  - 6.0.1
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.3.3
+field_strength:
+  status: inferred
+  values_tesla:
+  - 7.0
+  - 9.4
+access:
+  mode: open_download
+  instructions: Clone montrazi/pro_DMI_SSFP_RK_SK_SpecRecon on GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/montrazi/pro_DMI_SSFP_RK_SK_SpecRecon
+  reachability: public
+contact_ids:
+- elton-montrazi
+- lucio-frydman
+family_id: frydman-dmi
+relations:
+- target_id: frydman-dmi-ssfp
+  type: reconstructs
+citations:
+- bibkey: montrazi2023dmi
+  role: companion_software
+last_verified: '2026-12-02'

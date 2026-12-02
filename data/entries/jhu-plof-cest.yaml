@@ -1,0 +1,51 @@
+id: jhu-plof-cest
+title: PLOF (Polynomial & Lorentzian Line-Shape Fitting for CEST)
+short_name: AmideCEST-aliphaticNOE
+categories:
+- software
+summary: MATLAB Polynomial and Lorentzian line-shape fitting (PLOF) toolbox from the
+  Jiadi Xu Lab for separating amide, guanidinium, phosphocreatine, and aliphatic NOE
+  pools in Bruker CEST Z-spectra.
+research_group_ids:
+- jhu-xu
+- xiamen-lin-chen
+modalities:
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+tags:
+- analysis
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+  notes: Companion fitting pipeline for JHU Xu CEST acquisitions.
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+access:
+  mode: open_download
+  instructions: Clone the public GitHub repository jiadixu/AmideCEST-aliphaticNOE.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/jiadixu/AmideCEST-aliphaticNOE
+  reachability: public
+contact_ids:
+- jiadi-xu
+relations:
+- target_id: jhu-cest-rare
+  type: processes
+  notes: Reference PLOF Z-spectrum fitting companion.
+citations:
+- bibkey: chen2019creatine
+  role: primary_method
+last_verified: '2026-12-02'

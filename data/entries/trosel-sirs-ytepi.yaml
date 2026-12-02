@@ -1,0 +1,50 @@
+id: trosel-sirs-ytepi
+title: ytEPI (Spin-Lock EPI for Stimulus-Induced Rotary Saturation / SIRS)
+short_name: ytEPI
+categories:
+- pulse_sequence
+summary: ParaVision 6.0.x Bruker EPI source method adding a spin-lock preparation
+  pulse to implement Stimulus-Induced Rotary Saturation (SIRS) for direct detection
+  of weak oscillatory magnetic fields.
+research_group_ids:
+- independent-contributors
+included_methods:
+- ytEPI
+modalities:
+- fmri_functional
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- epi
+species_anatomy:
+- phantom_calibration
+tags:
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.x
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Clone yanitzatrosel/SIRS-MRI-BrukerCode and compile ytEPI in ParaVision
+    6 Workspace Explorer.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/yanitzatrosel/SIRS-MRI-BrukerCode
+  reachability: public
+citations:
+- bibkey: witzel2008sirs
+  role: background_methodology
+last_verified: '2026-12-02'

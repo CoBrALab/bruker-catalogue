@@ -1,0 +1,66 @@
+id: pagel-acidocest-sequences
+title: acidoCEST Sequences (CEST-FISP, CEST-RARE & CEST-uTE)
+short_name: acidoCEST
+categories:
+- pulse_sequence
+summary: Bruker stock FISP, RARE, and UTE methods modified with CEST saturation preparation
+  and instruction files for extracellular tumor pH (pHe) mapping on ParaVision 5.1
+  and 6.0.1.
+research_group_ids:
+- mda-pagel-camel
+included_methods:
+- CEST-FISP
+- CEST-RARE
+- CEST-uTE
+modalities:
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- bssfp_fisp
+- rare_tse
+- ute_radial
+species_anatomy:
+- tumor_oncology
+paravision_support:
+- generation: pv5
+  status: tested
+  versions:
+  - '5.1'
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: inferred
+  values_tesla:
+  - 7.0
+access:
+  mode: login_gated_forum
+  instructions: Request the sequence archive and instruction guide via Mark Pagel's
+    Bruker PCI-Community forum topics (/t/391 and /t/390).
+  request_channels:
+  - pci_forum
+  - email
+  delivery_method: email_archive
+  requires_pci_account: true
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: forum_topic
+  url: https://pci-community.com/t/391
+  reachability: login_gated
+- role: forum_topic
+  url: https://pci-community.com/t/390
+  reachability: login_gated
+contact_ids:
+- mark-pagel
+citations:
+- bibkey: sheth2012cestfisp
+  role: primary_method
+- bibkey: chen2014acidocest
+  role: primary_method
+last_verified: '2026-12-02'

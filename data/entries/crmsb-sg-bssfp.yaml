@@ -1,0 +1,61 @@
+id: crmsb-sg-bssfp
+title: Self-Gated bSSFP (SG-BSSFP for Free-Breathing Imaging)
+short_name: PAPER_SG-BSSFP
+categories:
+- pulse_sequence
+- software
+summary: Self-gated balanced SSFP binary method for ParaVision 6.0.1 with per-TR respiratory
+  navigator gating, offset-frequency phase cycling, and MATLAB reconstruction for
+  free-breathing mouse liver and cardiac imaging.
+research_group_ids:
+- crmsb-bordeaux
+included_methods:
+- e_SGTFisp
+modalities:
+- ssfp_cardiac_motion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- bssfp_fisp
+species_anatomy:
+- liver_abdomen
+- heart_cardiac
+- tumor_oncology
+tags:
+- motion_correction
+- reconstruction
+- matlab
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+access:
+  mode: open_with_agreement
+  instructions: Download compiled PV6.0.1 binary and MATLAB reconstruction code from
+    GitHub; contact Aurélien Trotier or Emeline Ribot at CRMSB Bordeaux to sign the
+    transfer agreement for publication use or source access.
+  request_channels:
+  - direct
+  - email
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: transfer_agreement_required
+distributions:
+- role: binary_download
+  url: https://github.com/CRMSB/PAPER_SG-BSSFP
+  reachability: public
+contact_ids:
+- aurelien-trotier
+- emeline-ribot
+citations:
+- bibkey: ribot2015sgbssfp
+  role: primary_method
+last_verified: '2026-12-02'

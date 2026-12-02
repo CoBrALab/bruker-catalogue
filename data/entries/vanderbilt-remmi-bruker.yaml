@@ -1,0 +1,68 @@
+id: vanderbilt-remmi-bruker
+title: REMMI-Bruker (remmiRARE, remmiFLASH & remmiWAVE Microstructure Suite)
+short_name: REMMI-Bruker
+categories:
+- pulse_sequence
+summary: NIH EB019980 preclinical microstructure pulse sequence suite combining 2D/3D
+  diffusion, multi-exponential T2, and selective-inversion-recovery qMT (remmiRARE),
+  2D/3D MGE (remmiFLASH), and gradient waveform measurement (remmiWAVE).
+research_group_ids:
+- remmi-vanderbilt
+included_methods:
+- remmiRARE
+- remmiFLASH
+- remmiWAVE
+modalities:
+- diffusion
+- t1_t2_relaxometry
+- magnetization_transfer
+- b0_b1_calibration
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+- flash_gre
+- mese_msme
+species_anatomy:
+- rodent_brain
+- ex_vivo_tissue
+- whole_body_preclinical
+tags:
+- multi_method_archive
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.0
+  - 6.0.1
+- generation: pv360
+  status: partial
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: unspecified
+access:
+  mode: request_access
+  instructions: Private GitHub source repository (remmi-toolbox/remmi-bruker). Contact
+    Kevin Harkins or Mark Does via remmi-toolbox.github.io to request repository access.
+  request_channels:
+  - email
+  delivery_method: private_github_repo
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: documentation
+  url: https://remmi-toolbox.github.io/
+  reachability: public
+- role: forum_topic
+  url: https://pci-community.com/t/1427
+  reachability: login_gated
+contact_ids:
+- kevin-harkins
+- mark-does
+family_id: vanderbilt-remmi
+last_verified: '2026-12-02'

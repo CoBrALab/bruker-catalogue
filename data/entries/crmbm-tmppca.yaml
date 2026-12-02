@@ -1,0 +1,47 @@
+id: crmbm-tmppca
+title: CRMBM tMPPCA (Tensor MP-PCA MRI Denoiser)
+short_name: tMPPCA
+categories:
+- software
+summary: Python and C++/Eigen implementation of Marchenko-Pastur PCA and tensor MP-PCA
+  denoising designed as a preprocessing companion to CRMBM DW-frEPI diffusion acquisitions.
+research_group_ids:
+- crmbm-marseille
+modalities:
+- diffusion
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+tags:
+- denoising
+- analysis
+- python
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone the public GitHub repository lsoustelle/tMPPCA.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/lsoustelle/tMPPCA
+  reachability: public
+contact_ids:
+- lucas-soustelle
+relations:
+- target_id: crmbm-dw-frepi
+  type: processes
+last_verified: '2026-12-02'

@@ -1,0 +1,68 @@
+id: frydman-spen-pv5
+title: SPEN for Bruker ParaVision 5 (Single/Multi-Slice SPEN & RASER)
+short_name: spen_for_bruker
+categories:
+- pulse_sequence
+summary: Original Bruker ParaVision 5.0/5.1 Spatiotemporal Encoding (SPEN) and RASER
+  ultrafast imaging sequences with diffusion/CEST weighting and online ParaVision
+  image/ADC reconstruction.
+research_group_ids:
+- frydman-weizmann
+included_methods:
+- SPEN
+- RASER
+modalities:
+- structural_anatomical
+- diffusion
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- spen_raser
+species_anatomy:
+- whole_body_preclinical
+- phantom_calibration
+tags:
+- online_recon
+- cpp_c
+paravision_support:
+- generation: pv5
+  status: tested
+  versions:
+  - '5.0'
+  - '5.1'
+  notes: Ships PV5.0/SPEN.ppg, PV5.1/SPEN.ppg, install script, and instructions.pdf.
+field_strength:
+  status: universal
+  hardware_notes: Chirp sweep and gradients scale with host scanner field.
+access:
+  mode: open_download
+  instructions: Download spen_for_bruker.zip from the Weizmann Frydman Group software
+    webpage (use the .zip archive, not the adjacent .7z link which points to a Varian
+    VNMRJ package).
+  request_channels:
+  - direct
+  delivery_method: direct_archive
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+known_upstream_caveats:
+- On the Frydman software page, the .7z link mistakenly targets a VNMRJ xSPEN package;
+  download spen_for_bruker.zip for Bruker ParaVision.
+distributions:
+- role: direct_archive
+  url: https://www.weizmann.ac.il/chemphys/Frydman_group/sites/chemphys.Frydman_group/files/uploads/Software/spen_for_bruker.zip
+  reachability: public
+- role: documentation
+  url: https://www.weizmann.ac.il/chembiophys/Frydman_group/software
+  reachability: public
+contact_ids:
+- tangi-roussel
+- lucio-frydman
+family_id: frydman-spen
+citations:
+- bibkey: beneliezer2011spen
+  role: primary_method
+last_verified: '2026-12-02'

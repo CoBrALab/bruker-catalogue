@@ -1,0 +1,48 @@
+id: frydman-pro-slam
+title: PRO-SLAM (MATLAB 13C CSI Reconstruction for Bruker Magnets)
+short_name: PRO-SLAM
+categories:
+- software
+summary: MATLAB package implementing PRO-SLAM spectral localization reconstruction
+  for 13C chemical-shift-imaging datasets acquired on Bruker MRI systems.
+research_group_ids:
+- frydman-weizmann
+modalities:
+- spectroscopy_mrsi
+- metabolic_dmi_hp
+platforms:
+- bruker_paravision
+nuclei:
+- 13C
+readouts:
+- csi_svs_spectroscopy
+tags:
+- reconstruction
+- analysis
+- matlab
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Download pro_slam_matlab_code.zip directly from the Weizmann Frydman
+    Group software webpage.
+  request_channels:
+  - direct
+  delivery_method: direct_archive
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: direct_archive
+  url: https://www.weizmann.ac.il/chemphys/Frydman_group/sites/chemphys.Frydman_group/files/uploads/Software/pro_slam_matlab_code.zip
+  reachability: public
+- role: documentation
+  url: https://www.weizmann.ac.il/chembiophys/Frydman_group/software
+  reachability: public
+contact_ids:
+- pro-slam-contact
+- lucio-frydman
+last_verified: '2026-12-02'

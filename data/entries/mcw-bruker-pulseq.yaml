@@ -1,0 +1,83 @@
+id: mcw-bruker-pulseq
+title: Native Bruker Pulseq Interpreter Method (bruker_pulseq)
+short_name: bruker_pulseq
+categories:
+- framework_template
+- pulse_sequence
+summary: Native ParaVision user method that reads and executes hardware-independent
+  Pulseq (.seq) files directly on Bruker scanners across PV6.0.1 and PV360.3.5/3.6
+  without separate PPG conversion.
+research_group_ids:
+- mcw-budde
+- pulseq-preclinical
+- crmsb-bordeaux
+included_methods:
+- bruker_pulseq
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+- pulseq_hardware_independent
+nuclei:
+- 1H
+- multi_nuclear
+readouts:
+- pulseq_arbitrary
+species_anatomy:
+- whole_body_preclinical
+- phantom_calibration
+tags:
+- pulseq
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: experimental
+  versions:
+  - 6.0.1
+- generation: pv360
+  status: experimental
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+  notes: First PV360 (3.5/3.6) collaborative release under PreclinicalPulseq private
+    repository announced Nov 2026 on PCI-Community /t/1208.
+field_strength:
+  status: universal
+access:
+  mode: request_access
+  instructions: Private Bruker user-method source repositories (mdbudde/bruker_pulseq_private
+    and PreclinicalPulseq/bruker_pulseq_private). Open an access-request issue on
+    mdbudde/bruker_pulseq_public or join PCI-Community topic /t/1208 with your GitHub
+    username.
+  request_channels:
+  - github_issue
+  - pci_forum
+  - email
+  delivery_method: private_github_repo
+  requires_pci_account: false
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+distributions:
+- role: documentation
+  url: https://github.com/mdbudde/bruker_pulseq_public
+  reachability: public
+  notes: Public access-request portal for the native Bruker Pulseq method.
+- role: forum_topic
+  url: https://pci-community.com/t/1208
+  reachability: login_gated
+  notes: PCI-Community collaborative Bruker Pulseq thread (updated Nov 2026).
+contact_ids:
+- matt-budde
+- aurelien-trotier
+family_id: pulseq-bruker
+relations:
+- target_id: pulseq-bruker-interpreter
+  type: alternative_to
+  notes: Native ParaVision method alternative to offline .seq-to-.ppg conversion.
+citations:
+- bibkey: layton2017pulseq
+  role: background_methodology
+- bibkey: chen2026pulseq
+  role: application
+last_verified: '2026-12-02'

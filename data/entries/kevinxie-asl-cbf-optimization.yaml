@@ -1,0 +1,46 @@
+id: kevinxie-asl-cbf-optimization
+title: ASL Optimization and CBF Visualization (SPIL Companion)
+short_name: asl-cbf-optimization
+categories:
+- software
+summary: MATLAB post-processing and cerebral blood flow (CBF) visualization scripts
+  companion to the JHU SPIL ASL perfusion sequence.
+research_group_ids:
+- jhu-xu
+- independent-contributors
+modalities:
+- perfusion_asl
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+species_anatomy:
+- rodent_brain
+tags:
+- analysis
+- viewer
+- matlab
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Clone the canonical renamed GitHub repository kevinxie06/asl-cbf-optimization
+    (formerly kevineix/ASL-Optimization-and-CBF-Visualization).
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/kevinxie06/asl-cbf-optimization
+  reachability: public
+  notes: Canonical URL after GitHub rename from kevineix/ASL-Optimization-and-CBF-Visualization.
+relations:
+- target_id: jhu-spil-asl
+  type: processes
+last_verified: '2026-12-02'

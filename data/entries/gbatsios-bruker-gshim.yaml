@@ -1,0 +1,45 @@
+id: gbatsios-bruker-gshim
+title: Multi-Slice Parallel 2-Animal MRI with Dynamic Gradient Shimming
+short_name: BrukerCode_Gshim
+categories:
+- pulse_sequence
+summary: MIT-licensed ParaVision 6.0.1 C source method (gba_MsliceSPECT_Gshim_trig)
+  implementing 2-slice selective parallel two-animal acquisition with triggered dynamic
+  gradient shimming before each acquisition.
+research_group_ids:
+- independent-contributors
+included_methods:
+- gba_MsliceSPECT_Gshim_trig
+modalities:
+- b0_b1_calibration
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+species_anatomy:
+- whole_body_preclinical
+tags:
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+field_strength:
+  status: unspecified
+access:
+  mode: open_download
+  instructions: Clone gbatsios/BrukerCode_Gshim into .../ParaVision/methods/src/ and
+    compile in Workspace Explorer.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: open_source
+distributions:
+- role: source_repo
+  url: https://github.com/gbatsios/BrukerCode_Gshim
+  reachability: public
+last_verified: '2026-12-02'

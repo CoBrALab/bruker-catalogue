@@ -1,0 +1,64 @@
+id: mcw-dwbir-rare-v4
+title: DWBIR-RARE v4 (Adiabatic BIR4/BIR8 Diffusion-Prepared FSE)
+short_name: mcw_dwBIR_RAREv4
+categories:
+- pulse_sequence
+summary: B1-insensitive adiabatic BIR4/BIR8 diffusion-prepared fast spin-echo sequence
+  with M0/M1/M2 motion compensation and gradient-reversal fat saturation for spinal
+  cord DWI at 9.4 T.
+research_group_ids:
+- mcw-budde
+included_methods:
+- mcw_dwBIR_RAREv4
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- rare_tse
+species_anatomy:
+- spinal_cord
+tags:
+- rf_shape_library
+- motion_correction
+- cpp_c
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+- generation: pv360
+  status: partial
+  subversions:
+  - pv360.3.6
+  notes: PV-360.3.6 release branch available in private repository.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+access:
+  mode: request_access
+  instructions: 'Private GitHub source repository. Request access via Discussion #1
+    on mdbudde/mcw_Preclinical_MRIsequences or contact Matthew Budde.'
+  request_channels:
+  - github_discussion
+  - email
+  delivery_method: private_github_repo
+licensing:
+  code_license: UNAUDITED
+  sequence_terms: bruker_pci
+strengths:
+- B1-insensitive adiabatic diffusion preparation with M0/M1/M2 motion compensation
+  and bundled tanhtanBIR4 wave files.
+distributions:
+- role: documentation
+  url: https://github.com/mdbudde/mcw_Preclinical_MRIsequences
+  reachability: public
+contact_ids:
+- matt-budde
+citations:
+- bibkey: lee2021dwbir
+  role: primary_method
+last_verified: '2026-12-02'

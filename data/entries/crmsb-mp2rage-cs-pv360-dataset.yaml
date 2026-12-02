@@ -1,0 +1,55 @@
+id: crmsb-mp2rage-cs-pv360-dataset
+title: CRMSB MP2RAGE-CS PV360 Bruker Raw Reference Dataset
+short_name: Zenodo 14046657
+categories:
+- reference_dataset
+summary: Public Bruker ParaVision 360 raw k-space dataset acquired with a_MP2RAGE_CS_360
+  for validating the CRMSB Julia MRIReco.jl compressed-sensing reconstruction pipeline.
+research_group_ids:
+- crmsb-bordeaux
+modalities:
+- t1_t2_relaxometry
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+species_anatomy:
+- mouse_brain
+tags:
+- validation_fixture
+- compressed_sensing
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.3.5
+  - pv360.3.6
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+access:
+  mode: open_download
+  instructions: Download directly from Zenodo record 14046657.
+  request_channels:
+  - direct
+  delivery_method: zenodo_osf
+licensing:
+  code_license: CC-BY-4.0
+  sequence_terms: not_applicable
+distributions:
+- role: zenodo_record
+  url: https://zenodo.org/records/14046657
+  reachability: public
+contact_ids:
+- aurelien-trotier
+relations:
+- target_id: crmsb-mp2rage-cs-pv360
+  type: validates
+citations:
+- bibkey: trotier2019mp2rage
+  role: dataset
+last_verified: '2026-12-02'

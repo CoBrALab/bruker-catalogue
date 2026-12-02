@@ -1,0 +1,40 @@
+id: sjtu-spen-lowfield
+title: SPEN Low-Field Reconstruction Toolbox (SPENlowfield)
+short_name: SPENlowfield
+categories:
+- software
+summary: MATLAB SPEN reconstruction scripts developed by the SJTU Zhang Group for
+  low-field MRI systems without parallel imaging.
+research_group_ids:
+- sjtu-zhang
+modalities:
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- spen_raser
+tags:
+- reconstruction
+- matlab
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone ZZgroupSJTU/SPENlowfield from GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/ZZgroupSJTU/SPENlowfield
+  reachability: public
+family_id: frydman-spen
+last_verified: '2026-12-02'
