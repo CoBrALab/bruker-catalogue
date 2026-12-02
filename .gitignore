@@ -1,0 +1,22 @@
+# Private Local Mirror — NEVER commit or publish
+binaries/
+
+# Local-only private contact details and outreach drafts — NEVER commit or publish
+.local/
+local-contacts.*
+outreach-local.*
+*.private.yml
+*.private.yaml
+*.private.json
+*.private.csv
+
+# Local scratchpads and planning drafts
+.scratch/
+
+# Tooling, environments, and OS artifacts
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.DS_Store
