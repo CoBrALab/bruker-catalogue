@@ -1,4 +1,16 @@
 # Audited publisher license overrides for data/publications-cache.json.
-# Only add a bibkey here after verifying a CC-BY or CC0 license directly on the
-# publisher landing page when Crossref, OpenAlex, and PMC disagree.
-overrides: {}
+# Record manual publisher landing-page audits here whenever Crossref, OpenAlex,
+# and PMC disagree:
+# - Set license_uri (CC-BY or CC0 URI) when the publisher confirms open CC-BY/CC0.
+# - Set decision: ineligible when the publisher confirms proprietary/non-CC-BY terms.
+overrides:
+  grandjean2023standardrat:
+    decision: ineligible
+    verified_date: "2026-12-02"
+    publisher_url: "https://www.nature.com/articles/s41593-023-01286-8"
+    notes: "Crossref vor/tdm springernature TDM URL and PMC10493189 permissions confirm non-CC-BY; OpenAlex primary_location falsely reported cc-by."
+  layton2017pulseq:
+    decision: ineligible
+    verified_date: "2026-12-02"
+    publisher_url: "https://onlinelibrary.wiley.com/doi/10.1002/mrm.26235"
+    notes: "Wiley MRM 2017 article carries proprietary Wiley TDM terms rather than CC-BY; OpenAlex primary_location falsely reported cc-by."

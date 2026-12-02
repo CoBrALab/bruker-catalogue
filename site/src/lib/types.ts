@@ -16,16 +16,19 @@ export type PvGeneration =
 
 export type PvStatus = 'tested' | 'partial' | 'experimental' | 'data_reader_only' | 'unknown';
 
-export type Pv360Subversion =
-  | 'pv360.1'
-  | 'pv360.2'
-  | 'pv360.3.1'
-  | 'pv360.3.2'
-  | 'pv360.3.3'
-  | 'pv360.3.5'
-  | 'pv360.3.6'
-  | 'pv360.3.7'
-  | 'pv360.unspecified';
+export const PV360_CONCRETE_SUBVERSIONS = [
+  'pv360.1',
+  'pv360.2',
+  'pv360.3.1',
+  'pv360.3.2',
+  'pv360.3.3',
+  'pv360.3.5',
+  'pv360.3.6',
+  'pv360.3.7',
+] as const;
+
+export type Pv360ConcreteSubversion = (typeof PV360_CONCRETE_SUBVERSIONS)[number];
+export type Pv360Subversion = Pv360ConcreteSubversion | 'pv360.unspecified';
 
 export type AccessMode =
   | 'open_download'
@@ -145,6 +148,7 @@ export interface ResolvedCitation {
   role: string;
   title: string;
   authors_short: string;
+  authors_all?: string;
   year: number;
   journal?: string;
   apa: string;

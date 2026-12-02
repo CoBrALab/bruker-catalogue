@@ -250,7 +250,17 @@ def validate_data_dir(data_dir: Path, *, strict_bibkeys: bool = False) -> list[s
                 if not isinstance(rec, dict):
                     errors.append(f"publications-overrides.yaml ({bkey}): record must be mapping")
                     continue
-                for req in ("license_uri", "verified_date", "publisher_url"):
+                decision = str(rec.get("decision", "")).strip().lower()
+                if decision and decision != "ineligible":
+                    errors.append(
+                        f"publications-overrides.yaml ({bkey}): unsupported decision '{decision}'"
+                    )
+                if decision != "ineligible" and not rec.get("license_uri"):
+                    errors.append(
+                        f"publications-overrides.yaml ({bkey}): missing required 'license_uri' "
+                        "(or set decision: ineligible)"
+                    )
+                for req in ("verified_date", "publisher_url"):
                     if not rec.get(req):
                         errors.append(
                             f"publications-overrides.yaml ({bkey}): missing required '{req}'"

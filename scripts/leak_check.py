@@ -113,6 +113,7 @@ def load_approved_emails(contacts_path: Path) -> set[str]:
     approved: set[str] = set()
     consent: str | None = None
     email: str | None = None
+    item_indent: int | None = None
 
     def flush() -> None:
         if consent == "approved" and email:
@@ -122,11 +123,18 @@ def load_approved_emails(contacts_path: Path) -> set[str]:
         stripped = raw_line.strip()
         if not stripped or stripped.startswith("#"):
             continue
+        indent = len(raw_line) - len(raw_line.lstrip(" "))
         if stripped.startswith("- "):
-            flush()
-            consent = None
-            email = None
-            stripped = stripped[2:].strip()
+            if item_indent is None:
+                item_indent = indent
+            if indent == item_indent:
+                flush()
+                consent = None
+                email = None
+                stripped = stripped[2:].strip()
+            else:
+                # Nested list item (for example, public_urls) inside the current contact
+                continue
         if ":" not in stripped:
             continue
         key, value = stripped.split(":", 1)
@@ -187,6 +195,55 @@ def read_repo_blob(repo_root: Path, rel_path: str) -> bytes:
 PRIVATE_FILENAME_PATTERN = re.compile(r"(^|/)[A-Za-z0-9_.-]+\.private\.[A-Za-z0-9_.-]+$")
 
 
+def _is_allowlisted_asset(rel_path: str, asset_allowlist: set[str]) -> bool:
+    """Match an asset path against scripts/asset-allowlist.txt across source and built dirs."""
+    if rel_path in asset_allowlist:
+        return True
+    for built_prefix in ("site/dist/", "dist-local/"):
+        if rel_path.startswith(built_prefix):
+            subpath = rel_path[len(built_prefix) :]
+            if f"site/public/{subpath}" in asset_allowlist:
+                return True
+    return False
+
+
+def _audit_file_content(
+    rel_path: str,
+    blob: bytes,
+    *,
+    asset_allowlist: set[str],
+    permitted_emails: set[str],
+    unescape_html: bool,
+    check_private_strings: bool,
+) -> list[str]:
+    """Check one file's extension, size limit, email addresses, and optional private strings."""
+    violations: list[str] = []
+    ext = has_forbidden_extension(rel_path)
+    if ext is not None:
+        violations.append(f"[forbidden-extension] {rel_path}: forbidden extension {ext}")
+
+    if len(blob) > MAX_FILE_BYTES and not _is_allowlisted_asset(rel_path, asset_allowlist):
+        violations.append(
+            f"[oversized-file] {rel_path}: {len(blob)} bytes exceeds {MAX_FILE_BYTES} bytes"
+        )
+
+    if b"\x00" not in blob:
+        text = blob.decode("utf-8", errors="replace")
+        for found_email in sorted(extract_emails(text, unescape_html=unescape_html)):
+            if found_email not in permitted_emails:
+                violations.append(
+                    f"[unapproved-email] {rel_path}: unapproved email address {found_email}"
+                )
+        if check_private_strings:
+            for label, pattern in PRIVATE_STRING_PATTERNS:
+                if pattern.search(text):
+                    violations.append(
+                        f"[private-path-string] {rel_path}: contains forbidden pattern {label}"
+                    )
+
+    return violations
+
+
 def check_repo_scope(repo_root: Path) -> list[str]:
     """Audit tracked and staged repository files."""
     violations: list[str] = []
@@ -204,23 +261,18 @@ def check_repo_scope(repo_root: Path) -> list[str]:
                 violations.append(f"[forbidden-path] {normalized}: tracked under {prefix}")
         if PRIVATE_FILENAME_PATTERN.search(normalized):
             violations.append(f"[forbidden-path] {normalized}: matches *.private.*")
-        ext = has_forbidden_extension(normalized)
-        if ext is not None:
-            violations.append(f"[forbidden-extension] {normalized}: forbidden extension {ext}")
 
         blob = read_repo_blob(repo_root, rel_path)
-        if len(blob) > MAX_FILE_BYTES and normalized not in asset_allowlist:
-            violations.append(
-                f"[oversized-file] {normalized}: {len(blob)} bytes exceeds {MAX_FILE_BYTES} bytes"
+        violations.extend(
+            _audit_file_content(
+                normalized,
+                blob,
+                asset_allowlist=asset_allowlist,
+                permitted_emails=permitted_emails,
+                unescape_html=False,
+                check_private_strings=False,
             )
-
-        if b"\x00" not in blob:
-            text = blob.decode("utf-8", errors="replace")
-            for found_email in sorted(extract_emails(text)):
-                if found_email not in permitted_emails:
-                    violations.append(
-                        f"[unapproved-email] {normalized}: unapproved email address {found_email}"
-                    )
+        )
 
     return violations
 
@@ -244,31 +296,16 @@ def check_published_scope(repo_root: Path, targets: list[Path]) -> list[str]:
             except ValueError:
                 rel_display = file_path.as_posix()
 
-            ext = has_forbidden_extension(rel_display)
-            if ext is not None:
-                violations.append(f"[forbidden-extension] {rel_display}: forbidden extension {ext}")
-
-            blob = file_path.read_bytes()
-            if len(blob) > MAX_FILE_BYTES and rel_display not in asset_allowlist:
-                violations.append(
-                    f"[oversized-file] {rel_display}: {len(blob)} bytes exceeds "
-                    f"{MAX_FILE_BYTES} bytes"
+            violations.extend(
+                _audit_file_content(
+                    rel_display,
+                    file_path.read_bytes(),
+                    asset_allowlist=asset_allowlist,
+                    permitted_emails=approved_emails,
+                    unescape_html=True,
+                    check_private_strings=True,
                 )
-
-            if b"\x00" not in blob:
-                text = blob.decode("utf-8", errors="replace")
-                for found_email in sorted(extract_emails(text, unescape_html=True)):
-                    if found_email not in approved_emails:
-                        violations.append(
-                            f"[unapproved-email] {rel_display}: unapproved email address "
-                            f"{found_email}"
-                        )
-                for label, pattern in PRIVATE_STRING_PATTERNS:
-                    if pattern.search(text):
-                        violations.append(
-                            f"[private-path-string] {rel_display}: contains forbidden pattern "
-                            f"{label}"
-                        )
+            )
 
     return violations
 

@@ -166,5 +166,22 @@ const bugUrl = buildIssueUrl('bug');
         </div>
       </div>
     </footer>
+
+    <script is:inline>
+      document.querySelectorAll('.copy-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var text = btn.getAttribute('data-copy-text') || '';
+          var orig = btn.textContent;
+          if (navigator.clipboard && text) {
+            navigator.clipboard.writeText(text).then(function () {
+              btn.textContent = 'Copied!';
+              setTimeout(function () {
+                btn.textContent = orig;
+              }, 1600);
+            });
+          }
+        });
+      });
+    </script>
   </body>
 </html>

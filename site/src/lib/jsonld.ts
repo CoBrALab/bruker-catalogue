@@ -51,6 +51,7 @@ export function buildEntryJsonLd(
     };
   });
   const primaryDist = entry.distributions.find((d) => d.reachability === 'public')?.url;
+  const schemaType = entrySchemaType(entry);
 
   return {
     '@context': 'https://schema.org',
@@ -63,14 +64,19 @@ export function buildEntryJsonLd(
         ],
       },
       {
-        '@type': entrySchemaType(entry),
+        '@type': schemaType,
         name: entry.title,
         description: entry.summary,
         url: entryUrl,
         dateModified: entry.last_verified,
         creator: creators,
         keywords: [...entry.categories, ...entry.modalities, ...entry.tags],
-        ...(primaryDist ? { codeRepository: primaryDist, sameAs: primaryDist } : {}),
+        ...(primaryDist
+          ? {
+              ...(schemaType === 'SoftwareSourceCode' ? { codeRepository: primaryDist } : {}),
+              sameAs: primaryDist,
+            }
+          : {}),
         ...(entry.citations.length > 0
           ? {
               citation: entry.citations.map((c) => c.apa),

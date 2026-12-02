@@ -43,8 +43,8 @@ body:
   - type: input
     id: research-group
     attributes:
-      label: Research Group / Lab / Organization
-      description: Laboratory, principal investigator, institution, and country (or "Independent contributor").
+      label: Research Group / Organization
+      description: Research Group, principal investigator, institution, and country (or "Independent contributor").
     validations:
       required: true
 
@@ -52,7 +52,7 @@ body:
     id: distributions
     attributes:
       label: Public Distribution URLs
-      description: Links to public GitHub repositories, Zenodo/OSF archives, lab webpages, or Bruker PCI-Community topic URLs (omit private 404 URLs).
+      description: Links to public GitHub repositories, Zenodo/OSF archives, Research Group webpages, or Bruker PCI-Community topic URLs (omit private 404 URLs).
     validations:
       required: true
 
@@ -88,7 +88,7 @@ body:
     id: access-instructions
     attributes:
       label: Access Instructions
-      description: How a researcher downloads or requests access (public repo, web form, GitHub Discussion/Issue, PCI-Community thread). Do not paste third-party emails.
+      description: How a researcher downloads or requests access (public Distribution / repository, web form, GitHub Discussion/Issue, PCI-Community thread). Do not paste third-party emails.
     validations:
       required: true
 

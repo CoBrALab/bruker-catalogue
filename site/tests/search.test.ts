@@ -86,6 +86,7 @@ function makeFixturePayload(): CataloguePayload {
             role: 'primary_method',
             title: 'Compressed-Sensing MP2RAGE',
             authors_short: 'Trotier et al.',
+            authors_all: 'Trotier, Aurelien J.; Lefrancois, William; Ribot, Emeline J.; Miraux, Sylvain',
             year: 2019,
             apa: 'Trotier et al. (2019).',
             bibtex: '@article{trotier2019mp2rage, title={MP2RAGE}}',
@@ -201,6 +202,14 @@ describe('MRI tokenizer and search engine', () => {
       filters: engine.emptyFilters(),
     });
     expect(fuzzy.results.map((e) => e.id)).toEqual(['frydman-dmi-ssfp']);
+
+    // Co-authors and senior authors beyond the first author must match in Tier 2.5
+    const coauthor = engine.query({
+      q: 'Miraux',
+      sort: 'relevance',
+      filters: engine.emptyFilters(),
+    });
+    expect(coauthor.results.map((e) => e.id)).toEqual(['crmsb-mp2rage-cs-pv360']);
   });
 
   it('formats concise PV360 sub-version ranges and deduplicates filtered BibTeX', () => {

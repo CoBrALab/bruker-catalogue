@@ -2,18 +2,16 @@ import { defineConfig } from 'astro/config';
 import preact from '@astrojs/preact';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import { assertLocalPreviewAllowed, isLocalPreviewEnv } from './src/lib/buildMode.mjs';
 
-const isLocalPreview = process.env.INCLUDE_LOCAL_CONTACTS === '1';
-const isCi =
-  (process.env.CI ?? '').toLowerCase() === 'true' || process.env.CI === '1';
-const isPublicBuild = process.env.PUBLIC_BUILD === '1';
-
-if (isLocalPreview && (isCi || isPublicBuild)) {
-  console.error(
-    'FATAL: Local Preview Build (INCLUDE_LOCAL_CONTACTS=1) cannot run when CI=true or PUBLIC_BUILD=1.'
-  );
+try {
+  assertLocalPreviewAllowed(process.env);
+} catch (err) {
+  console.error(`FATAL: ${err instanceof Error ? err.message : String(err)}`);
   process.exit(1);
 }
+
+const isLocalPreview = isLocalPreviewEnv(process.env);
 
 export default defineConfig({
   site: 'https://cobralab.github.io',

@@ -18,7 +18,7 @@ import sys
 import time
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Any, Protocol
+from typing import Any, Literal, Protocol
 from urllib.parse import quote, urlparse
 
 import httpx
@@ -58,9 +58,21 @@ class HttpCheckResult:
     error: str | None = None
 
 
+FindingSeverity = Literal["failure", "warning", "info"]
+
+
+@dataclass(frozen=True)
+class UrlTarget:
+    source: str
+    url: str
+    reachability: str = "public"
+    dist_status: str = "active"
+    last_verified: str | None = None
+
+
 @dataclass(frozen=True)
 class LinkFinding:
-    severity: str  # "failure" | "warning" | "info"
+    severity: FindingSeverity
     kind: str
     source: str
     url: str
@@ -225,16 +237,17 @@ def _extract_iso_date(value: Any) -> str | None:
 
 
 def _check_single_url(
+    target: UrlTarget,
     *,
-    source: str,
-    url: str,
-    reachability: str,
-    dist_status: str,
-    last_verified: str | None,
     client: LinkCheckClient,
     findings: list[LinkFinding],
 ) -> tuple[bool, bool]:
     """Return (checked, skipped_login_gated)."""
+    source = target.source
+    url = target.url
+    reachability = target.reachability
+    dist_status = target.dist_status
+    last_verified = target.last_verified
     if reachability == "login_gated":
         return (False, True)
 
@@ -383,8 +396,7 @@ def _check_single_url(
 def run_link_checks(data_dir: Path, *, client: LinkCheckClient) -> LinkCheckReport:
     """Execute link checks across entries, groups, contacts, and references.bib."""
     findings: list[LinkFinding] = []
-    total_checked = 0
-    skipped_login = 0
+    targets: list[UrlTarget] = []
 
     entries_dir = data_dir / "entries"
     for entry_path in sorted(entries_dir.glob("*.yaml")) if entries_dir.is_dir() else []:
@@ -396,17 +408,15 @@ def run_link_checks(data_dir: Path, *, client: LinkCheckClient) -> LinkCheckRepo
         for dist in entry.get("distributions") or []:
             if not isinstance(dist, dict) or not dist.get("url"):
                 continue
-            checked, skipped = _check_single_url(
-                source=f"entry:{eid}",
-                url=str(dist["url"]),
-                reachability=str(dist.get("reachability", "public")),
-                dist_status=str(dist.get("status", "active")),
-                last_verified=last_verified,
-                client=client,
-                findings=findings,
+            targets.append(
+                UrlTarget(
+                    source=f"entry:{eid}",
+                    url=str(dist["url"]),
+                    reachability=str(dist.get("reachability", "public")),
+                    dist_status=str(dist.get("status", "active")),
+                    last_verified=last_verified,
+                )
             )
-            total_checked += int(checked)
-            skipped_login += int(skipped)
 
     groups_path = data_dir / "groups.yaml"
     if groups_path.is_file():
@@ -418,17 +428,7 @@ def run_link_checks(data_dir: Path, *, client: LinkCheckClient) -> LinkCheckRepo
             for field in ("homepage_url", "portal_url"):
                 url = group.get(field)
                 if url:
-                    checked, skipped = _check_single_url(
-                        source=f"group:{gid}:{field}",
-                        url=str(url),
-                        reachability="public",
-                        dist_status="active",
-                        last_verified=None,
-                        client=client,
-                        findings=findings,
-                    )
-                    total_checked += int(checked)
-                    skipped_login += int(skipped)
+                    targets.append(UrlTarget(source=f"group:{gid}:{field}", url=str(url)))
 
     contacts_path = data_dir / "contacts.yaml"
     if contacts_path.is_file():
@@ -438,17 +438,14 @@ def run_link_checks(data_dir: Path, *, client: LinkCheckClient) -> LinkCheckRepo
                 continue
             cid = str(contact.get("contact_id", "unknown"))
             for url in contact.get("public_urls") or []:
-                checked, skipped = _check_single_url(
-                    source=f"contact:{cid}",
-                    url=str(url),
-                    reachability="public",
-                    dist_status="active",
-                    last_verified=None,
-                    client=client,
-                    findings=findings,
-                )
-                total_checked += int(checked)
-                skipped_login += int(skipped)
+                targets.append(UrlTarget(source=f"contact:{cid}", url=str(url)))
+
+    total_checked = 0
+    skipped_login = 0
+    for target in targets:
+        checked, skipped = _check_single_url(target, client=client, findings=findings)
+        total_checked += int(checked)
+        skipped_login += int(skipped)
 
     bib_path = data_dir / "references.bib"
     if bib_path.is_file():

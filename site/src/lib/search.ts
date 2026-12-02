@@ -1,14 +1,15 @@
 import MiniSearch from 'minisearch';
-import type {
-  CatalogueEntry,
-  CataloguePayload,
-  EntryCategory,
-  FacetFilters,
-  FacetKey,
-  FacetOptionCount,
-  PvSupportRecord,
-  SearchState,
-  SortMode,
+import {
+  PV360_CONCRETE_SUBVERSIONS,
+  type CatalogueEntry,
+  type CataloguePayload,
+  type EntryCategory,
+  type FacetFilters,
+  type FacetKey,
+  type FacetOptionCount,
+  type PvSupportRecord,
+  type SearchState,
+  type SortMode,
 } from './types';
 import { ALL_FACETS, PRIMARY_FACETS, SECONDARY_FACETS, emptyFilters } from './urlState';
 
@@ -37,17 +38,14 @@ export const CATEGORY_LABELS: Record<EntryCategory, string> = {
   hardware_cad: 'Hardware & CAD',
 };
 
+const PV360_SUBVERSION_LABELS: Record<string, string> = Object.fromEntries(
+  PV360_CONCRETE_SUBVERSIONS.map((sv) => [sv, sv.toUpperCase()])
+);
+
 export const STATIC_LABELS: Record<string, string> = {
   ...CATEGORY_LABELS,
   pv360: 'PV360 (all)',
-  'pv360.3.7': 'PV360.3.7',
-  'pv360.3.6': 'PV360.3.6',
-  'pv360.3.5': 'PV360.3.5',
-  'pv360.3.3': 'PV360.3.3',
-  'pv360.3.2': 'PV360.3.2',
-  'pv360.3.1': 'PV360.3.1',
-  'pv360.2': 'PV360.2',
-  'pv360.1': 'PV360.1',
+  ...PV360_SUBVERSION_LABELS,
   'pv360.unspecified': 'PV360 (unspecified)',
   pv7: 'PV7',
   pv6: 'PV6',
@@ -76,14 +74,7 @@ const CANONICAL_ORDERS: Partial<Record<FacetKey, string[]>> = {
   ],
   pv: [
     'pv360',
-    'pv360.3.7',
-    'pv360.3.6',
-    'pv360.3.5',
-    'pv360.3.3',
-    'pv360.3.2',
-    'pv360.3.1',
-    'pv360.2',
-    'pv360.1',
+    ...[...PV360_CONCRETE_SUBVERSIONS].reverse(),
     'pv360.unspecified',
     'pv7',
     'pv6',
@@ -96,16 +87,7 @@ const CANONICAL_ORDERS: Partial<Record<FacetKey, string[]>> = {
   nucleus: ['1H', '2H', '13C', '15N', '19F', '23Na', '31P', '129Xe', 'multi_nuclear'],
 };
 
-const PV360_SORT_ORDER = [
-  'pv360.1',
-  'pv360.2',
-  'pv360.3.1',
-  'pv360.3.2',
-  'pv360.3.3',
-  'pv360.3.5',
-  'pv360.3.6',
-  'pv360.3.7',
-];
+const PV360_SORT_ORDER: readonly string[] = PV360_CONCRETE_SUBVERSIONS;
 
 /** Preserve MRI symbols and version tokens such as T1, T2*, B1+, 31P, 19F, 2H, PV360.3.3 */
 export function mriTokenize(text: string): string[] {
@@ -204,7 +186,6 @@ interface SearchDoc {
 export interface SearchEngineResult {
   results: CatalogueEntry[];
   facetCounts: Record<FacetKey, FacetOptionCount[]>;
-  scoreById: Map<string, number>;
 }
 
 export interface CatalogueSearchEngine {
@@ -257,7 +238,7 @@ export function createSearchEngine(payload: CataloguePayload): CatalogueSearchEn
       ...(entry.field_strength.values_tesla?.map((v) => `${v}T`) ?? []),
     ].join(' ');
 
-    const authors = entry.citations.map((c) => c.authors_short).join(' ');
+    const authors = entry.citations.map((c) => c.authors_all || c.authors_short).join(' ');
     const citeTitles = entry.citations.map((c) => c.title).join(' ');
     const meshTerms = entry.citations.flatMap((c) => c.mesh_terms).join(' ');
     const abstracts = entry.citations
@@ -409,7 +390,7 @@ export function createSearchEngine(payload: CataloguePayload): CatalogueSearchEn
         }
       });
 
-      return { results: sorted, facetCounts, scoreById };
+      return { results: sorted, facetCounts };
     },
   };
 }

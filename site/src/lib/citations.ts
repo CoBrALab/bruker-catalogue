@@ -7,6 +7,7 @@ export interface ParsedBibEntry {
   raw: string;
   title: string;
   authorsShort: string;
+  authorsAll: string;
   year: number;
   journal?: string;
   doi?: string;
@@ -74,6 +75,15 @@ function parseFields(body: string): Record<string, string> {
   return fields;
 }
 
+function formatAuthorsAll(authorField: string): string {
+  if (!authorField) return '';
+  return authorField
+    .split(/\s+and\s+/i)
+    .map((p) => cleanBibValue(p))
+    .filter((p) => p.length > 0 && p.toLowerCase() !== 'others')
+    .join('; ');
+}
+
 function formatAuthorsShort(authorField: string): string {
   if (!authorField) return '';
   const parts = authorField
@@ -122,6 +132,7 @@ export function parseBibtexMap(bibText: string): Map<string, ParsedBibEntry> {
       raw,
       title: cleanBibValue(fields.title ?? bibkey),
       authorsShort: formatAuthorsShort(fields.author ?? ''),
+      authorsAll: formatAuthorsAll(fields.author ?? ''),
       year: Number.isFinite(yearNum) ? yearNum : 0,
       journal: cleanBibValue(fields.journal ?? fields.booktitle ?? fields.publisher ?? '') || undefined,
       doi: cleanBibValue(fields.doi ?? '') || undefined,

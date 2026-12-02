@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { AccessBadge, CategoryBadge, ConsentBadge } from '../../components/Badges';
 import { loadCatalogue, resolveVisibleContactEmail } from '../../lib/catalogue';
 import { buildEntryJsonLd } from '../../lib/jsonld';
 import { buildIssueUrl, canonicalUrl, withBase } from '../../lib/paths';
-import { CATEGORY_LABELS, STATIC_LABELS, formatPvBadgeLabel } from '../../lib/search';
+import { STATIC_LABELS, formatPvBadgeLabel } from '../../lib/search';
 import type { CatalogueEntry } from '../../lib/types';
 
 export function getStaticPaths() {
@@ -93,23 +94,12 @@ const indexHref = withBase('/');
     <section class="rounded-xl border border-border bg-panel p-6 shadow-xs space-y-4">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div class="flex flex-wrap items-center gap-1.5">
-          {
-            entry.categories.map((cat) => (
-              <span class="rounded-md border border-sky-200 bg-sky-50 px-2.5 py-0.5 text-xs font-semibold text-sky-900">
-                {CATEGORY_LABELS[cat]}
-              </span>
-            ))
-          }
+          {entry.categories.map((cat) => <CategoryBadge category={cat} />)}
         </div>
-        <span
-          class="rounded-md border border-border-strong bg-subtle px-2.5 py-0.5 text-xs font-medium text-ink"
-        >
-          {
-            entry.access.requires_pci_account
-              ? 'Requires Bruker PCI-Community account'
-              : labelFor(entry.access.mode)
-          }
-        </span>
+        <AccessBadge
+          mode={entry.access.mode}
+          requiresPciAccount={entry.access.requires_pci_account}
+        />
       </div>
 
       <div>
@@ -262,6 +252,11 @@ const indexHref = withBase('/');
               {entry.field_strength.values_tesla && (
                 <span class="block text-[11px] text-ink-faint">
                   {entry.field_strength.values_tesla.map((v) => `${v} T`).join(', ')}
+                </span>
+              )}
+              {entry.field_strength.range_tesla && (
+                <span class="block text-[11px] text-ink-faint">
+                  Range: {entry.field_strength.range_tesla.min}–{entry.field_strength.range_tesla.max} T
                 </span>
               )}
               {entry.field_strength.hardware_notes && (
@@ -521,7 +516,6 @@ const indexHref = withBase('/');
                     <button
                       type="button"
                       data-copy-text={cite.apa}
-                      data-copy-label="APA citation"
                       class="copy-btn rounded border border-border-strong bg-panel px-2 py-1 text-[11px] font-medium text-ink-muted hover:text-accent cursor-pointer"
                     >
                       Copy Citation
@@ -529,7 +523,6 @@ const indexHref = withBase('/');
                     <button
                       type="button"
                       data-copy-text={cite.bibtex}
-                      data-copy-label={`BibTeX (${cite.bibkey})`}
                       class="copy-btn rounded border border-border-strong bg-panel px-2 py-1 text-[11px] font-medium text-ink-muted hover:text-accent cursor-pointer"
                     >
                       Copy BibTeX
@@ -568,6 +561,16 @@ const indexHref = withBase('/');
                       class="text-accent hover:underline"
                     >
                       PMC Full Text ({cite.pmcid}) ↗
+                    </a>
+                  )}
+                  {cite.oa_url && cite.oa_url !== cite.doi_url && cite.oa_url !== cite.pmc_url && (
+                    <a
+                      href={cite.oa_url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-accent hover:underline"
+                    >
+                      Open Access Copy ↗
                     </a>
                   )}
                 </div>
@@ -625,11 +628,7 @@ const indexHref = withBase('/');
                   <div class="flex flex-wrap items-center gap-2">
                     <span class="font-bold text-ink">{contact.name}</span>
                     {contact.role && <span class="text-ink-muted">· {contact.role}</span>}
-                    {payload.local_preview && (
-                      <span class="rounded border border-amber-300 bg-amber-100 px-1.5 py-0.5 font-mono text-[10px] font-semibold uppercase text-amber-900">
-                        Consent: {contact.contact_consent}
-                      </span>
-                    )}
+                    {payload.local_preview && <ConsentBadge consent={contact.contact_consent} />}
                   </div>
                   {contact.affiliation && <p class="text-ink-muted">{contact.affiliation}</p>}
                   {vis.email ? (
@@ -675,7 +674,7 @@ const indexHref = withBase('/');
     </section>
   </main>
 
-  {/* Tiny (<1 KiB) zero-dependency browser helper for Back navigation and clipboard copy */}
+  {/* Tiny zero-dependency helper for native Back navigation */}
   <script is:inline define:vars={{ indexHref }}>
     (function () {
       var back = document.getElementById('back-to-catalogue');
@@ -695,20 +694,6 @@ const indexHref = withBase('/');
           } catch (_) {}
         });
       }
-      document.querySelectorAll('.copy-btn').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var text = btn.getAttribute('data-copy-text') || '';
-          var orig = btn.textContent;
-          if (navigator.clipboard && text) {
-            navigator.clipboard.writeText(text).then(function () {
-              btn.textContent = 'Copied!';
-              setTimeout(function () {
-                btn.textContent = orig;
-              }, 1600);
-            });
-          }
-        });
-      });
     })();
   </script>
 </BaseLayout>

@@ -172,3 +172,34 @@ def test_published_scope_ignores_email_allowlist_and_blocks_private_paths(tmp_pa
     assert "/home/" in output
     assert "/Users/" in output
     assert "file://" in output
+
+
+def test_approved_email_survives_nested_lists_and_built_public_assets_honor_allowlist(
+    tmp_path: Path,
+) -> None:
+    repo = init_git_repo(tmp_path)
+    (repo / "data" / "contacts.yaml").write_text(
+        "\n".join(
+            [
+                "contacts:",
+                "  - contact_id: nested-ok",
+                "    name: Nested Author",
+                "    contact_consent: approved",
+                "    public_urls:",
+                "      - https://example.org/profile",
+                "    email: fixture-approved@example.org",
+            ]
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    (repo / "scripts" / "asset-allowlist.txt").write_text(
+        "site/public/large-hero.png\n", encoding="utf-8"
+    )
+    dist = repo / "site" / "dist"
+    dist.mkdir(parents=True)
+    (dist / "large-hero.png").write_bytes(b"\x00" * (1024 * 1024 + 10))
+    (dist / "index.html").write_text("<p>fixture-approved@example.org</p>\n", encoding="utf-8")
+
+    result = run_leak_check(repo, "--scope", "published", "site/dist")
+    assert result.returncode == 0, result.stdout + result.stderr

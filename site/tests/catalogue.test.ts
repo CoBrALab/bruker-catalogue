@@ -164,9 +164,36 @@ describe('Catalogue build loader, dual-build guard, citations, and JSON-LD', () 
     const repoRoot = createTempRepo();
     try {
       const pub = loadCatalogue({ repoRoot, localPreview: false });
-      const ld = buildEntryJsonLd(pub.entries[0], pub.groups, 'https://cobralab.github.io/bruker-catalogue');
-      expect(JSON.stringify(ld)).toContain('SoftwareSourceCode');
-      expect(JSON.stringify(ld)).toContain('BreadcrumbList');
+      const softwareEntry = {
+        ...pub.entries[0],
+        distributions: [
+          { role: 'source_repo', url: 'https://github.com/example/demo', reachability: 'public' as const },
+        ],
+      };
+      const softwareLd = buildEntryJsonLd(
+        softwareEntry,
+        pub.groups,
+        'https://cobralab.github.io/bruker-catalogue'
+      );
+      expect(JSON.stringify(softwareLd)).toContain('SoftwareSourceCode');
+      expect(JSON.stringify(softwareLd)).toContain('BreadcrumbList');
+      expect(JSON.stringify(softwareLd)).toContain('codeRepository');
+
+      const datasetLd = buildEntryJsonLd(
+        { ...softwareEntry, categories: ['reference_dataset'] },
+        pub.groups,
+        'https://cobralab.github.io/bruker-catalogue'
+      );
+      expect(JSON.stringify(datasetLd)).toContain('Dataset');
+      expect(JSON.stringify(datasetLd)).not.toContain('codeRepository');
+
+      const cadLd = buildEntryJsonLd(
+        { ...softwareEntry, categories: ['hardware_cad'] },
+        pub.groups,
+        'https://cobralab.github.io/bruker-catalogue'
+      );
+      expect(JSON.stringify(cadLd)).toContain('CreativeWork');
+      expect(JSON.stringify(cadLd)).not.toContain('codeRepository');
     } finally {
       rmSync(repoRoot, { recursive: true, force: true });
     }

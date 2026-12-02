@@ -17,7 +17,7 @@ import time
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any, Protocol
+from typing import Any, Literal, Protocol
 from urllib.parse import quote
 
 import httpx
@@ -54,10 +54,12 @@ class CrossrefRecord:
     abstract: str | None
 
 
+LicenseClassification = Literal["eligible", "ineligible", "conflict", "unknown"]
+
+
 @dataclass(frozen=True)
 class OpenAlexRecord:
     primary_license: str | None
-    best_oa_license: str | None
     oa_url: str | None
     abstract: str | None
     pmid: str | None = None
@@ -94,7 +96,9 @@ def normalize_license_uri(raw: str | None) -> str | None:
     return None
 
 
-def classify_openalex_primary_license(primary_license: str | None) -> tuple[str, str | None]:
+def classify_openalex_primary_license(
+    primary_license: str | None,
+) -> tuple[LicenseClassification, str | None]:
     """Classify OpenAlex primary_location.license without consulting best_oa_location."""
     if not primary_license:
         return ("unknown", None)
@@ -109,7 +113,9 @@ def classify_openalex_primary_license(primary_license: str | None) -> tuple[str,
     return ("ineligible", primary_license)
 
 
-def classify_license_uris(uris: list[str]) -> tuple[str, str | None, list[str]]:
+def classify_license_uris(
+    uris: list[str],
+) -> tuple[LicenseClassification, str | None, list[str]]:
     """Classify a list of published license URIs into eligible, ineligible, conflict, or unknown."""
     eligible: list[str] = []
     ineligible: list[str] = []
@@ -329,7 +335,6 @@ class HttpScholarlyClient:
         if not data:
             return None
         primary = data.get("primary_location") or {}
-        best_oa = data.get("best_oa_location") or {}
         oa_info = data.get("open_access") or {}
         ids = data.get("ids") or {}
 
@@ -341,7 +346,6 @@ class HttpScholarlyClient:
         oa_url = oa_info.get("oa_url") or primary.get("landing_page_url")
         return OpenAlexRecord(
             primary_license=primary.get("license"),
-            best_oa_license=best_oa.get("license"),
             oa_url=oa_url if isinstance(oa_url, str) else None,
             abstract=_reconstruct_openalex_abstract(data.get("abstract_inverted_index")),
             pmid=pmid if pmid and pmid.isdigit() else None,
@@ -470,12 +474,15 @@ def evaluate_publication(
         "pmc_permissions": "proprietary_notice" if pmc_prop else pmc_status,
     }
 
+    override_decision = str(override.get("decision", "")).strip().lower() if override else ""
     override_uri = normalize_license_uri(str(override.get("license_uri", ""))) if override else None
     verified_uri: str | None = None
     license_status = "not_eligible"
     license_conflict = False
 
-    if override_uri:
+    if override_decision == "ineligible":
+        license_status = "override_ineligible"
+    elif override_uri:
         verified_uri = override_uri
         license_status = "override_cc_by"
     elif not bib.doi and not pmid:

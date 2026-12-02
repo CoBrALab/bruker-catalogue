@@ -37,7 +37,7 @@ jobs:
           python3 -m pip install -e ./scripts
 
       - name: Validate structured catalogue data
-        run: python3 scripts/validate.py --data-dir data
+        run: python3 scripts/validate.py --data-dir data --strict-bibkeys
 
       - name: Run pre-build repository leak check
         run: python3 scripts/leak_check.py --scope repo

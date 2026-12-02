@@ -646,13 +646,13 @@
       "bibkey": "grandjean2023standardrat",
       "doi": "10.1038/s41593-023-01286-8",
       "doi_url": "https://doi.org/10.1038/s41593-023-01286-8",
-      "license_conflict": true,
+      "license_conflict": false,
       "license_sources": {
         "crossref": "ineligible",
         "openalex_primary": "eligible",
         "pmc_permissions": "ineligible"
       },
-      "license_status": "conflict_omitted",
+      "license_status": "override_ineligible",
       "mesh_terms": [
         "Rats",
         "Animals",
@@ -1032,13 +1032,13 @@
       "bibkey": "layton2017pulseq",
       "doi": "10.1002/mrm.26235",
       "doi_url": "https://doi.org/10.1002/mrm.26235",
-      "license_conflict": true,
+      "license_conflict": false,
       "license_sources": {
         "crossref": "ineligible",
         "openalex_primary": "eligible",
         "pmc_permissions": "unknown"
       },
-      "license_status": "conflict_omitted",
+      "license_status": "override_ineligible",
       "mesh_terms": [
         "Equipment Design",
         "Image Interpretation, Computer-Assisted",

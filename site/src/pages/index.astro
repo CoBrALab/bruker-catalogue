@@ -1,10 +1,11 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { AccessBadge, CategoryBadge } from '../components/Badges';
 import CatalogueBrowser from '../components/CatalogueBrowser';
 import { loadCatalogue } from '../lib/catalogue';
 import { buildCatalogJsonLd } from '../lib/jsonld';
 import { canonicalUrl, withBase } from '../lib/paths';
-import { CATEGORY_LABELS, STATIC_LABELS, formatPvBadgeLabel } from '../lib/search';
+import { formatPvBadgeLabel } from '../lib/search';
 
 const payload = loadCatalogue();
 const jsonLd = buildCatalogJsonLd(canonicalUrl('/'), payload.entries.length);
@@ -43,16 +44,13 @@ const jsonLd = buildCatalogJsonLd(canonicalUrl('/'), payload.entries.length);
                 <div class="flex flex-wrap items-center justify-between gap-1.5 text-[11px]">
                   <div class="flex flex-wrap gap-1">
                     {entry.categories.slice(0, 2).map((cat) => (
-                      <span class="rounded border border-border bg-subtle px-2 py-0.5 font-medium text-ink">
-                        {CATEGORY_LABELS[cat]}
-                      </span>
+                      <CategoryBadge category={cat} compact />
                     ))}
                   </div>
-                  <span class="rounded border border-border px-2 py-0.5 text-ink-muted">
-                    {entry.access.requires_pci_account
-                      ? 'Requires Bruker PCI-Community account'
-                      : (STATIC_LABELS[entry.access.mode] ?? entry.access.mode)}
-                  </span>
+                  <AccessBadge
+                    mode={entry.access.mode}
+                    requiresPciAccount={entry.access.requires_pci_account}
+                  />
                 </div>
                 <h2 class="text-base font-bold">
                   <a

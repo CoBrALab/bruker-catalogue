@@ -95,25 +95,21 @@ def make_fake_client() -> FakeScholarlyClient:
         openalex={
             "10.1038/s41598-023-47301-7": OpenAlexRecord(
                 primary_license="cc-by",
-                best_oa_license="cc-by",
                 oa_url="https://www.nature.com/articles/s41598-023-47301-7",
                 abstract="CC-BY abstract from OpenAlex.",
             ),
             "10.1002/mrm.99999": OpenAlexRecord(
                 primary_license=None,
-                best_oa_license="cc-by",
                 oa_url="https://repo.example.org/preprint",
                 abstract="Repository copy abstract must be ignored.",
             ),
             "10.1002/nbm.88888": OpenAlexRecord(
                 primary_license="cc-by-nc",
-                best_oa_license="cc-by-nc",
                 oa_url="https://example.org/nc",
                 abstract="NC abstract.",
             ),
             "10.1002/mrm.26235": OpenAlexRecord(
                 primary_license="cc-by",
-                best_oa_license="cc-by",
                 oa_url="https://onlinelibrary.wiley.com/doi/10.1002/mrm.26235",
                 abstract="Pulseq abstract from OpenAlex.",
             ),
@@ -204,3 +200,21 @@ def test_refresh_honors_audited_override_for_license_conflict(tmp_path: Path) ->
     assert rec["license_conflict"] is False
     assert rec["verbatim_abstract"] is not None
     assert rec["verbatim_abstract"]["license_uri"] == "https://creativecommons.org/licenses/by/4.0/"
+
+
+def test_refresh_honors_audited_ineligible_override_to_clear_conflict(tmp_path: Path) -> None:
+    bib_path = tmp_path / "references.bib"
+    bib_path.write_text(SAMPLE_BIB, encoding="utf-8")
+    overrides = {
+        "conflict2017pulseq": {
+            "decision": "ineligible",
+            "verified_date": "2026-12-02",
+            "publisher_url": "https://onlinelibrary.wiley.com/doi/10.1002/mrm.26235",
+        }
+    }
+
+    cache = build_publication_cache(bib_path, overrides=overrides, client=make_fake_client())
+    rec = cache["publications"]["conflict2017pulseq"]
+    assert rec["license_conflict"] is False
+    assert rec["license_status"] == "override_ineligible"
+    assert rec["verbatim_abstract"] is None
