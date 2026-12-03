@@ -4,8 +4,10 @@ import {
   buildFilteredBibtex,
   createSearchEngine,
   expandIndexTerms,
+  formatModalityBadgeLabel,
   formatPvBadgeLabel,
   mriTokenize,
+  selectCardModalities,
 } from '../src/lib/search';
 import { parseSearchParams, serializeSearchParams } from '../src/lib/urlState';
 
@@ -45,6 +47,11 @@ function makeFixturePayload(): CataloguePayload {
       'pv360.3.7': 'PV360.3.7',
       open_download: 'Open Download',
       open_with_agreement: 'Open with Agreement',
+    },
+    vocab_short_labels: {
+      cest: 'CEST',
+      t1_t2_relaxometry: 'Relaxometry',
+      metabolic_dmi_hp: 'Metabolic',
     },
     vocab_aliases: {
       t1_t2_relaxometry: ['T2*', 'MP2RAGE'],
@@ -222,6 +229,43 @@ describe('MRI tokenizer and search engine', () => {
     );
     const bib = buildFilteredBibtex(makeFixturePayload().entries);
     expect(bib.match(/@article\{trotier2019mp2rage/g)?.length).toBe(1);
+  });
+
+  it('selects concise card modalities, hides general_multi_modality when specific modalities exist, and formats short labels', () => {
+    expect(
+      selectCardModalities([
+        'general_multi_modality',
+        'diffusion',
+        'fmri_functional',
+        't1_t2_relaxometry',
+      ])
+    ).toEqual({
+      visible: ['diffusion', 'fmri_functional'],
+      overflow: ['t1_t2_relaxometry'],
+    });
+    expect(selectCardModalities(['general_multi_modality'])).toEqual({
+      visible: ['general_multi_modality'],
+      overflow: [],
+    });
+    expect(selectCardModalities(['cest', 'cest', 'diffusion'])).toEqual({
+      visible: ['cest', 'diffusion'],
+      overflow: [],
+    });
+    expect(
+      formatModalityBadgeLabel(
+        't1_t2_relaxometry',
+        { t1_t2_relaxometry: 'Relaxometry' },
+        { t1_t2_relaxometry: 'T1 / T2 / T2* Relaxometry' }
+      )
+    ).toBe('Relaxometry');
+    expect(
+      formatModalityBadgeLabel(
+        'cest',
+        {},
+        { cest: 'CEST / Saturation Transfer' }
+      )
+    ).toBe('CEST / Saturation Transfer');
+    expect(formatModalityBadgeLabel('unknown_mod', {}, {})).toBe('unknown_mod');
   });
 
   it('round-trips URLSearchParams for query, sort, group, and multi-value facets', () => {

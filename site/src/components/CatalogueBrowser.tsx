@@ -9,10 +9,12 @@ import {
   countActiveFilters,
   createSearchEngine,
   emptyFilters,
+  formatModalityBadgeLabel,
+  selectCardModalities,
 } from '../lib/search';
 import { parseSearchParams, serializeSearchParams } from '../lib/urlState';
 import type { CataloguePayload, FacetKey, SearchState, SortMode } from '../lib/types';
-import { AccessBadge, CategoryBadge, ConsentBadge, PvBadge } from './Badges';
+import { AccessBadge, CategoryBadge, ConsentBadge, ModalityBadge, PvBadge } from './Badges';
 
 const FACET_PREVIEW_LIMIT = 6;
 const QUICK_TRY_TOKENS = ['T2*', 'PV360', 'CEST', '2H', 'Pulseq', 'pvraw', 'CAD'];
@@ -407,6 +409,10 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
                   ? payload.contacts[entry.contact_ids[0]]
                   : null;
                 const entryHref = withBase(`/entries/${entry.id}/`, baseUrl);
+                const cardModalities = selectCardModalities(entry.modalities);
+                const overflowModalityLabels = cardModalities.overflow.map(
+                  (mod) => payload.vocab_labels[mod] ?? mod
+                );
 
                 return (
                   <article
@@ -463,6 +469,29 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
                       </p>
 
                       <div class="flex flex-wrap items-center gap-1.5 pt-0.5">
+                        {cardModalities.visible.map((mod) => (
+                          <ModalityBadge
+                            key={mod}
+                            label={formatModalityBadgeLabel(
+                              mod,
+                              payload.vocab_short_labels,
+                              payload.vocab_labels
+                            )}
+                            fullLabel={payload.vocab_labels[mod] ?? mod}
+                            active={searchState.filters.modality.includes(mod)}
+                            onClick={() => handleToggleFacet('modality', mod)}
+                          />
+                        ))}
+                        {cardModalities.overflow.length > 0 && (
+                          <a
+                            href={entryHref}
+                            title={overflowModalityLabels.join(', ')}
+                            aria-label={`${cardModalities.overflow.length} more modalities: ${overflowModalityLabels.join(', ')}`}
+                            class="relative z-10 rounded border border-sky-200 bg-accent-soft/60 px-1.5 py-0.5 text-[10px] font-medium text-accent hover:bg-sky-200/70"
+                          >
+                            +{cardModalities.overflow.length}
+                          </a>
+                        )}
                         {entry.paravision_support.map((pv, idx) => (
                           <PvBadge key={idx} pv={pv} />
                         ))}

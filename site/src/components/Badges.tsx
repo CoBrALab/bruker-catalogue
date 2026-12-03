@@ -70,6 +70,46 @@ export function AccessBadge({
   );
 }
 
+export function ModalityBadge({
+  label,
+  fullLabel,
+  active = false,
+  onClick,
+}: {
+  label: string;
+  fullLabel: string;
+  active?: boolean;
+  onClick?: () => void;
+}) {
+  const baseClasses =
+    'inline-flex max-w-full items-center rounded border px-1.5 py-0.5 text-[11px] font-medium';
+  if (onClick) {
+    const interactiveClasses = active
+      ? 'border-accent bg-accent text-white hover:bg-accent/90'
+      : 'border-sky-200 bg-accent-soft text-accent hover:bg-sky-200/80 hover:border-accent/40';
+    return (
+      <button
+        type="button"
+        onClick={onClick}
+        aria-pressed={active}
+        title={
+          active
+            ? `${fullLabel} (active filter — click to remove)`
+            : `${fullLabel} — click to filter by modality`
+        }
+        class={`relative z-10 cursor-pointer transition-colors ${baseClasses} ${interactiveClasses}`}
+      >
+        <span>{label}</span>
+      </button>
+    );
+  }
+  return (
+    <span title={fullLabel} class={`${baseClasses} border-sky-200 bg-accent-soft text-accent`}>
+      <span>{label}</span>
+    </span>
+  );
+}
+
 export function PvBadge({ pv }: { pv: PvSupportRecord }) {
   const dot =
     pv.status === 'tested'

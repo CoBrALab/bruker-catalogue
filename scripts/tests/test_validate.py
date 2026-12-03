@@ -23,7 +23,14 @@ def make_valid_dataset(tmp_path: Path) -> Path:
     (data_dir / "vocabularies.yaml").write_text(
         yaml.safe_dump(
             {
-                "modalities": [{"slug": "cest", "label": "CEST", "aliases": ["Z-spectrum"]}],
+                "modalities": [
+                    {
+                        "slug": "cest",
+                        "label": "CEST / Saturation Transfer",
+                        "short_label": "CEST",
+                        "aliases": ["Z-spectrum"],
+                    }
+                ],
                 "readouts": [{"slug": "rare", "label": "RARE"}],
                 "species_anatomy": [{"slug": "mouse_brain", "label": "Mouse brain"}],
                 "tags": [{"slug": "reconstruction", "label": "Reconstruction"}],
@@ -224,3 +231,15 @@ def test_validate_rejects_additional_properties_and_orphan_bibkeys_in_strict_mod
     extra_res = run_validate(data_dir)
     assert extra_res.returncode != 0
     assert "unexpected_extra" in extra_res.stdout + extra_res.stderr
+
+
+def test_validate_rejects_empty_vocab_short_label(tmp_path: Path) -> None:
+    data_dir = make_valid_dataset(tmp_path)
+    vocab_path = data_dir / "vocabularies.yaml"
+    vocab_data = yaml.safe_load(vocab_path.read_text(encoding="utf-8"))
+    vocab_data["modalities"][0]["short_label"] = ""
+    vocab_path.write_text(yaml.safe_dump(vocab_data), encoding="utf-8")
+
+    result = run_validate(data_dir)
+    assert result.returncode != 0
+    assert "vocabularies.yaml" in result.stdout + result.stderr

@@ -247,6 +247,35 @@ function titleMatchMultiplier(
   return 1;
 }
 
+export const CARD_MODALITY_LIMIT = 2;
+const GENERAL_MODALITY_SLUG = 'general_multi_modality';
+
+export interface CardModalitiesResult {
+  visible: string[];
+  overflow: string[];
+}
+
+export function selectCardModalities(
+  modalities: readonly string[],
+  limit = CARD_MODALITY_LIMIT
+): CardModalitiesResult {
+  const unique = Array.from(new Set(modalities));
+  const specific = unique.filter((slug) => slug !== GENERAL_MODALITY_SLUG);
+  const effective = specific.length > 0 ? specific : unique;
+  return {
+    visible: effective.slice(0, limit),
+    overflow: effective.slice(limit),
+  };
+}
+
+export function formatModalityBadgeLabel(
+  slug: string,
+  vocabShortLabels?: Record<string, string>,
+  vocabLabels?: Record<string, string>
+): string {
+  return vocabShortLabels?.[slug] ?? vocabLabels?.[slug] ?? slug;
+}
+
 export function formatPvBadgeLabel(pv: PvSupportRecord): string {
   if (pv.generation !== 'pv360') {
     if (pv.generation === 'pv6' && pv.versions?.length === 1 && pv.versions[0].startsWith('6.')) {

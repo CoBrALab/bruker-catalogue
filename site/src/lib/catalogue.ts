@@ -158,9 +158,11 @@ function loadPrivateEmailOverlay(repoRoot: string, localPreview: boolean): Map<s
 
 function buildVocabMaps(vocabRaw: Vocabularies): {
   vocab_labels: Record<string, string>;
+  vocab_short_labels: Record<string, string>;
   vocab_aliases: Record<string, string[]>;
 } {
   const vocab_labels: Record<string, string> = { ...STATIC_LABELS };
+  const vocab_short_labels: Record<string, string> = {};
   const vocab_aliases: Record<string, string[]> = {};
   for (const list of [
     vocabRaw.modalities,
@@ -170,12 +172,15 @@ function buildVocabMaps(vocabRaw: Vocabularies): {
   ]) {
     for (const term of list) {
       vocab_labels[term.slug] = term.label;
+      if (term.short_label) {
+        vocab_short_labels[term.slug] = term.short_label;
+      }
       if (term.aliases && term.aliases.length > 0) {
         vocab_aliases[term.slug] = term.aliases;
       }
     }
   }
-  return { vocab_labels, vocab_aliases };
+  return { vocab_labels, vocab_short_labels, vocab_aliases };
 }
 
 function resolveContacts(
@@ -332,7 +337,7 @@ export function loadCatalogue(options: LoadOptions = {}): CataloguePayload {
   assertValid('contacts.yaml', validators.contacts, contactsRaw);
 
   const privateEmailById = loadPrivateEmailOverlay(repoRoot, localPreview);
-  const { vocab_labels, vocab_aliases } = buildVocabMaps(vocabRaw);
+  const { vocab_labels, vocab_short_labels, vocab_aliases } = buildVocabMaps(vocabRaw);
   const groups = Object.fromEntries(groupsRaw.groups.map((g) => [g.id, g]));
   const contacts = resolveContacts(contactsRaw.contacts, privateEmailById, localPreview);
 
@@ -367,6 +372,7 @@ export function loadCatalogue(options: LoadOptions = {}): CataloguePayload {
     groups,
     contacts,
     vocab_labels,
+    vocab_short_labels,
     vocab_aliases,
   };
 

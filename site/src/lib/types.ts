@@ -197,6 +197,7 @@ export interface ResearchGroup {
 export interface VocabTerm {
   slug: string;
   label: string;
+  short_label?: string;
   aliases?: string[];
   description?: string;
 }
@@ -247,5 +248,6 @@ export interface CataloguePayload {
   groups: Record<string, ResearchGroup>;
   contacts: Record<string, ResolvedContact>;
   vocab_labels: Record<string, string>;
+  vocab_short_labels: Record<string, string>;
   vocab_aliases: Record<string, string[]>;
 }
