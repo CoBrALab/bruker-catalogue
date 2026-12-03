@@ -1,26 +1,53 @@
 id: bruker-official-pv360-standard-datasets
-title: Bruker Official PV360 Standard Datasets (3.5, 3.6 & 3.7)
+title: Bruker Official PV360 Standard MRI Phantom Datasets (3.5, 3.6 & 3.7)
 short_name: Bruker PV360 Std Datasets
 categories:
 - reference_dataset
-summary: Official Bruker BioSpin ParaVision 360.3.5, 3.6, and 3.7 standard reference
-  datasets distributed via the login-gated PCI-Community portal for validating readers,
-  converters, and institutional workflows.
+summary: Official Bruker BioSpin phantom reference suite on the login-gated PCI-Community
+  portal providing 38 versioned .PvDataset zip archives across 17 standard MRI and
+  MRS protocol rows (FLASH, RARE, MSME, MGE, EPI, EPIDTI, UTE3D, PRESS) in ParaVision
+  360 v3.5, v3.6, and v3.7 to support third-party reader and converter maintenance.
 research_group_ids:
 - bruker-official
+included_methods:
+- T1_FLASH
+- T1_FLASH_3D
+- T1_FLASH_3D_iso
+- T2_TurboRARE
+- T1_RARE
+- T2map_MSME
+- T2star_map_MGE
+- T2star_map_MGE_mod_pos
+- T2star_map_MGE_mod_all
+- T2star_FID_EPI
+- DTI_EPI_seg_30dir_sat
+- DTI_EPI_seg_30dir_sat_multi
+- UTE3D
+- PRESS_1H
 modalities:
 - general_multi_modality
 - structural_anatomical
+- t1_t2_relaxometry
 - diffusion
+- fmri_functional
+- ute_zte_short_t2
 - spectroscopy_mrsi
 platforms:
 - bruker_paravision
 nuclei:
 - 1H
+readouts:
+- flash_gre
+- rare_tse
+- mese_msme
+- epi
+- ute_radial
+- csi_svs_spectroscopy
 species_anatomy:
 - phantom_calibration
 tags:
 - validation_fixture
+- converter_reader
 paravision_support:
 - generation: pv360
   status: data_reader_only
@@ -28,24 +55,48 @@ paravision_support:
   - pv360.3.5
   - pv360.3.6
   - pv360.3.7
+  notes: Portal table provides 11 archives for PV360.3.5, 13 for PV360.3.6, and 14
+    for PV360.3.7 (38 zip archives containing .PvDataset folders).
 field_strength:
   status: unspecified
 access:
   mode: login_gated_forum
-  instructions: Log in to the Bruker PCI-Community forum and follow the official standard
-    dataset portal links in topic /t/988 (also cross-referenced in /t/915).
+  instructions: Sign in with a Bruker PCI-Community account and open the Standard
+    ParaVision Datasets table on bruker.com (also discussed in PCI-Community forum
+    topics /t/988 and /t/915).
   request_channels:
   - pci_forum
-  delivery_method: forum_attachment
+  delivery_method: direct_archive
   requires_pci_account: true
 licensing:
   code_license: UNAUDITED
   sequence_terms: bruker_pci
+  notes: Distributed by Bruker BioSpin through the authenticated PCI-Community portal
+    for third-party tool validation.
+usage_notes: Covers 2D/3D FLASH (including POCS partial Fourier, zero-filling, elliptical
+  encoding, and OrthoReformating in v3.7), 2D T1/T2 RARE, MSME T2 mapping, MGE T2*
+  mapping (standard, positiveReadOutEchoes, and allEchoes), FID-EPI, 4-segment 30-direction
+  single- and two-shell DTI-EPI, 128^3 UTE3D, and 1H PRESS SVS (2048 points).
+known_upstream_caveats:
+- On the Bruker portal table, row 1 (T1_FLASH) links the PV360.3.5 column to pv-3-6/1_T1_FLASH.zip
+  instead of a pv-3-5 archive.
+- No field strength, phantom model, file sizes, or pre-PV360.3.5 datasets are listed
+  on the portal table.
+relations:
+- target_id: pv360-std-data-cecilyen
+  type: alternative_to
+  notes: Independent public GitHub PV360 v3.6 phantom dataset archive that does not
+    require a Bruker PCI-Community login.
 distributions:
+- role: download_portal
+  url: https://www.bruker.com/protected/en/services/communities/pci-community/paravision-versions/paravision-standard-datasets.html
+  reachability: login_gated
+  notes: Official Bruker protected portal hosting the ParaVision 360 v3.5, v3.6, and
+    v3.7 Standard MRI Datasets table (38 zip archives).
 - role: forum_topic
   url: https://pci-community.com/t/988
   reachability: login_gated
 - role: forum_topic
   url: https://pci-community.com/t/915
   reachability: login_gated
-last_verified: '2026-12-02'
+last_verified: '2026-12-03'

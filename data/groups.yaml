@@ -50,8 +50,10 @@ groups:
   city: Ettlingen
   country: DE
   homepage_url: https://pci-community.com/
-  notes: Official Bruker ParaVision 360 protocols, standard reference datasets, ISA templates, and LCModel
-    utility scripts shared on PCI-Community.
+  portal_url: https://www.bruker.com/protected/en/services/communities/pci-community.html
+  notes: Official Bruker ParaVision 360 protocols, standard phantom datasets (v3.5–3.7), 220-entry PV360
+    updates matrix, software archive, ISA templates, and LCModel utility scripts shared via the Bruker
+    PCI-Community portal and forum.
 - id: caltech-shapiro
   name: Shapiro Lab / Gaensbauer (Caltech)
   short_name: Caltech Shapiro
