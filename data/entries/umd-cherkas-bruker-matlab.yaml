@@ -1,0 +1,39 @@
+id: umd-cherkas-bruker-matlab
+title: Chercas/Bruker (MATLAB Readers for Bruker 2dseq, FID, CSFlash & Trigger Logs)
+short_name: Chercas/Bruker
+categories:
+- software
+summary: Collection of standalone MATLAB reader functions for Bruker ParaVision 2dseq, raw FID, compressed-sensing
+  FLASH (read_CSFlash_data.m), acqp, method, reco, visu_pars, physiological trigger logs, and NIfTI export.
+research_group_ids:
+- umd-cherkas
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- flash_gre
+tags:
+- converter_reader
+- compressed_sensing
+- physio_monitoring
+- matlab
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+  notes: Reads ParaVision 2dseq, fid, acqp, method, reco, visu_pars, and trigger files.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/Chercas/Bruker.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file is present in the upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/Chercas/Bruker
+  reachability: public
+last_verified: '2026-12-03'

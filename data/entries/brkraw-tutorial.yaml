@@ -1,0 +1,43 @@
+id: brkraw-tutorial
+title: brkraw-tutorial (Official BrkRaw Python API Notebooks & Git-LFS Example Bruker Data)
+short_name: brkraw-tutorial
+categories:
+- framework_template
+- reference_dataset
+summary: Official BrkRaw Jupyter notebook tutorials demonstrating the modern BrkRaw Python API, orientation
+  unwrap vs. subject pose RAS reorientation, and CLI workflows using bundled Git-LFS Bruker example datasets.
+research_group_ids:
+- unc-camri-brkraw
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- converter_reader
+- bids
+- validation_fixture
+- python
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/BrkRaw/brkraw-tutorial.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file is present in the upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/BrkRaw/brkraw-tutorial
+  reachability: public
+last_verified: '2026-12-03'

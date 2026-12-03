@@ -1,0 +1,58 @@
+id: openneuro-ds007100-awake-mouse-fmri
+title: 'OpenNeuro ds007100: Awake Mouse Resting-State fMRI & RARE T2w Dataset (9.4 T Bruker, N=82)'
+short_name: OpenNeuro ds007100
+categories:
+- reference_dataset
+summary: CC0 BIDS reference dataset on OpenNeuro containing awake mouse resting-state fMRI and anatomical
+  RARE T2w scans from 82 mice across Technion (N=52, ParaVision 5.1) and Columbia (N=30) on 9.4 T Bruker
+  BioSpin systems (Winter-Nelson et al., PNAS 2026).
+research_group_ids:
+- technion-columbia-kahn
+modalities:
+- fmri_functional
+- structural_anatomical
+platforms:
+- bruker_paravision
+readouts:
+- epi
+- rare_tse
+tags:
+- bids
+- validation_fixture
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+  versions:
+  - '5.1'
+  notes: Technion cohort (N=52) reconstructed in Bruker ParaVision 5.1; full 82-mouse cohort shared in
+    BIDS.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: '9.4 T Bruker BioSpin (Technion: 86 mm quadrature Tx + 20 mm surface loop Rx; Columbia:
+    9.4 T Bruker BioSpin).'
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/OpenNeuroDatasets/ds007100.
+  delivery_method: public_repo
+licensing:
+  code_license: CC0-1.0
+  sequence_terms: not_applicable
+  notes: dataset_description.json declares CC0 license.
+distributions:
+- role: archive
+  url: https://github.com/OpenNeuroDatasets/ds007100
+  reachability: public
+- role: download_portal
+  url: https://openneuro.org/datasets/ds007100
+  reachability: public
+  notes: OpenNeuro dataset landing page.
+last_verified: '2026-12-03'
+nuclei:
+- 1H
+species_anatomy:
+- mouse_brain
+citations:
+- bibkey: winternelson2026aging
+  role: primary_method

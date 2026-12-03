@@ -1,0 +1,53 @@
+id: openneuro-ds006746-mouse-memri-117t
+title: 'OpenNeuro ds006746: Longitudinal 3D RARE Mn(II)-Enhanced Mouse Brain MRI (11.7 T Bruker, N=24)'
+short_name: OpenNeuro ds006746
+categories:
+- reference_dataset
+summary: CC0 BIDS reference dataset on OpenNeuro containing longitudinal 3D RARE Mn(II)-enhanced T1w MRI
+  scans of 24 C57BL/6J mice across five timepoints acquired on an 11.7 T Bruker Avance DRX500 (Uselman
+  et al., PNAS 2025).
+research_group_ids:
+- caltech-unm-bearer
+modalities:
+- structural_anatomical
+- dce_dsc_contrast
+platforms:
+- bruker_paravision
+readouts:
+- rare_tse
+tags:
+- bids
+- validation_fixture
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+  notes: Acquired on an 11.7 T Bruker Avance DRX500 and shared in BIDS v1.10.0.
+field_strength:
+  status: verified
+  values_tesla:
+  - 11.7
+  hardware_notes: 11.7 T Bruker Avance DRX500 scanner (Caltech / UNM).
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/OpenNeuroDatasets/ds006746.
+  delivery_method: public_repo
+licensing:
+  code_license: CC0-1.0
+  sequence_terms: not_applicable
+  notes: dataset_description.json declares CC0 license.
+distributions:
+- role: archive
+  url: https://github.com/OpenNeuroDatasets/ds006746
+  reachability: public
+- role: download_portal
+  url: https://openneuro.org/datasets/ds006746
+  reachability: public
+  notes: OpenNeuro dataset landing page.
+last_verified: '2026-12-03'
+nuclei:
+- 1H
+species_anatomy:
+- mouse_brain
+citations:
+- bibkey: uselman2025adversity
+  role: primary_method

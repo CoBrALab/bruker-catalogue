@@ -1,0 +1,48 @@
+id: brkraw-niseg
+title: niseg (BrkRaw Plugin-Based Rodent MRI Brain-Mask Segmentation GUI & CLI)
+short_name: niseg
+categories:
+- software
+summary: MIT-licensed desktop GUI and CLI environment from the BrkRaw organization for training, evaluating,
+  and running rodent MRI brain-mask segmentation plugins, including pre-trained 3D SmallUNet models for
+  Bruker SORDINO and preclinical scans.
+research_group_ids:
+- unc-camri-brkraw
+modalities:
+- structural_anatomical
+- fmri_functional
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- analysis
+- deep_learning
+- viewer
+- qc
+- python
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+  notes: Ships pre-trained 3D brain-mask models including a Bruker SORDINO ZTE model.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/BrkRaw/niseg.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: not_applicable
+  notes: pyproject.toml declares MIT license.
+distributions:
+- role: source_repo
+  url: https://github.com/BrkRaw/niseg
+  reachability: public
+last_verified: '2026-12-03'
+species_anatomy:
+- rodent_brain
+- mouse_brain
+- rat_brain

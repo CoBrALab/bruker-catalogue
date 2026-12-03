@@ -1,0 +1,37 @@
+id: cabeen-parsebruker
+title: parsebruker (Python Bruker ParaVision Method-File to JSON Converter)
+short_name: parsebruker
+categories:
+- software
+summary: MIT-licensed Python command-line tool that parses Bruker ParaVision method parameter files into
+  structured JSON for downstream neuroimaging pipelines.
+research_group_ids:
+- independent-contributors
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- converter_reader
+- utility_script
+- python
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+  notes: Parses Bruker ParaVision JCAMP-DX method files into JSON.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/cabeen/parsebruker.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/cabeen/parsebruker
+  reachability: public
+last_verified: '2026-12-03'

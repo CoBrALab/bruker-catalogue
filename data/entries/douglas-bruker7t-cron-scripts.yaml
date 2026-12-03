@@ -1,0 +1,43 @@
+id: douglas-bruker7t-cron-scripts
+title: Douglas CIC bruker7t-cron-scripts (ParaVision 7 T Console Backup & CryoMech Monitoring)
+short_name: bruker7t-cron-scripts
+categories:
+- software
+- protocol
+summary: Production Linux crontab automation scripts from the Douglas Research Centre CIC 7 T Bruker scanner
+  covering daily ParaVision dataset archiving/pruning, weekly ParaVision configuration backups, CryoMech
+  CryoProbe CPA monitoring, and Stratocore usage tracking.
+research_group_ids:
+- douglas-cic
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- utility_script
+- qc
+- python
+paravision_support:
+- generation: pv6
+  status: tested
+  notes: Production console automation deployed on the Douglas CIC 7 T Bruker host.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: Douglas CIC 7 T Bruker BioSpec console with CryoMech CryoProbe.
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/DouglasNeuroInformatics/bruker7t-cron-scripts.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file is present in the upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/DouglasNeuroInformatics/bruker7t-cron-scripts
+  reachability: public
+last_verified: '2026-12-03'

@@ -1,0 +1,37 @@
+id: bernstein-bruker2nifti
+title: Bruker2NIFTI (Python Bruker ParaVision to NIfTI Converter)
+short_name: Bruker2NIFTI
+categories:
+- software
+summary: Standalone Python converter and I/O module for converting Bruker ParaVision MRI study directories
+  into NIfTI volumes.
+research_group_ids:
+- independent-contributors
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- converter_reader
+- python
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+  notes: Converts Bruker MRI scan folders to NIfTI in Python.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/adambernstein1492/Bruker2NIFTI.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file is present in the upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/adambernstein1492/Bruker2NIFTI
+  reachability: public
+last_verified: '2026-12-03'

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "publications": {
     "alves2026mrs4brain": {
       "bibkey": "alves2026mrs4brain",
@@ -4466,6 +4466,34 @@
         "text": "Carotid-cavernous fistula (CCF) is a rare complication after transsphenoidal surgery with only 10 cases published (Ahuja et al., 1992; Cinar et al., 2013; Cossu et al., 2020; Dolenc et al., 1999; Kalia et al., 2009; Karaman et al., 2009; Kocer et al., 2002; Koitschev et al., 2006; Pigott et al., 1989; Takahashi et al., 1969). Intraoperative findings vary from unrecognized events to life-threatening hemorrhages. We provide a description of the management of an acute CCF occurring during sphenoidotomy in a patient with pituitary apoplexy. Osteotomy performed in the rostrum resulted in a fracture, which extended toward the intracavernous carotid artery. Bleeding was managed with mechanical compression. Endovascular treatment allowed closure of the fistula through transarterial coiling and glue. Arterial patency was preserved and the patient had no new neurological deficit. Drilling should be considered over osteotomy for the anterior sphenoidotomy. The video can be found here: https://youtu.be/0Me23xIVeNI."
       }
     },
+    "uselman2025adversity": {
+      "bibkey": "uselman2025adversity",
+      "doi": "10.1073/pnas.2506140122",
+      "doi_url": "https://doi.org/10.1073/pnas.2506140122",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "ineligible",
+        "pmc_permissions": "ineligible"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Animals",
+        "Magnetic Resonance Imaging",
+        "Mice",
+        "Brain",
+        "Male",
+        "Stress, Psychological",
+        "Female",
+        "Mice, Inbred C57BL"
+      ],
+      "oa_url": "https://doi.org/10.1073/pnas.2506140122",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12557525/",
+      "pmcid": "PMC12557525",
+      "pmid": "41105711",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41105711/",
+      "verbatim_abstract": null
+    },
     "varma2015ihmt": {
       "bibkey": "varma2015ihmt",
       "doi": "10.1002/mrm.25174",
@@ -4897,6 +4925,81 @@
         "nlm_courtesy_required": false,
         "source_api": "openalex",
         "text": "Magnetic Resonance Spectroscopy (MRS) allows the measurement of small molecules (metabolites) in the body without the use of harmful radiation. Based on the same basic principles and technology behind Magnetic Resonance Imaging (MRI), most modern MRI scanners are also capable of acquiring MRS -making the technique highly suited to a number of clinical applications (Oz et al. (2014)). Despite the success of MRS in the research environment, clinical translation has proven slow due to a number of technical and practical reasons, with challenges associated with reliable data processing and analysis having particular importance (Wilson et al. (2019)). The spant (SPectroscopy ANalysis Tools) package has been developed to: (1) provide open-source implementations of traditional and modern MRS processing and analysis techniques for routine analysis (Near et al. (2021)) and (2) aid the development, validation and comparison of new algorithms and analysis pipelines."
+      }
+    },
+    "windschuh2015b1cest": {
+      "bibkey": "windschuh2015b1cest",
+      "doi": "10.1002/nbm.3283",
+      "doi_url": "https://doi.org/10.1002/nbm.3283",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Adult",
+        "Algorithms",
+        "Artifacts",
+        "Biomarkers, Tumor",
+        "Brain Neoplasms",
+        "Female",
+        "Humans",
+        "Image Enhancement",
+        "Magnetic Resonance Imaging",
+        "Male",
+        "Middle Aged",
+        "Molecular Imaging",
+        "Reproducibility of Results",
+        "Sensitivity and Specificity"
+      ],
+      "oa_url": "https://doi.org/10.1002/nbm.3283",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "25788155",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/25788155/",
+      "verbatim_abstract": null
+    },
+    "winternelson2026aging": {
+      "bibkey": "winternelson2026aging",
+      "doi": "10.1073/pnas.2527522123",
+      "doi_url": "https://doi.org/10.1073/pnas.2527522123",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [
+        "Humans",
+        "Male",
+        "Female",
+        "Animals",
+        "Mice",
+        "Magnetic Resonance Imaging",
+        "Brain",
+        "Aging",
+        "Adolescent",
+        "Young Adult",
+        "Adult",
+        "Middle Aged",
+        "Aged",
+        "Aged, 80 and over",
+        "Connectome"
+      ],
+      "oa_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2527522123",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13037878/",
+      "pmcid": "PMC13037878",
+      "pmid": "41894329",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41894329/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Winter-Nelson, Ezra (2026), Proceedings of the National Academy of Sciences of the United States of America, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Human aging is marked by progressive reorganization of large-scale functional brain networks; these brain network changes have been linked to cognitive decline and disease vulnerability. Conversely, while mice have served as powerful models for understanding the molecular and cellular changes that occur over the lifespan, an absence of precise characterization of age-related changes in large-scale functional brain network organization has limited cross-species translational insights. Here, using densely sampled resting-state functional MRI data acquired cross-sectionally and longitudinally in awake mice over a broad range of adulthood (n = 82; 3 to 20 mo), we describe organizational features and age-related alterations of the mouse's functional connectome. Mouse resting-state functional connectivity recapitulates known functional circuits, demonstrating the organizational validity of these signals. Graph theoretic analysis applied to functional connectivity reveals that mice exhibit modular architectures of functional brain network organization and that increasing age is associated with decreasing system segregation, indicative of network dedifferentiation analogous to observations in humans. Notably, mouse resting-state brain networks are more segregated than those of humans [determined using data from the Human Connectome Project and its developmental- and aging-counterparts (n = 1,179; 18 to 90 y)], attributable to mice exhibiting a diminished contribution of long-range functional relationships that integrate distributed systems. Mice also exhibit slower rates of age-related decline in brain network organization relative to humans, highlighting important species differences in functional brain network organization and trajectories of brain network aging. These findings establish a model of large-scale functional brain network aging in mice and provide a translational bridge across species and spatial scales of analysis."
       }
     },
     "witzel2008sirs": {

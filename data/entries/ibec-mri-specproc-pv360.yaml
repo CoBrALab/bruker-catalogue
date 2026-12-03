@@ -1,0 +1,38 @@
+id: ibec-mri-specproc-pv360
+title: MRI_SpecProc_V1 (Bruker ParaVision 360 Longitudinal MRS Processing Notebooks)
+short_name: MRI_SpecProc_V1
+categories:
+- software
+summary: MIT-licensed Python Jupyter notebooks from IBEC Barcelona for longitudinal phase correction,
+  processing, and spectral comparison of Bruker ParaVision 360 magnetic resonance spectroscopy datasets.
+research_group_ids:
+- ibec-barcelona
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+readouts:
+- csi_svs_spectroscopy
+tags:
+- analysis
+- python
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+  notes: Processes Bruker ParaVision 360 spectroscopy exports.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/DavidGomezCabeza/MRI_SpecProc_V1.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/DavidGomezCabeza/MRI_SpecProc_V1
+  reachability: public
+last_verified: '2026-12-03'

@@ -1,0 +1,39 @@
+id: northwestern-number-dicom-montage
+title: numberDicomMontage (Bruker ParaVision 6 DICOM Archive Renamer & QC Montage)
+short_name: numberDicomMontage
+categories:
+- software
+summary: MIT-licensed Python utility from Northwestern CAMI that unpacks Bruker ParaVision 6 DICOM archives,
+  prefixes scan numbers onto filenames, and exports quick-reference QC image montages.
+research_group_ids:
+- northwestern-cami
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- converter_reader
+- qc
+- xnat_dicom
+- python
+- utility_script
+paravision_support:
+- generation: pv6
+  status: data_reader_only
+  notes: Targets Bruker ParaVision 6 DICOM exports.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/EAlexWaters/numberDicomMontage.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/EAlexWaters/numberDicomMontage
+  reachability: public
+last_verified: '2026-12-03'

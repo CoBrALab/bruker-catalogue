@@ -1,0 +1,40 @@
+id: mandeville-brukerscan
+title: brukerScan (MGH Martinos C++/Qt Bruker ParaVision Scan Browser & Fastmap Launcher)
+short_name: brukerScan
+categories:
+- software
+summary: C++/Qt desktop utility by Joe Mandeville (MGH Martinos Center) for inspecting Bruker ParaVision
+  subject directories containing 2dseq and visu_pars files, flagging multi-timepoint functional scans,
+  launching fastmap display, and managing study uploads and cleanup.
+research_group_ids:
+- mgh-martinos-mandeville
+modalities:
+- general_multi_modality
+- fmri_functional
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- viewer
+- utility_script
+- cpp_c
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+  notes: Reads Bruker ParaVision pdata/1/2dseq and pdata/1/visu_pars structures.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/jbmandeville/brukerScan.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file is present in the upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/jbmandeville/brukerScan
+  reachability: public
+last_verified: '2026-12-03'

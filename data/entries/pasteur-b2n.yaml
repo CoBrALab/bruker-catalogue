@@ -1,0 +1,41 @@
+id: pasteur-b2n
+title: b2n (Institut Pasteur Bruker ParaVision DWI to NIfTI-1 & Gradient Table Converter)
+short_name: b2n
+categories:
+- software
+summary: Lightweight Python CLI tools (bruker2nifti.py, bruker2gtab.py) by Roberto Toro (Institut Pasteur)
+  for converting Bruker ParaVision diffusion-weighted MRI scans into NIfTI-1 volumes and b-value/b-vector
+  gradient tables.
+research_group_ids:
+- pasteur-toro
+modalities:
+- diffusion
+platforms:
+- bruker_paravision
+readouts:
+- epi
+tags:
+- converter_reader
+- python
+- utility_script
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+  notes: Converts Bruker ParaVision DWI scans and extracts gradient tables.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/r03ert0/b2n.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file is present in the upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/r03ert0/b2n
+  reachability: public
+last_verified: '2026-12-03'
+nuclei:
+- 1H

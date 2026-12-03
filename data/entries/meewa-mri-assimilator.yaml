@@ -1,0 +1,38 @@
+id: meewa-mri-assimilator
+title: MRI-assimilator (Python 3/Qt GUI & Library for Bruker MRI Tomograph Processing)
+short_name: MRI-assimilator
+categories:
+- software
+summary: MIT-licensed Python 3 desktop GUI and processing library for displaying, organizing, and analyzing
+  image data acquired on Bruker preclinical MRI tomographs.
+research_group_ids:
+- independent-contributors
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- viewer
+- analysis
+- converter_reader
+- python
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+  notes: Reads Bruker ParaVision tomograph outputs directly in Python 3.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/meewa1/MRI-assimilator.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/meewa1/MRI-assimilator
+  reachability: public
+last_verified: '2026-12-03'

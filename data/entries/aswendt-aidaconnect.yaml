@@ -1,0 +1,46 @@
+id: aswendt-aidaconnect
+title: AIDAconnect (Cologne Mouse Brain rs-fMRI & DTI Graph-Theory Connectome Toolbox)
+short_name: AIDAconnect
+categories:
+- software
+summary: GPL-3.0 MATLAB connectome and graph-theory network analysis suite from the Aswendt Lab (University
+  of Cologne) complementing AIDAmri for BIDS-structured Bruker mouse brain rs-fMRI, DTI, and Allen Brain
+  Atlas comparisons.
+research_group_ids:
+- cologne-aswendt
+modalities:
+- fmri_functional
+- diffusion
+platforms:
+- bruker_paravision
+readouts:
+- epi
+tags:
+- analysis
+- bids
+- matlab
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+  notes: Downstream mouse brain connectome companion to AIDAmri for Bruker BIDS datasets.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/Aswendt-Lab/AIDAconnect.
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/Aswendt-Lab/AIDAconnect
+  reachability: public
+last_verified: '2026-12-03'
+nuclei:
+- 1H
+species_anatomy:
+- mouse_brain
+citations:
+- bibkey: pallast2019aidamri
+  role: background_methodology

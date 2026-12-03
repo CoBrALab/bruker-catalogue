@@ -1,0 +1,50 @@
+id: mdanderson-cmwalker-bruker
+title: MD Anderson +Bruker MATLAB Reader Library & Demo Data (cmwalker/Bruker)
+short_name: cmwalker/Bruker
+categories:
+- software
+- reference_dataset
+summary: MATLAB reader library from MD Anderson Cancer Center providing sequence-specific Bruker ParaVision
+  loaders (FLASH, RARE, MSME, CSI, SPFLASH, RadFLASH, RadMBFE, SinglePulse) and header parsers, paired
+  with a companion demo data repository.
+research_group_ids:
+- mda-mrsl
+modalities:
+- general_multi_modality
+- spectroscopy_mrsi
+- t1_t2_relaxometry
+platforms:
+- bruker_paravision
+readouts:
+- flash_gre
+- rare_tse
+- mese_msme
+- csi_svs_spectroscopy
+- ute_radial
+tags:
+- converter_reader
+- matlab
+- validation_fixture
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+  notes: Reads Bruker ParaVision headers and raw/reconstructed sequence outputs in MATLAB.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/cmwalker/Bruker.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file is present in the upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/cmwalker/Bruker
+  reachability: public
+- role: example_data
+  url: https://github.com/cmwalker/BrukerDemo
+  reachability: public
+  notes: Demo scripts and sample Bruker data for the +Bruker MATLAB library.
+last_verified: '2026-12-03'

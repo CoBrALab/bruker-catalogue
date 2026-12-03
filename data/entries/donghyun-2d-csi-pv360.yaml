@@ -1,0 +1,42 @@
+id: donghyun-2d-csi-pv360
+title: 2D_CSI_PV360 (Bruker ParaVision 360 2D CSI Reconstruction & Spectral Viewer)
+short_name: 2D_CSI_PV360
+categories:
+- software
+summary: MATLAB scripts for reconstructing, quantifying, and visualizing 2D Chemical Shift Imaging (CSI)
+  spectroscopic datasets acquired on Bruker ParaVision 360 (csi_recon_PV360.m, Spectra_viewer.m, and AUC
+  montage overlays).
+research_group_ids:
+- independent-contributors
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+readouts:
+- csi_svs_spectroscopy
+tags:
+- reconstruction
+- analysis
+- viewer
+- matlab
+paravision_support:
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+  notes: Reconstructs and displays Bruker ParaVision 360 2D CSI raw data.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/donghyunh/2D_CSI_PV360.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file is present in the upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/donghyunh/2D_CSI_PV360
+  reachability: public
+last_verified: '2026-12-03'

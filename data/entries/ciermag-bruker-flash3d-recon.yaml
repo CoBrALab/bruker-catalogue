@@ -1,0 +1,40 @@
+id: ciermag-bruker-flash3d-recon
+title: CIERMag BrukerReconstruction (ParaVision 5.1 3D FLASH Raw k-Space Reconstruction)
+short_name: CIERMag BrukerRecon
+categories:
+- software
+summary: MIT-licensed Python raw-data reconstruction script (reconstructFLASH3D.py) from CIERMag (IFSC-USP)
+  for reconstructing 3D FLASH acquisitions from Bruker ParaVision 5.1 raw files.
+research_group_ids:
+- ciermag-usp
+modalities:
+- structural_anatomical
+platforms:
+- bruker_paravision
+readouts:
+- flash_gre
+tags:
+- reconstruction
+- python
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+  versions:
+  - '5.1'
+  notes: Reconstructs 3D FLASH raw k-space from ParaVision 5.1.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/CIERMag-FFPaivaStudents/BrukerReconstruction.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/CIERMag-FFPaivaStudents/BrukerReconstruction
+  reachability: public
+last_verified: '2026-12-03'
+nuclei:
+- 1H

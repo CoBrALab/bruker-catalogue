@@ -1,0 +1,46 @@
+id: leuthardt-mouse-abdominal-fat-mri
+title: MRI-Abdominal-Fat-Mouse (Bruker 7 T Multi-Echo FLASH Dixon Fat Segmentation GUI)
+short_name: MRI-Abdominal-Fat-Mouse
+categories:
+- software
+summary: MIT-licensed interactive Python segmentation pipeline and QC GUI reading Bruker BioSpin 7 T ParaVision
+  2dseq multi-echo FLASH Dixon fat/water images to quantify mouse abdominal adipose tissue.
+research_group_ids:
+- independent-contributors
+modalities:
+- structural_anatomical
+platforms:
+- bruker_paravision
+readouts:
+- flash_gre
+tags:
+- analysis
+- viewer
+- qc
+- python
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+  notes: Reads Bruker BioSpin 7 T 2dseq Dixon fat/water image volumes directly.
+field_strength:
+  status: verified
+  values_tesla:
+  - 7.0
+  hardware_notes: Validated on Bruker BioSpin 7 T multi-echo FLASH Dixon scans.
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/aleuth/MRI-Abdominal-Fat-Mouse.
+  delivery_method: public_repo
+licensing:
+  code_license: MIT
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/aleuth/MRI-Abdominal-Fat-Mouse
+  reachability: public
+last_verified: '2026-12-03'
+nuclei:
+- 1H
+species_anatomy:
+- liver_abdomen
+- whole_body_preclinical

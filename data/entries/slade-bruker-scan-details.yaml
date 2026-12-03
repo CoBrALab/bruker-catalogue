@@ -1,0 +1,39 @@
+id: slade-bruker-scan-details
+title: bruker-scan-details (MATLAB Bruker method & acqp Study Metadata Extractor)
+short_name: bruker-scan-details
+categories:
+- software
+summary: Lightweight MATLAB package that scans Bruker ParaVision study directories, parses method and
+  acqp parameter files, and writes clean text and tabular scan summaries.
+research_group_ids:
+- cambridge-slade
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+tags:
+- converter_reader
+- qc
+- matlab
+- utility_script
+paravision_support:
+- generation: unspecified
+  status: data_reader_only
+  notes: Reads ParaVision method and acqp JCAMP-DX files across study folders.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone or download directly from https://github.com/Festus0/bruker-scan-details.
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: not_applicable
+  notes: No LICENSE file is present in the upstream repository.
+distributions:
+- role: source_repo
+  url: https://github.com/Festus0/bruker-scan-details
+  reachability: public
+last_verified: '2026-12-03'
