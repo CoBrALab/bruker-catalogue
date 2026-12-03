@@ -32,6 +32,7 @@ field_strength:
   - 11.7
   calibration_warning: Saturation durations and calibrations were tuned for 11.7 T;
     recalibrate when adapting to lower fields.
+  hardware_notes: Validated on a horizontal-bore 11.7 T Bruker BioSpec system with a 72 mm quadrature volume Tx and 2x2 phased-array Bruker CryoProbe Rx for in vivo mouse brain creatine CEST (Chen et al., 2019).
 access:
   mode: open_download
   instructions: Download cestRAREst_6.0.1.PvUserBinMethod from the Jiadi Xu Lab webpage

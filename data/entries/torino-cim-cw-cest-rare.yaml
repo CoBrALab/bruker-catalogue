@@ -34,8 +34,7 @@ field_strength:
   status: verified
   values_tesla:
   - 7.0
-  hardware_notes: Validated at 7 T for in vivo mouse kidney iopamidol CEST pH mapping in Longo et al.
-    (MRM 2011).
+  hardware_notes: Validated on a 7 T Bruker Avance 300 equipped with a micro2.5 imaging probe for in vivo mouse kidney iopamidol CEST pH mapping (Longo et al., MRM 2011; companion 14 T Avance 600 NMR characterization).
 access:
   mode: open_with_agreement
   instructions: Complete the free researcher registration form on the University of Torino Molecular Imaging

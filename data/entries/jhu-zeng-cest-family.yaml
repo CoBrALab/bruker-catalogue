@@ -42,7 +42,10 @@ paravision_support:
     versions:
       - "6.0.1"
 field_strength:
-  status: unspecified
+  status: verified
+  values_tesla:
+    - 17.6
+  hardware_notes: 15N heteronuclear CEST validated on a 17.6 T (750 MHz) vertical-bore Bruker scanner with a 5 mm broadband inverse (BBI) probe (Zeng et al., JACS 2016); companion 1H CEST methods in NMRTool target horizontal-bore ParaVision 5/6 systems.
 access:
   mode: open_download
   instructions: Clone the public GitHub repository zenghf/NMRTool containing the complete ParaVision method source directories.

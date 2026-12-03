@@ -15,9 +15,10 @@ platforms:
 nuclei:
 - 1H
 readouts:
-- not_applicable
+- epi
 species_anatomy:
-- whole_body_preclinical
+- mouse_brain
+- rodent_brain
 tags:
 - reconstruction
 - converter_reader
@@ -25,8 +26,11 @@ tags:
 paravision_support:
 - generation: pv6
   status: data_reader_only
+  versions:
+  - 6.0.1
 field_strength:
   status: universal
+  hardware_notes: Validated on a 9.4 T Bruker BioSpec 94/30 AVIII HD (ParaVision 6.0.1, BGA-12S HP 440 mT/m gradient insert, 86 mm volume Tx / 10 mm single-channel surface Rx) for 4-band mouse brain POMP-EPI fMRI and Hadamard-encoded SMS DTI (Lee et al., 2019, 2021).
 access:
   mode: open_download
   instructions: Download or install from https://github.com/ChuangMRILab/SMS-EPI.

@@ -10,13 +10,16 @@ research_group_ids:
 modalities:
   - t1_t2_relaxometry
   - structural_anatomical
+  - spectroscopy_mrsi
 platforms:
   - bruker_paravision
 nuclei:
   - 1H
+  - 31P
 readouts:
   - ute_radial
   - mese_msme
+  - csi_svs_spectroscopy
 species_anatomy:
   - skeletal_muscle
 tags:
@@ -37,7 +40,7 @@ field_strength:
   values_tesla:
     - 4.7
     - 7.0
-  hardware_notes: Designed for rat gastrocnemius imaging on 4.7 T and 7 T Bruker systems with electrical muscle stimulation.
+  hardware_notes: FreeCAD cradle (Formlabs SLA 3D-printed) and Arduino Uno electrical-stimulation trigger validated for rat gastrocnemius 1H T1/T2 MRI on a 4.7 T Bruker BioSpec 47/40 (660 mT/m, 82 mm Tx / 20 mm Rx) and 31P MRS on a 7 T Bruker BioSpec 70/20 (20 mm 1H/31P surface coil; Loubrie et al., 2022).
 access:
   mode: open_download
   instructions: Download reconstruction code, FreeCAD CAD designs, and Arduino firmware directly from the public GitHub repository.

@@ -28,7 +28,7 @@ field_strength:
   status: verified
   values_tesla:
   - 9.4
-  hardware_notes: 9.4 T (Bruker BioSpec Avance III console, 31 cm bore)
+  hardware_notes: Validated on a 9.4 T 31 cm Varian/Agilent horizontal-bore magnet with a Bruker BioSpec Avance III console (ParaVision 6), 15 cm 400 mT/m gradient coil, 12 cm quadrature birdcage Tx, and Formlabs Form 2 SLA Clear Resin V4 (0.25 mm) 3D-printed holder and integrated receive coil former (Schaeffer et al., 2019).
 access:
   mode: open_download
   instructions: Download open CAD/hardware files directly from https://web.gin.g-node.org/everling_lab_marmosets/awake_marmoset_fMRI_hardware.

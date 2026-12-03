@@ -15,13 +15,16 @@ included_methods:
 modalities:
 - t1_t2_relaxometry
 - structural_anatomical
+- spectroscopy_mrsi
 platforms:
 - bruker_paravision
 nuclei:
 - 1H
+- 31P
 readouts:
 - ute_radial
 - mese_msme
+- csi_svs_spectroscopy
 species_anatomy:
 - skeletal_muscle
 tags:
@@ -37,6 +40,7 @@ field_strength:
   values_tesla:
   - 4.7
   - 7.0
+  hardware_notes: 1H T1/T2 mapping validated on a 4.7 T Bruker BioSpec 47/40 (660 mT/m, 110 us rise time, 82 mm volume Tx / 20 mm surface Rx); 31P triggered single-pulse MRS validated on a 7 T Bruker BioSpec 70/20 (660 mT/m, 20 mm 1H/31P surface Tx/Rx coil; Loubrie et al., 2022).
 access:
   mode: open_download
   instructions: Clone sloubrie/SEQ_Bruk_MP-MRI_muscle into .../ParaVision/methods/src/

@@ -40,6 +40,7 @@ field_strength:
   status: verified
   values_tesla:
   - 4.7
+  hardware_notes: Validated on a 4.7 T Bruker BioSpec (ParaVision 6.0.1) with a 75.4 mm volume resonator (70 mm active length) Tx and 4-element (2x2) phased-array surface Rx coil (26x21 mm); 50-echo 3D MESE (7 ms echo spacing) reconstructed with Julia Subspace_MESE.jl, MRIReco.jl, EPGsim.jl, and BART (Trotier et al., MRM 2024).
 access:
   mode: open_with_agreement
   instructions: Pre-compiled PV6.0.1 and PV360 binaries and Julia reconstruction scripts are public on

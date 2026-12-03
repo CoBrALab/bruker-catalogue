@@ -1633,8 +1633,8 @@
     },
     "hennig2004epg": {
       "bibkey": "hennig2004epg",
-      "doi": "10.1002/mrm.10675",
-      "doi_url": "https://doi.org/10.1002/mrm.10675",
+      "doi": "10.1002/mrm.10658",
+      "doi_url": "https://doi.org/10.1002/mrm.10658",
       "license_conflict": false,
       "license_sources": {
         "crossref": "ineligible",
@@ -1643,24 +1643,20 @@
       },
       "license_status": "not_eligible",
       "mesh_terms": [
-        "Adipose Tissue",
         "Algorithms",
-        "Ankle Joint",
-        "Body Water",
-        "Heart",
+        "Brain",
+        "Computer Simulation",
         "Humans",
-        "Image Enhancement",
         "Image Processing, Computer-Assisted",
-        "Knee Joint",
-        "Least-Squares Analysis",
         "Magnetic Resonance Imaging",
-        "Pelvis"
+        "Phantoms, Imaging",
+        "Signal Processing, Computer-Assisted"
       ],
-      "oa_url": "https://doi.org/10.1002/mrm.10675",
+      "oa_url": "https://doi.org/10.1002/mrm.10658",
       "pmc_url": null,
       "pmcid": null,
-      "pmid": "14705043",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/14705043/",
+      "pmid": "14705047",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/14705047/",
       "verbatim_abstract": null
     },
     "hertanu2022ihmt1": {

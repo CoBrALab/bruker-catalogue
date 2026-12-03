@@ -40,6 +40,7 @@ field_strength:
   status: verified
   values_tesla:
     - 7.0
+  hardware_notes: Validated on a 7 T Bruker BioSpec with a 75.4 mm inner-diameter volume resonator (70 mm active length) Tx and 4-element (2x2) phased-array surface Rx coil (26x21 mm; Trotier et al., MRM 2019).
 access:
   mode: open_with_agreement
   instructions: Pre-compiled binaries and reconstruction code are downloadable from GitHub. Before using the sequence in a publication or requesting private source code, contact Aurélien Trotier at CRMSB Bordeaux to sign the sequence transfer agreement.

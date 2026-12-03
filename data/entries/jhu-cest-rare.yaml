@@ -31,7 +31,7 @@ field_strength:
   status: verified
   values_tesla:
     - 11.7
-  hardware_notes: Developed on a Bruker BioSpec 117/16 system.
+  hardware_notes: Developed on a horizontal-bore 11.7 T Bruker BioSpec 117/16 system with a 23 mm volume transceiver coil (phantoms) and a 72 mm quadrature volume Tx + 2x2 phased-array Bruker CryoProbe Rx (in vivo mouse brain; Chen et al., 2019).
 access:
   mode: open_download
   instructions: Download cestRARE_6.0.1.PvUserBinMethod from the Jiadi Xu Lab resources webpage (note that pages.jh.edu blocks external non-JHU IP ranges with Cloudflare HTTP 403). Cite the listed papers when publishing.
