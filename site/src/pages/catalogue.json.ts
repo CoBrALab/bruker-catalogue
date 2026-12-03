@@ -11,6 +11,7 @@ export const GET: APIRoute = () => {
     generated_at: full.generated_at,
     local_preview: full.local_preview,
     vocab_labels: full.vocab_labels,
+    vocab_short_labels: full.vocab_short_labels,
     vocab_aliases: full.vocab_aliases,
     groups: Object.fromEntries(
       Object.entries(full.groups).map(([id, g]) => [

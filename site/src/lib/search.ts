@@ -89,12 +89,191 @@ const CANONICAL_ORDERS: Partial<Record<FacetKey, string[]>> = {
 
 const PV360_SORT_ORDER: readonly string[] = PV360_CONCRETE_SUBVERSIONS;
 
+const DIACRITICS_RE = /[\u0300-\u036f]/g;
+const NON_ASCII_RE = /[^\x00-\x7f]/;
+const DASH_RE = /[\u2010-\u2013]/g;
+const DELIM_CHECK_RE = /[-_:\u2010-\u2013.]/;
+const DELIM_SPLIT_RE = /(?:[-_:]|(?<!\d)\.|\.(?!\d))+/;
+const CAMEL_CHECK_RE = /[a-z][A-Z]|[A-Z]{2}[a-z]|[0-9][A-Z][a-z]{2}|[a-z]{2}2[A-Za-z]{2}/;
+const CONVERTER_2_RE = /^([A-Za-z]*[a-z]{2,})2([A-Za-z]{2,})$/;
+
+/** Fold diacritics, normalize Unicode dashes to ASCII hyphen, and lowercase. */
+export function normalizeSearchTerm(term: string): string {
+  let s = term;
+  if (NON_ASCII_RE.test(s)) {
+    s = s.normalize('NFD').replace(DIACRITICS_RE, '').replace(DASH_RE, '-');
+  }
+  return s.toLowerCase();
+}
+
 /** Preserve MRI symbols and version tokens such as T1, T2*, B1+, 31P, 19F, 2H, PV360.3.3 */
 export function mriTokenize(text: string): string[] {
   return text
-    .split(/[\s,;()[\]{}"'/?!]+/)
-    .map((tok) => tok.replace(/^[:.-]+|[:.-]+$/g, ''))
+    .split(/[\s,;()[\]{}"'/?!&—]+/)
+    .map((tok) => tok.replace(/^[:._–—-]+|[:._–—-]+$/g, ''))
     .filter((tok) => tok.length > 0);
+}
+
+function splitCamelParts(segment: string): string[] {
+  return segment
+    .replace(/([a-z])([A-Z])/g, '$1 $2')
+    .replace(/([A-Z]+)([A-Z][a-z]{2,})/g, '$1 $2')
+    .replace(/([0-9])([A-Z][a-z]{2,})/g, '$1 $2')
+    .split(' ')
+    .filter((p) => p.length > 0);
+}
+
+/**
+ * Expand a raw token into normalized index terms while preserving the full token
+ * (such as T2*, B1+, PV360.3.3, 3D-CISS, Bruker_GSTC, cestRARE).
+ */
+export function expandIndexTerms(rawToken: string): string | string[] | false {
+  const full = normalizeSearchTerm(rawToken);
+  if (!full) return false;
+
+  const hasDelim = DELIM_CHECK_RE.test(rawToken);
+  const hasCamel = CAMEL_CHECK_RE.test(rawToken);
+  if (!hasDelim && !hasCamel) return full;
+
+  const out = new Set<string>([full]);
+  const asciiDash = NON_ASCII_RE.test(rawToken) ? rawToken.replace(DASH_RE, '-') : rawToken;
+  const delimParts = hasDelim ? asciiDash.split(DELIM_SPLIT_RE).filter(Boolean) : [asciiDash];
+
+  for (const part of delimParts) {
+    const normPart = normalizeSearchTerm(part);
+    if (normPart) out.add(normPart);
+
+    if (CAMEL_CHECK_RE.test(part)) {
+      const camelParts = splitCamelParts(part);
+      if (camelParts.length > 1) {
+        for (const cp of camelParts) {
+          const normCp = normalizeSearchTerm(cp);
+          if (normCp.length >= 2) out.add(normCp);
+        }
+        for (let i = 0; i < camelParts.length - 1; i++) {
+          const pair = normalizeSearchTerm(camelParts[i] + camelParts[i + 1]);
+          if (pair.length >= 4) out.add(pair);
+        }
+      }
+
+      const convMatch = CONVERTER_2_RE.exec(part);
+      if (convMatch) {
+        const leftParts = splitCamelParts(convMatch[1]);
+        const rightParts = splitCamelParts(convMatch[2]);
+        for (const sub of [convMatch[1], convMatch[2], ...leftParts, ...rightParts]) {
+          const normSub = normalizeSearchTerm(sub);
+          if (normSub.length >= 2) out.add(normSub);
+        }
+      }
+    }
+  }
+
+  if (asciiDash.includes('-')) {
+    const hyphenParts = asciiDash.split('-').filter(Boolean);
+    if (hyphenParts.length >= 3) {
+      for (let i = 0; i < hyphenParts.length - 1; i++) {
+        out.add(normalizeSearchTerm(`${hyphenParts[i]}-${hyphenParts[i + 1]}`));
+      }
+    }
+  }
+
+  return Array.from(out);
+}
+
+function queryTokenize(text: string): string[] {
+  const base = mriTokenize(text);
+  const out: string[] = [];
+  for (const tok of base) {
+    const asciiDash = NON_ASCII_RE.test(tok) ? tok.replace(DASH_RE, '-') : tok;
+    if (DELIM_CHECK_RE.test(asciiDash)) {
+      const parts = asciiDash.split(DELIM_SPLIT_RE).filter(Boolean);
+      if (parts.length > 1 && parts.every((p) => p.length >= 2)) {
+        for (const p of parts) out.push(p);
+        continue;
+      }
+    }
+    out.push(asciiDash);
+  }
+  return out;
+}
+
+function normalizePhraseText(text: string): string {
+  return normalizeSearchTerm(text)
+    .replace(/[\s,;()[\]{}"'/?!&—]+/g, ' ')
+    .trim();
+}
+
+function normalizeSpacedPhraseText(text: string): string {
+  return normalizePhraseText(text)
+    .replace(/(?:[-_:]|(?<!\d)\.|\.(?!\d))+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function hasBoundaryPhrase(haystack: string, needle: string): boolean {
+  if (!needle) return false;
+  let from = 0;
+  while (from <= haystack.length - needle.length) {
+    const idx = haystack.indexOf(needle, from);
+    if (idx === -1) return false;
+    const beforeOk = idx === 0 || /[\s\-_.:]/.test(haystack[idx - 1]);
+    const endIdx = idx + needle.length;
+    const afterOk = endIdx === haystack.length || /[\s\-_.:]/.test(haystack[endIdx]);
+    if (beforeOk && afterOk) return true;
+    from = idx + 1;
+  }
+  return false;
+}
+
+function titleMatchMultiplier(
+  normalizedTitle: string,
+  spacedTitle: string,
+  normalizedQuery: string,
+  spacedQuery: string
+): number {
+  if (!normalizedQuery) return 1;
+  if (normalizedTitle === normalizedQuery || spacedTitle === spacedQuery) return 3.0;
+  if (normalizedTitle.startsWith(normalizedQuery)) {
+    const nextChar = normalizedTitle[normalizedQuery.length];
+    if (!nextChar || nextChar === ' ') return 2.0;
+    if (/[-_.:]/.test(nextChar)) return 1.5;
+  }
+  if (
+    hasBoundaryPhrase(normalizedTitle, normalizedQuery) ||
+    hasBoundaryPhrase(spacedTitle, spacedQuery)
+  ) {
+    return 1.4;
+  }
+  return 1;
+}
+
+export const CARD_MODALITY_LIMIT = 2;
+const GENERAL_MODALITY_SLUG = 'general_multi_modality';
+
+export interface CardModalitiesResult {
+  visible: string[];
+  overflow: string[];
+}
+
+export function selectCardModalities(
+  modalities: readonly string[],
+  limit = CARD_MODALITY_LIMIT
+): CardModalitiesResult {
+  const unique = Array.from(new Set(modalities));
+  const specific = unique.filter((slug) => slug !== GENERAL_MODALITY_SLUG);
+  const effective = specific.length > 0 ? specific : unique;
+  return {
+    visible: effective.slice(0, limit),
+    overflow: effective.slice(limit),
+  };
+}
+
+export function formatModalityBadgeLabel(
+  slug: string,
+  vocabShortLabels?: Record<string, string>,
+  vocabLabels?: Record<string, string>
+): string {
+  return vocabShortLabels?.[slug] ?? vocabLabels?.[slug] ?? slug;
 }
 
 export function formatPvBadgeLabel(pv: PvSupportRecord): string {
@@ -177,7 +356,8 @@ export function buildFilteredBibtex(entries: CatalogueEntry[]): string {
 
 interface SearchDoc {
   id: string;
-  tier1_titles: string;
+  title: string;
+  tier1_identifiers: string;
   tier2_meta: string;
   tier3_prose: string;
   tier4_abstracts: string;
@@ -200,6 +380,15 @@ export function createSearchEngine(payload: CataloguePayload): CatalogueSearchEn
   const groups = payload.groups;
   const entries = payload.entries;
   const entryById = new Map(entries.map((e) => [e.id, e]));
+  const normalizedTitles = new Map(
+    entries.map((e) => [
+      e.id,
+      {
+        phrase: normalizePhraseText(e.title),
+        spaced: normalizeSpacedPhraseText(e.title),
+      },
+    ])
+  );
 
   const buildSearchDoc = (entry: CatalogueEntry): SearchDoc => {
     const groupNames = entry.research_group_ids
@@ -248,7 +437,8 @@ export function createSearchEngine(payload: CataloguePayload): CatalogueSearchEn
 
     return {
       id: entry.id,
-      tier1_titles: `${entry.title} ${entry.short_name ?? ''} ${entry.included_methods.join(' ')}`,
+      title: entry.title,
+      tier1_identifiers: `${entry.short_name ?? ''} ${entry.included_methods.join(' ')} ${entry.id}`,
       tier2_meta: `${entry.tags.join(' ')} ${labelsAndAliases} ${pvStrings} ${fieldStrings} ${groupNames} ${authors}`,
       tier3_prose: `${entry.summary} ${citeTitles} ${meshTerms} ${entry.usage_notes ?? ''} ${entry.known_upstream_caveats.join(' ')}`,
       tier4_abstracts: abstracts,
@@ -256,10 +446,10 @@ export function createSearchEngine(payload: CataloguePayload): CatalogueSearchEn
   };
 
   const miniSearch = new MiniSearch<SearchDoc>({
-    fields: ['tier1_titles', 'tier2_meta', 'tier3_prose', 'tier4_abstracts'],
+    fields: ['title', 'tier1_identifiers', 'tier2_meta', 'tier3_prose', 'tier4_abstracts'],
     storeFields: ['id'],
     tokenize: mriTokenize,
-    processTerm: (term) => term.toLowerCase(),
+    processTerm: expandIndexTerms,
   });
   miniSearch.addAll(entries.map(buildSearchDoc));
 
@@ -314,12 +504,17 @@ export function createSearchEngine(payload: CataloguePayload): CatalogueSearchEn
 
       let queryMatched: CatalogueEntry[];
       if (q.length > 0) {
+        const normalizedQuery = normalizePhraseText(q);
+        const spacedQuery = normalizeSpacedPhraseText(q);
         const hits = miniSearch.search(q, {
+          tokenize: queryTokenize,
+          processTerm: normalizeSearchTerm,
           combineWith: 'AND',
           prefix: true,
           fuzzy: (term) => (term.length >= 4 ? 0.2 : false),
           boost: {
-            tier1_titles: 4.0,
+            title: 6.0,
+            tier1_identifiers: 4.0,
             tier2_meta: 2.5,
             tier3_prose: 1.5,
             tier4_abstracts: 0.5,
@@ -329,7 +524,16 @@ export function createSearchEngine(payload: CataloguePayload): CatalogueSearchEn
         for (const hit of hits) {
           const entry = entryById.get(hit.id as string);
           if (entry) {
-            scoreById.set(entry.id, hit.score);
+            const titleInfo = normalizedTitles.get(entry.id);
+            const titleBoost = titleInfo
+              ? titleMatchMultiplier(
+                  titleInfo.phrase,
+                  titleInfo.spaced,
+                  normalizedQuery,
+                  spacedQuery
+                )
+              : 1;
+            scoreById.set(entry.id, hit.score * titleBoost);
             queryMatched.push(entry);
           }
         }

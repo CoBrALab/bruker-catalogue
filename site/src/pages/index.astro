@@ -1,11 +1,15 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { AccessBadge, CategoryBadge } from '../components/Badges';
+import { AccessBadge, CategoryBadge, ModalityBadge } from '../components/Badges';
 import CatalogueBrowser from '../components/CatalogueBrowser';
 import { loadCatalogue } from '../lib/catalogue';
 import { buildCatalogJsonLd } from '../lib/jsonld';
 import { canonicalUrl, withBase } from '../lib/paths';
-import { formatPvBadgeLabel } from '../lib/search';
+import {
+  formatModalityBadgeLabel,
+  formatPvBadgeLabel,
+  selectCardModalities,
+} from '../lib/search';
 
 const payload = loadCatalogue();
 const jsonLd = buildCatalogJsonLd(canonicalUrl('/'), payload.entries.length);
@@ -38,6 +42,7 @@ const jsonLd = buildCatalogJsonLd(canonicalUrl('/'), payload.entries.length);
       {
         payload.entries.map((entry) => {
           const primaryGroup = payload.groups[entry.research_group_ids[0]];
+          const cardModalities = selectCardModalities(entry.modalities);
           return (
             <article class="relative min-w-0 flex flex-col justify-between rounded-xl border border-border bg-panel p-4 shadow-xs space-y-3">
               <div class="space-y-2">
@@ -66,13 +71,28 @@ const jsonLd = buildCatalogJsonLd(canonicalUrl('/'), payload.entries.length);
                   </p>
                 )}
                 <p class="text-xs text-ink-muted wrap-anywhere">{entry.summary}</p>
-                <div class="flex flex-wrap gap-1.5 text-[11px] font-mono">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  {cardModalities.visible.map((mod) => (
+                    <ModalityBadge
+                      label={formatModalityBadgeLabel(
+                        mod,
+                        payload.vocab_short_labels,
+                        payload.vocab_labels
+                      )}
+                      fullLabel={payload.vocab_labels[mod] ?? mod}
+                    />
+                  ))}
+                  {cardModalities.overflow.length > 0 && (
+                    <span class="rounded border border-sky-200 bg-accent-soft/60 px-1.5 py-0.5 text-[10px] font-medium text-accent">
+                      +{cardModalities.overflow.length}
+                    </span>
+                  )}
                   {entry.paravision_support.map((pv) => (
-                    <span class="rounded bg-subtle px-1.5 py-0.5 text-ink">
+                    <span class="rounded bg-subtle px-1.5 py-0.5 font-mono text-[11px] text-ink">
                       {formatPvBadgeLabel(pv)}
                     </span>
                   ))}
-                  <span class="rounded bg-subtle px-1.5 py-0.5 text-ink">
+                  <span class="rounded bg-subtle px-1.5 py-0.5 font-mono text-[11px] text-ink">
                     {entry.field_strength.buckets.join('/')}
                   </span>
                 </div>

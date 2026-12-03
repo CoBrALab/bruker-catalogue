@@ -4,48 +4,63 @@
 modalities:
   - slug: cest
     label: CEST / Saturation Transfer
+    short_label: CEST
     aliases: ["Z-spectrum", "acidoCEST", "DGE", "onVDMP", "WASABI", "WASSR", "NOE", "APT", "CESL"]
   - slug: diffusion
     label: Diffusion (DWI / DTI / DTD)
+    short_label: Diffusion
     aliases: ["DWI", "DTI", "DTD", "b-tensor", "qMAS", "OGSE", "md-dmri", "QTI", "dMRS"]
   - slug: perfusion_asl
     label: Perfusion / ASL
+    short_label: ASL / Perfusion
     aliases: ["ASL", "pCASL", "CASL", "SPIL", "FAIR", "CBF"]
   - slug: magnetization_transfer
     label: Magnetization Transfer (MT / ihMT / qMT)
+    short_label: MT / ihMT
     aliases: ["MT", "ihMT", "qMT", "MPF", "SIR-qMT", "MTsat", "T1D"]
   - slug: t1_t2_relaxometry
     label: T1 / T2 / T2* Relaxometry
+    short_label: Relaxometry
     aliases: ["T1 mapping", "T2 mapping", "T2*", "MP2RAGE", "MESE", "MSME", "VFA", "MWF"]
   - slug: fmri_functional
     label: Functional MRI (fMRI / BOLD)
+    short_label: fMRI
     aliases: ["fMRI", "BOLD", "rsfMRI", "line scanning", "resting-state"]
   - slug: structural_anatomical
     label: Structural / Anatomical
+    short_label: Structural
     aliases: ["T1w", "T2w", "RARE", "MPRAGE", "anatomical", "isotropic"]
   - slug: ute_zte_short_t2
     label: UTE / ZTE / Short-T2
+    short_label: UTE / ZTE
     aliases: ["UTE", "UTE3D", "ZTE", "MUTE", "short-T2", "radial UTE"]
   - slug: ssfp_cardiac_motion
     label: SSFP / Cardiac / Motion-Robust
+    short_label: SSFP / Cardiac
     aliases: ["bSSFP", "SG-BSSFP", "FISP", "self-gating", "cardiac", "cine"]
   - slug: spectroscopy_mrsi
     label: Spectroscopy / MRSI / CSI
+    short_label: MRS / MRSI
     aliases: ["MRS", "MRSI", "CSI", "SVS", "semiLASER", "PRESS", "SPECIAL", "FID-A"]
   - slug: metabolic_dmi_hp
     label: Metabolic (DMI / Hyperpolarized)
+    short_label: Metabolic
     aliases: ["DMI", "deuterium", "2H", "hyperpolarized", "13C", "129Xe", "pyruvate"]
   - slug: mrf_fingerprinting
     label: MR Fingerprinting (MRF)
+    short_label: MRF
     aliases: ["MRF", "CEST-MRF", "dictionary matching", "fingerprinting"]
   - slug: b0_b1_calibration
     label: B0 / B1+ Mapping & Calibration
+    short_label: B0 / B1+
     aliases: ["B1+", "B1", "B0", "AFI", "DREAM", "Bloch-Siegert", "topup", "shimming", "GIRF"]
   - slug: dce_dsc_contrast
     label: DCE / Contrast-Enhanced
+    short_label: DCE
     aliases: ["DCE-MRI", "gadoxetate", "contrast", "dynamic"]
   - slug: general_multi_modality
     label: General / Multi-Modality
+    short_label: Multi-Modality
     aliases: ["multi-modality", "Pulseq", "general", "converter", "I/O", "hardware", "MRE"]
 
 readouts:

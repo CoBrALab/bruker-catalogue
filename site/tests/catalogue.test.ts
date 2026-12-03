@@ -16,7 +16,7 @@ function createTempRepo(): string {
 
   writeFileSync(
     path.join(root, 'data', 'vocabularies.yaml'),
-    `modalities:\n  - slug: cest\n    label: CEST\nreadouts:\n  - slug: rare_tse\n    label: RARE\nspecies_anatomy:\n  - slug: mouse_brain\n    label: Mouse brain\ntags:\n  - slug: reconstruction\n    label: Reconstruction\n`
+    `modalities:\n  - slug: cest\n    label: CEST / Saturation Transfer\n    short_label: CEST\nreadouts:\n  - slug: rare_tse\n    label: RARE\nspecies_anatomy:\n  - slug: mouse_brain\n    label: Mouse brain\ntags:\n  - slug: reconstruction\n    label: Reconstruction\n`
   );
   writeFileSync(
     path.join(root, 'data', 'groups.yaml'),
@@ -135,6 +135,9 @@ describe('Catalogue build loader, dual-build guard, citations, and JSON-LD', () 
       expect(overridden.suppressedByOverride).toBe(true);
       expect(pub.entries[0].field_strength.buckets).toEqual(['9.4T']);
       expect(pub.entries[0].citations[0].apa).toContain('2025');
+      expect(pub.vocab_labels.cest).toBe('CEST / Saturation Transfer');
+      expect(pub.vocab_short_labels.cest).toBe('CEST');
+      expect(pub.vocab_short_labels.rare_tse).toBeUndefined();
 
       const local = loadCatalogue({ repoRoot, localPreview: true });
       expect(local.contacts['pending-pi'].email).toBe('fixture-pending@example.org');

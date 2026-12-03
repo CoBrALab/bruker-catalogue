@@ -1,10 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import type { CataloguePayload } from '../src/lib/types';
+import type { CatalogueEntry, CataloguePayload } from '../src/lib/types';
 import {
   buildFilteredBibtex,
   createSearchEngine,
+  expandIndexTerms,
+  formatModalityBadgeLabel,
   formatPvBadgeLabel,
   mriTokenize,
+  selectCardModalities,
 } from '../src/lib/search';
 import { parseSearchParams, serializeSearchParams } from '../src/lib/urlState';
 
@@ -44,6 +47,11 @@ function makeFixturePayload(): CataloguePayload {
       'pv360.3.7': 'PV360.3.7',
       open_download: 'Open Download',
       open_with_agreement: 'Open with Agreement',
+    },
+    vocab_short_labels: {
+      cest: 'CEST',
+      t1_t2_relaxometry: 'Relaxometry',
+      metabolic_dmi_hp: 'Metabolic',
     },
     vocab_aliases: {
       t1_t2_relaxometry: ['T2*', 'MP2RAGE'],
@@ -223,6 +231,43 @@ describe('MRI tokenizer and search engine', () => {
     expect(bib.match(/@article\{trotier2019mp2rage/g)?.length).toBe(1);
   });
 
+  it('selects concise card modalities, hides general_multi_modality when specific modalities exist, and formats short labels', () => {
+    expect(
+      selectCardModalities([
+        'general_multi_modality',
+        'diffusion',
+        'fmri_functional',
+        't1_t2_relaxometry',
+      ])
+    ).toEqual({
+      visible: ['diffusion', 'fmri_functional'],
+      overflow: ['t1_t2_relaxometry'],
+    });
+    expect(selectCardModalities(['general_multi_modality'])).toEqual({
+      visible: ['general_multi_modality'],
+      overflow: [],
+    });
+    expect(selectCardModalities(['cest', 'cest', 'diffusion'])).toEqual({
+      visible: ['cest', 'diffusion'],
+      overflow: [],
+    });
+    expect(
+      formatModalityBadgeLabel(
+        't1_t2_relaxometry',
+        { t1_t2_relaxometry: 'Relaxometry' },
+        { t1_t2_relaxometry: 'T1 / T2 / T2* Relaxometry' }
+      )
+    ).toBe('Relaxometry');
+    expect(
+      formatModalityBadgeLabel(
+        'cest',
+        {},
+        { cest: 'CEST / Saturation Transfer' }
+      )
+    ).toBe('CEST / Saturation Transfer');
+    expect(formatModalityBadgeLabel('unknown_mod', {}, {})).toBe('unknown_mod');
+  });
+
   it('round-trips URLSearchParams for query, sort, group, and multi-value facets', () => {
     const state = {
       q: 'T2* PV360',
@@ -247,5 +292,128 @@ describe('MRI tokenizer and search engine', () => {
     expect(qs).toContain('group=crmsb-bordeaux');
     const parsed = parseSearchParams(`?${qs}`);
     expect(parsed).toEqual(state);
+  });
+
+  it('expands compound title delimiters, camelCase, converters, and diacritics without splitting version numbers', () => {
+    expect(expandIndexTerms('T2*')).toBe('t2*');
+    expect(expandIndexTerms('PV360.3.3')).toEqual(['pv360.3.3']);
+    expect(expandIndexTerms('9.4')).toEqual(['9.4']);
+    expect(expandIndexTerms('3D-CISS')).toEqual(expect.arrayContaining(['3d-ciss', '3d', 'ciss']));
+    expect(expandIndexTerms('T2*-Refocused')).toEqual(
+      expect.arrayContaining(['t2*-refocused', 't2*', 'refocused'])
+    );
+    expect(expandIndexTerms('Variable-Flip-Angle')).toEqual(
+      expect.arrayContaining(['variable-flip-angle', 'variable', 'flip', 'angle', 'flip-angle'])
+    );
+    expect(expandIndexTerms('300–600')).toEqual(expect.arrayContaining(['300-600', '300', '600']));
+    expect(expandIndexTerms('Bruker_GSTC')).toEqual(
+      expect.arrayContaining(['bruker_gstc', 'bruker', 'gstc'])
+    );
+    expect(expandIndexTerms('my-bin2raw.stl')).toEqual(
+      expect.arrayContaining(['my-bin2raw.stl', 'bin2raw', 'bin', 'raw', 'stl'])
+    );
+    expect(expandIndexTerms('loadBruker2Julia')).toEqual(
+      expect.arrayContaining(['loadbruker2julia', 'bruker2julia', 'bruker', 'julia'])
+    );
+    expect(expandIndexTerms('T1Gator')).toEqual(expect.arrayContaining(['t1gator', 't1', 'gator']));
+    expect(expandIndexTerms('Charité')).toBe('charite');
+  });
+
+  it('searches compound, camelCase, accented, and slugged entry titles and ranks title matches first', () => {
+    const base = makeFixturePayload();
+    const makeEntry = (overrides: Partial<CatalogueEntry> & Pick<CatalogueEntry, 'id' | 'title'>): CatalogueEntry => ({
+      ...base.entries[0],
+      short_name: undefined,
+      included_methods: [],
+      summary: 'Generic Bruker ParaVision resource.',
+      citations: [],
+      tags: [],
+      ...overrides,
+    });
+
+    const payload: CataloguePayload = {
+      ...base,
+      entries: [
+        makeEntry({
+          id: 'mouse-3d-ciss-protocol',
+          title: 'Non-Contrast 3D-CISS Mouse Brain Protocol',
+        }),
+        makeEntry({
+          id: 'bruker-gstc-utility',
+          title: 'Bruker_GSTC (Gradient Calibration Utility)',
+        }),
+        makeEntry({
+          id: 't1gator-vfa',
+          title: 'T1Gator (Variable-Flip-Angle Tool — PCI-Community Share)',
+        }),
+        makeEntry({
+          id: 'charite-rare-vfl',
+          title: 'Charité PV360 RARE-vfl Matrix (300–600 g)',
+        }),
+        makeEntry({
+          id: 'zaki-loadbruker2julia',
+          title: 'loadBruker2Julia (Julia Loader for my-bin2raw.stl)',
+        }),
+        makeEntry({
+          id: 'jhu-cest-rare',
+          title: 'cestRARE (Continuous-Wave CEST RARE)',
+        }),
+        makeEntry({
+          id: 'jhu-cest-rarest',
+          title: 'cestRAREst (Short-Echo Continuous-Wave CEST)',
+        }),
+        makeEntry({
+          id: 'brkraw-core',
+          title: 'BrkRaw (Bruker ParaVision Converter)',
+        }),
+        makeEntry({
+          id: 'brkraw-cli',
+          title: 'brkraw-cli (Official BrkRaw CLI Extension Template)',
+        }),
+        makeEntry({
+          id: 'method-only-flash',
+          title: 'Structural Mouse Brain Protocol',
+          included_methods: ['FLASH', 'MSME'],
+          summary: 'Standard protocol using FLASH and MSME.',
+        }),
+        makeEntry({
+          id: 'title-flash-entry',
+          title: 'Radial FLASH Acquisition Dataset',
+          included_methods: [],
+          summary: 'Radial dataset.',
+        }),
+      ],
+    };
+
+    const engine = createSearchEngine(payload);
+    const ids = (q: string) =>
+      engine.query({ q, sort: 'relevance', filters: engine.emptyFilters() }).results.map((e) => e.id);
+
+    // Hyphenated, spaced, underscored, en-dash, dotted, camelCase, converter, and accented titles
+    expect(ids('CISS')).toEqual(['mouse-3d-ciss-protocol']);
+    expect(ids('3D CISS')).toEqual(['mouse-3d-ciss-protocol']);
+    expect(ids('3D-CISS')).toEqual(['mouse-3d-ciss-protocol']);
+    expect(ids('GSTC')).toEqual(['bruker-gstc-utility']);
+    expect(ids('Gator')).toEqual(['t1gator-vfa']);
+    expect(ids('flip-angle')).toEqual(['t1gator-vfa']);
+    expect(ids('PCI Community')).toEqual(['t1gator-vfa']);
+    expect(ids('Charite')).toEqual(['charite-rare-vfl']);
+    expect(ids('RARE vfl')).toEqual(['charite-rare-vfl']);
+    expect(ids('300-600')).toEqual(['charite-rare-vfl']);
+    expect(ids('Bruker2Julia')).toEqual(['zaki-loadbruker2julia']);
+    expect(ids('bin2raw')).toEqual(['zaki-loadbruker2julia']);
+
+    // Entry ID slug lookup
+    expect(ids('mouse-3d-ciss-protocol')[0]).toBe('mouse-3d-ciss-protocol');
+
+    // Dedicated title tier outranks included_methods-only matches
+    expect(ids('FLASH')[0]).toBe('title-flash-entry');
+
+    // Exact title prefix outranks variant/extension names
+    expect(ids('cestRARE')[0]).toBe('jhu-cest-rare');
+    expect(ids('BrkRaw')[0]).toBe('brkraw-core');
+
+    // Avoid naive mid-word substring false positives (e.g. 'rat' in 'Calibration')
+    expect(ids('rat')).not.toContain('bruker-gstc-utility');
   });
 });
