@@ -87,6 +87,7 @@ relations:
   type: alternative_to
   notes: Independent public GitHub PV360 v3.6 phantom dataset archive that does not
     require a Bruker PCI-Community login.
+family_id: bruker-official-portal
 distributions:
 - role: download_portal
   url: https://www.bruker.com/protected/en/services/communities/pci-community/paravision-versions/paravision-standard-datasets.html

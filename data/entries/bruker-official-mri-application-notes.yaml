@@ -1,0 +1,69 @@
+id: bruker-official-mri-application-notes
+title: Bruker Official Preclinical MRI Application Notes Library (12 Technical Guides)
+short_name: Bruker MRI App Notes
+categories:
+- protocol
+summary: Curated collection of 12 official Bruker BioSpin MRI application notes on the protected PCI-Community
+  Learning Material portal covering mouse cardiovascular MRI, CASL perfusion, rat liver DCE-MRI, fast
+  11.7 T DTI, mouse/rat fMRI, preclinical MRI QC standards, 13C-hyperpolarized MRI, PET/MR oncology, and
+  silent ZTE fMRI.
+research_group_ids:
+- bruker-official
+modalities:
+- ssfp_cardiac_motion
+- perfusion_asl
+- dce_dsc_contrast
+- diffusion
+- fmri_functional
+- ute_zte_short_t2
+- metabolic_dmi_hp
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+- 13C
+readouts:
+- not_applicable
+species_anatomy:
+- mouse_brain
+- rat_brain
+- heart_cardiac
+- liver_abdomen
+- tumor_oncology
+- phantom_calibration
+tags:
+- parameter_specification
+- qc
+paravision_support:
+- generation: pv6
+  status: tested
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: Sign in with a Bruker PCI-Community account, open the Learning Material portal, select
+    the PCI Application Notes tab, and filter by MRI.
+  request_channels:
+  - pci_forum
+  delivery_method: direct_archive
+  requires_pci_account: true
+licensing:
+  code_license: custom
+  sequence_terms: bruker_pci
+  notes: Official Bruker BioSpin PDF application notes hosted on the PCI-Community portal.
+usage_notes: Includes Quality Control Standards in Preclinical MRI (T186275), Consistent Quantification
+  (T171803), Fast DTI at 11.7 T (T146898), Cardiovascular MRI in Mice (T177101), CASL with Dedicated Labeling
+  Coil, Rat Liver DILI DCE-MRI, Mouse rs-fMRI, High-Res Rat BOLD fMRI, Mouse DT-MRI Fiber Tracking, Small
+  Animal 13C-Hyperpolarized MRI, Silent ZTE fMRI, and Preclinical PET/MR Oncology.
+family_id: bruker-official-portal
+distributions:
+- role: documentation
+  url: https://www.bruker.com/protected/en/services/communities/pci-community/Learning-Material.html
+  reachability: login_gated
+  notes: Filterable PCI-Community Learning Material catalog hosting 12 MRI-tagged Application Notes PDFs.
+last_verified: '2026-12-03'

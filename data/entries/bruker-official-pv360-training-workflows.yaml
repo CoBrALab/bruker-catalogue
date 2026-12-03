@@ -1,0 +1,70 @@
+id: bruker-official-pv360-training-workflows
+title: Bruker Official ParaVision 360 MRI Training Videos, Workflow Guides & Webinars
+short_name: Bruker PV360 Training
+categories:
+- protocol
+summary: Official Bruker BioSpin training library on the protected PCI-Community portal featuring 68 MRI-tagged
+  ParaVision 360 video tutorials, BioSpec/PharmaScan and BioSpec Maxwell onboarding guides (wobble adjustment,
+  reference power handling, Mapshim, SAI monitoring, cardio SegFLASH, image stitching), and 8 MRI expert
+  webinars.
+research_group_ids:
+- bruker-official
+modalities:
+- general_multi_modality
+- b0_b1_calibration
+- ssfp_cardiac_motion
+- fmri_functional
+- cest
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+tags:
+- parameter_specification
+- physio_monitoring
+- qc
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.4
+  - pv360.3.5
+  - pv360.3.6
+  - pv360.3.7
+  notes: Includes PV360 v3.6 and v3.7 new-features MRI videos, Mapshim Basics, and MR image processing
+    tutorials.
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: Sign in with a Bruker PCI-Community account and browse the BioSpec/PharmaScan, BioSpec
+    Maxwell, and Learning Material video and webinar portals.
+  request_channels:
+  - pci_forum
+  delivery_method: direct_archive
+  requires_pci_account: true
+licensing:
+  code_license: custom
+  sequence_terms: bruker_pci
+  notes: Official Bruker BioSpin training videos and webinars hosted on the PCI-Community portal.
+usage_notes: Covers MRI Concepts, Wobble Adjustment, SAI Monitoring Setup, Reference Power Handling for
+  volume and surface coils, Mapshim Basics, Cardio Imaging Setup & Segmented FLASH, MR Image Processing
+  Tools, Manual/Automatic Image Stitching, and expert webinars on awake mouse fMRI, MRE, and selective
+  CEST-MRI.
+family_id: bruker-official-portal
+distributions:
+- role: documentation
+  url: https://www.bruker.com/protected/en/services/communities/pci-community/biospecandpharmascan/trainingmovies1.html
+  reachability: login_gated
+  notes: BioSpec and PharmaScan New User Training Videos (18 onboarding modules).
+- role: documentation
+  url: https://www.bruker.com/protected/en/services/communities/pci-community/biospecmaxwell/trainingmovies.html
+  reachability: login_gated
+  notes: BioSpec Maxwell New User Training Videos (19 modules including ATS and automatic stitching).
+- role: documentation
+  url: https://www.bruker.com/protected/en/services/communities/pci-community/Learning-Material.html
+  reachability: login_gated
+  notes: Full Learning Material hub with 68 MRI-tagged tutorials and 8 MRI webinars.
+last_verified: '2026-12-03'

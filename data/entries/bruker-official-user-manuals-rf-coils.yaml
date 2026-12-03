@@ -1,0 +1,61 @@
+id: bruker-official-user-manuals-rf-coils
+title: Bruker Official BioSpec, PharmaScan, Maxwell & MRI RF Coil User Documentation (200–767 MHz)
+short_name: Bruker RF & System Manuals
+categories:
+- protocol
+summary: Official Bruker BioSpin protected HTML documentation archives covering BioSpec/PharmaScan (AVNEO
+  V017), BioSpec Maxwell (V018), and MRI RF Coils technical documentation across 200, 300, 400, 500, 650,
+  and 767 MHz field strengths.
+research_group_ids:
+- bruker-official
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- multi_nuclear
+readouts:
+- not_applicable
+tags:
+- rf_coil
+- parameter_specification
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.unspecified
+  notes: Official AVNEO and BioSpec Maxwell hardware and RF coil documentation packages.
+field_strength:
+  status: verified
+  values_tesla:
+  - 4.7
+  - 7.0
+  - 9.4
+  - 11.7
+  - 15.2
+  - 18.0
+  hardware_notes: RF coil documentation packages span 200 MHz (4.7 T), 300 MHz (7 T), 400 MHz (9.4 T),
+    500 MHz (11.7 T), and 650/767 MHz (15.2 T / 18 T).
+access:
+  mode: login_gated_forum
+  instructions: Sign in with a Bruker PCI-Community account and download the BioSpec/PharmaScan, BioSpec
+    Maxwell, or frequency-specific MRI RF Coils documentation archives.
+  request_channels:
+  - pci_forum
+  delivery_method: direct_archive
+  requires_pci_account: true
+licensing:
+  code_license: custom
+  sequence_terms: proprietary_private
+  notes: Official Bruker BioSpin hardware and RF coil manuals; linked for authenticated Bruker users without
+    redistribution.
+usage_notes: Authoritative hardware reference for Bruker RF coil geometries, power/SAR ratings, bore clearances,
+  and AVNEO/Maxwell console specifications when designing custom cradles, coils, or sequence limits.
+family_id: bruker-official-portal
+distributions:
+- role: documentation
+  url: https://www.bruker.com/protected/en/services/user-manuals/preclinical-imaging.html
+  reachability: login_gated
+  notes: Protected Preclinical Imaging User Documentation downloads (BioSpec/PharmaScan, BioSpec Maxwell,
+    and 200–767 MHz MRI RF Coils).
+last_verified: '2026-12-03'

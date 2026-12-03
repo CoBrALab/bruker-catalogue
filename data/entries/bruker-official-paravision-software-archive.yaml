@@ -1,0 +1,75 @@
+id: bruker-official-paravision-software-archive
+title: Bruker Official ParaVision Software Downloads, Patches, Manuals & DICOM Conformance Archive
+short_name: ParaVision Archive
+categories:
+- software
+summary: Official Bruker BioSpin protected download portal for ParaVision 6.0.1, 7.0.0, and ParaVision
+  360 v1.0–v3.7 installer ISOs, Linux patches, Software Support and OS/TopSpin compatibility matrices,
+  User Manuals, Installation Guides, and DICOM Export Conformance Statements.
+research_group_ids:
+- bruker-official
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- multi_nuclear
+readouts:
+- not_applicable
+tags:
+- xnat_dicom
+- qc
+paravision_support:
+- generation: pv6
+  status: tested
+  versions:
+  - 6.0.1
+  - 6.0.0
+- generation: pv7
+  status: tested
+  versions:
+  - 7.0.0
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.1
+  - pv360.2
+  - pv360.3.1
+  - pv360.3.2
+  - pv360.3.3
+  - pv360.3.4
+  - pv360.3.5
+  - pv360.3.6
+  - pv360.3.7
+  notes: Includes PV360.3.7 ISO, Linux .run patches for PV360.3.6 and 3.7, distribution notes, CodeMeter
+    license docs, and DICOM Export Conformance Statements.
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: Sign in with a Bruker PCI-Community account to download official ParaVision releases,
+    Linux patches, distribution notes, and DICOM Export Conformance Statements.
+  request_channels:
+  - pci_forum
+  delivery_method: direct_archive
+  requires_pci_account: true
+licensing:
+  code_license: custom
+  sequence_terms: proprietary_private
+  notes: Commercial Bruker BioSpin ParaVision software and official vendor documentation governed by Bruker
+    PV-360 license terms; this catalogue links only to Bruker's official portal.
+usage_notes: Primary manufacturer reference for checking ParaVision OS/TopSpin compatibility, retrieving
+  official DICOM Export Conformance Statements (PV6.0.1–PV360.3.6), and downloading Linux patch packages.
+family_id: bruker-official-portal
+distributions:
+- role: download_portal
+  url: https://www.bruker.com/protected/en/services/software-downloads/mri/paravision-360-3-7.html
+  reachability: login_gated
+  notes: Current ParaVision 360.3.7 release ISO, manual, distribution notes, license text, and CodeMeter
+    guide.
+- role: archive
+  url: https://www.bruker.com/protected/en/services/software-downloads/mri/paravision-archive.html
+  reachability: login_gated
+  notes: ParaVision Archive covering PV 6.0.1 through PV360.3.7 patches, support matrix, manuals, and
+    DICOM Export Conformance Statements.
+last_verified: '2026-12-03'

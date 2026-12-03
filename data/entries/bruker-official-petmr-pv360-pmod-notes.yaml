@@ -1,0 +1,63 @@
+id: bruker-official-petmr-pv360-pmod-notes
+title: Bruker Official PET/MR ParaVision 360 & PMOD Workflow Guides, Admin Notes & FAQs
+short_name: Bruker PET/MR & FAQs
+categories:
+- protocol
+summary: Official Bruker BioSpin protected technical notes, workflow guides, and FAQs for hybrid PET/MR
+  ParaVision 360 v3.6–v3.7 and PMOD 4.4–4.5 workflows, covering PET insert tube MR installation, PET Q-Factor
+  calibration, PV360 PET archiving, Bruker data export (ExportPVDatatoBruker), and license eligibility
+  checks.
+research_group_ids:
+- bruker-official
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- not_applicable
+tags:
+- parameter_specification
+- qc
+paravision_support:
+- generation: pv360
+  status: tested
+  subversions:
+  - pv360.3.6
+  - pv360.3.7
+  notes: Covers PV360 v3.6/3.7 PET/MR acquisition, reconstruction selection, and PMOD 4.4/4.5 integration.
+field_strength:
+  status: universal
+access:
+  mode: login_gated_forum
+  instructions: Sign in with a Bruker PCI-Community account to access the PET/MR training guides, Administrator
+    Technical Notes, and Bruker FAQs.
+  request_channels:
+  - pci_forum
+  delivery_method: direct_archive
+  requires_pci_account: true
+licensing:
+  code_license: custom
+  sequence_terms: bruker_pci
+  notes: Official Bruker BioSpin administrator notes and FAQ PDFs hosted on the authenticated PCI-Community
+    portal.
+usage_notes: Includes Installing PET Insert Tube In MR, PV360 3.7 PET Workflow Basics, PV360 + PMOD 4.4/4.5
+  Workflow Basics, ParaVision 360 PET Reconstruction Selections Guide, PET Q-Factor Calibration, PV360
+  PET Data Storage and Archiving, ExportPVDatatoBruker_v2.pdf, HowToBrukerBIC.pdf, and PVLicenseEligibilityCheck.
+family_id: bruker-official-portal
+distributions:
+- role: documentation
+  url: https://www.bruker.com/protected/en/services/communities/pci-community/petmrandpetctsi78/technical.html
+  reachability: login_gated
+  notes: PET/MR Administrator Technical Notes (Q-Factor calibration, PV360 PET archiving, PMOD file management,
+    QA).
+- role: documentation
+  url: https://www.bruker.com/protected/en/services/communities/pci-community/petmrandpetctsi78/trainingmovies.html
+  reachability: login_gated
+  notes: PET/MR New User Training Videos & Notes (19 videos/PDFs for PV360 + PMOD workflows).
+- role: documentation
+  url: https://www.bruker.com/protected/en/services/communities/pci-community/faqs.html
+  reachability: login_gated
+  notes: Bruker FAQs including ExportPVDatatoBruker, HowToBrukerBIC, and PVLicenseEligibilityCheck.
+last_verified: '2026-12-03'
