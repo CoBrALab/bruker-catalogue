@@ -150,9 +150,10 @@ Built site outputs emit the following routes:
 - **`/about/`:** Project scope, Entry Categories (3.2), Bruker licensing disclaimer, Contact Consent and takedown policy (5.4), ParaVision installation overview, and GitHub Issue contribution links. The self-citation block on `/about/` is described in 6.5.
 - **Machine-readable and utility endpoints:** `/entries/<id>.bib` (4.3), `/catalogue.bib` (4.3), `/catalogue.json`, `/sitemap-index.xml`, `/robots.txt`, `/og-card.png`, and `/404.html`.
 
-**6.2 Client-Side Search, Disjunctive Facets, and URL State.** Client-side search runs in browser memory over `/catalogue.json` using an MRI-preserving tokenizer that keeps symbols and version strings (`T1`, `T2*`, `B1+`, `31P`, `19F`, `PV360.3.3`) intact (6.1). Queries combine terms with `AND`, enable `prefix: true`, and apply `fuzzy: 0.2` only to tokens of four or more characters. Four field boost tiers apply:
+**6.2 Client-Side Search, Disjunctive Facets, and URL State.** Client-side search runs in browser memory over `/catalogue.json` using an MRI-preserving tokenizer that keeps symbols and version strings (`T1`, `T2*`, `B1+`, `31P`, `19F`, `PV360.3.3`) intact while also indexing delimiter-split, camelCase, and diacritic-folded sub-tokens for titles and identifiers (6.1). Queries combine terms with `AND`, enable `prefix: true`, and apply `fuzzy: 0.2` only to tokens of four or more characters. Five field boost tiers apply, with exact, prefix, and phrase title matches receiving an additional relevance multiplier:
 
-- **Tier 4.0:** `title`, `short_name`, `included_methods` (3.4).
+- **Tier 6.0:** `title` (3.4).
+- **Tier 4.0:** `short_name`, `included_methods`, and `id` slug (3.1, 3.4).
 - **Tier 2.5:** `tags`, vocabulary labels and `aliases` (3.4), Research Group names (3.1), citation authors (4.1).
 - **Tier 1.5:** Original `summary` (3.4), citation titles (4.1), cached `mesh_terms` (4.2), `usage_notes` (3.4).
 - **Tier 0.5:** Verbatim CC-BY or CC0 abstracts (4.2).

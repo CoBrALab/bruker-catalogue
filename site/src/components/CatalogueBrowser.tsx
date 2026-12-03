@@ -237,7 +237,7 @@ export default function CatalogueBrowser({ baseUrl }: { baseUrl: string }) {
               aria-label="Search Catalogue Entries"
               value={searchState.q}
               onInput={(e) => handleSearchChange((e.target as HTMLInputElement).value)}
-              placeholder="Search MRI sequences, protocols, software, CAD, tokens (T2*, B1+, PV360, CEST, 2H, Pulseq, authors)..."
+              placeholder="Search titles, methods, MRI tokens (T2*, B1+, PV360, CEST, 2H), software, CAD, groups, authors..."
               class="w-full rounded-lg border border-border-strong bg-surface px-3.5 py-2.5 text-base sm:text-sm text-ink placeholder:text-ink-faint focus:border-accent focus:bg-panel focus:outline-none focus:ring-2 focus:ring-accent/20"
             />
           </div>
