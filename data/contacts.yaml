@@ -60,7 +60,9 @@ contacts:
     research_group_ids: [crmbm-marseille]
     public_urls:
       - https://crmbm.univ-amu.fr/resources/
-    contact_consent: pending
+    contact_consent: approved
+    consent_date: "2026-12-18"
+    email: drv-valorisation@univ-amu.fr
 
   - contact_id: matt-budde
     name: Matthew D. Budde
