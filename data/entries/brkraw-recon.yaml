@@ -26,15 +26,30 @@ field_strength:
   status: universal
 access:
   mode: open_download
-  instructions: Clone or install BrkRaw/brkraw-recon from GitHub.
+  instructions: "BrkRaw/brkraw-recon is currently unavailable on GitHub (HTTP 404). See BrkRaw/brkraw issue #157 for the converter-hook reconstruction direction, or use active BrkRaw hook packages such as brkraw-sordino and brkraw-hook."
   request_channels:
   - direct
   delivery_method: public_repo
 licensing:
   code_license: NONE
   sequence_terms: not_applicable
+known_upstream_caveats:
+- "The BrkRaw/brkraw-recon placeholder repository announced in BrkRaw/brkraw issue #157 returns HTTP 404 as of 2026-12-18; BrkRaw offline reconstruction is delivered via converter hook packages (such as brkraw-sordino)."
 distributions:
 - role: source_repo
   url: https://github.com/BrkRaw/brkraw-recon
   reachability: public
-last_verified: '2026-12-02'
+  status: unavailable
+  notes: "Placeholder repository created Jan 2026 (BrkRaw/brkraw issue #157) returns HTTP 404 as of 2026-12-18."
+- role: documentation
+  url: https://github.com/BrkRaw/brkraw/issues/157
+  reachability: public
+  notes: Upstream BrkRaw discussion documenting converter-hook reconstruction architecture.
+relations:
+- target_id: brkraw-sordino
+  type: alternative_to
+  notes: Active BrkRaw reconstruction hook for SORDINO 3D radial ZTE raw k-space.
+- target_id: brkraw-hook-template
+  type: alternative_to
+  notes: Official BrkRaw converter hook template for custom reconstruction extensions.
+last_verified: '2026-12-18'

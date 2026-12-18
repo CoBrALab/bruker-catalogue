@@ -3,8 +3,9 @@ title: AD-OnVDMP (Dynamic Glucose Enhancement Post-Processing)
 short_name: AD-OnVDMP
 categories:
 - software
-summary: MATLAB post-processing pipeline for analyzing brain parenchyma and CSF D-glucose
-  uptake and clearance curves from Bruker onVDMP-DGE acquisitions.
+summary: MATLAB post-processing and plotting demo for analyzing brain parenchyma and CSF
+  D-glucose uptake and clearance curves from 11.7 T Bruker mouse brain onVDMP-DGE acquisitions
+  (operates on pre-extracted .mat files rather than raw ParaVision directories).
 research_group_ids:
 - xiamen-lin-chen
 - jhu-xu
@@ -20,8 +21,11 @@ tags:
 - analysis
 - matlab
 paravision_support:
-- generation: pv6
-  status: data_reader_only
+- generation: hardware_independent
+  status: tested
+  notes: Operates on pre-extracted MATLAB .mat image arrays (ParaVision-version-agnostic;
+    does not read raw Bruker ParaVision directories directly). Accompanies 11.7 T Bruker
+    mouse brain onVDMP-DGE acquisitions (Chen et al., JCBFM 2020).
 field_strength:
   status: verified
   values_tesla:
@@ -45,4 +49,4 @@ relations:
 citations:
 - bibkey: chen2020dglucose
   role: primary_method
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'

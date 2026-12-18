@@ -3,8 +3,9 @@ title: MLSVD-CEST (Multilinear SVD Denoising for CEST MRI)
 short_name: MLSVD-CEST
 categories:
 - software
-summary: MATLAB multilinear singular-value decomposition denoising pipeline for high-sensitivity
-  spatiotemporal CEST mapping on Bruker datasets.
+summary: MATLAB multilinear singular-value decomposition (MLSVD) denoising demo validated
+  on 11.7 T Bruker ischemic mouse brain CEST Z-spectra (operates on pre-extracted .mat arrays
+  rather than raw ParaVision directories).
 research_group_ids:
 - xiamen-lin-chen
 - jhu-xu
@@ -14,13 +15,18 @@ platforms:
 - bruker_paravision
 nuclei:
 - 1H
+species_anatomy:
+- mouse_brain
 tags:
 - analysis
 - denoising
 - matlab
 paravision_support:
-- generation: pv6
-  status: data_reader_only
+- generation: hardware_independent
+  status: tested
+  notes: Operates on MATLAB .mat CEST Z-spectra and k-space arrays (ParaVision-version-agnostic;
+    does not read raw Bruker ParaVision directories directly). Validated on 11.7 T Bruker
+    mouse brain acquisitions (Chen et al., MRM 2020).
 field_strength:
   status: verified
   values_tesla:
@@ -44,4 +50,4 @@ relations:
 citations:
 - bibkey: chen2020highsensitivity
   role: primary_method
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'

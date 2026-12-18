@@ -40,10 +40,10 @@ distributions:
   url: https://github.com/grandjeanlab/MultiRat
   reachability: public
 - role: archive
-  url: https://doi.org/10.17605/OSF.IO/EMQ4B
+  url: https://osf.io/emq4b/overview
   reachability: public
-  notes: Associated MultiRat OSF archive.
-last_verified: '2026-12-03'
+  notes: Associated MultiRat OSF registration (DOI 10.17605/OSF.IO/EMQ4B).
+last_verified: '2026-12-18'
 nuclei:
 - 1H
 species_anatomy:

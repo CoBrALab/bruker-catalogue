@@ -18,10 +18,11 @@ tags:
 - analysis
 - matlab
 paravision_support:
-- generation: pv7
-  status: data_reader_only
-  versions:
-  - 7.0.0
+- generation: hardware_independent
+  status: tested
+  notes: MATLAB powder-averaged ResQ fitting module for the md-dmri framework (ParaVision-version-agnostic;
+    processes exported signal arrays rather than reading raw ParaVision files directly).
+    Accompanies the PV7.0.0 Bruker ResQ protocol.
 field_strength:
   status: universal
 access:
@@ -43,4 +44,4 @@ relations:
 citations:
 - bibkey: szczepankiewicz2026resq
   role: primary_method
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'

@@ -736,39 +736,6 @@
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32597519/",
       "verbatim_abstract": null
     },
-    "chen2020phosphocreatine": {
-      "bibkey": "chen2020phosphocreatine",
-      "doi": "10.1038/s41467-020-14874-0",
-      "doi_url": "https://doi.org/10.1038/s41467-020-14874-0",
-      "license_conflict": false,
-      "license_sources": {
-        "crossref": "eligible",
-        "openalex_primary": "eligible",
-        "pmc_permissions": "eligible"
-      },
-      "license_status": "verified_cc_by",
-      "mesh_terms": [
-        "Diagnostic Tests, Routine",
-        "Humans",
-        "Magnetic Resonance Imaging",
-        "Muscle, Skeletal",
-        "Muscular Diseases",
-        "Neural Networks, Computer",
-        "Phosphocreatine"
-      ],
-      "oa_url": "https://www.nature.com/articles/s41467-020-14874-0.pdf",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7044432/",
-      "pmcid": "PMC7044432",
-      "pmid": "32102999",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32102999/",
-      "verbatim_abstract": {
-        "attribution_text": "Abstract from Chen, Lin (2020), Nature Communications, licensed under https://creativecommons.org/licenses/by/4.0/.",
-        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
-        "nlm_courtesy_required": true,
-        "source_api": "pubmed",
-        "text": "Phosphocreatine (PCr) plays a vital role in neuron and myocyte energy homeostasis. Currently, there are no routine diagnostic tests to noninvasively map PCr distribution with clinically relevant spatial resolution and scan time. Here, we demonstrate that artificial neural network-based chemical exchange saturation transfer (ANNCEST) can be used to rapidly quantify PCr concentration with robust immunity to commonly seen MRI interferences. High-quality PCr mapping of human skeletal muscle, as well as the information of exchange rate, magnetic field and radio-frequency transmission inhomogeneities, can be obtained within 1.5\u2009min on a 3\u2009T standard MRI scanner using ANNCEST. For further validation, we apply ANNCEST to measure the PCr concentrations in exercised skeletal muscle. The ANNCEST outcomes strongly correlate with those from 31P magnetic resonance spectroscopy (R\u2009=\u20090.813, p\u2009<\u20090.001, t test). These results suggest that ANNCEST has potential as a cost-effective and widely available method for measuring PCr and diagnosing related diseases."
-      }
-    },
     "chen2026pulseq": {
       "bibkey": "chen2026pulseq",
       "doi": "10.1002/mrm.70548",

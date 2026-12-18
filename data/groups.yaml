@@ -688,14 +688,6 @@ groups:
   portal_url: https://github.com/remmi-toolbox
   notes: NIH EB019980 Resource for Experimental Magnetic Resonance Microstructure Imaging (REMMI-Bruker
     and REMMI-Matlab).
-- id: sjtu-zhang
-  name: Zhiyong Zhang Group
-  short_name: SJTU Zhang Group
-  institution: Shanghai Jiao Tong University
-  city: Shanghai
-  country: CN
-  portal_url: https://github.com/ZZhangMRI
-  notes: SPEN and xSPEN reconstruction demos and low-field SPEN reconstruction packages.
 - id: strasbourg-icube
   name: ICube Strasbourg (Julien Lamy / Dicomifier)
   short_name: ICube / Dicomifier
@@ -904,8 +896,7 @@ groups:
   city: Xiamen
   country: CN
   portal_url: https://github.com/LinChenMRI
-  notes: CEST post-processing, ANNCEST, MLSVD-CEST, AD-OnVDMP, and FOCUS frequency-offset optimization
-    tools.
+  notes: Preclinical 11.7 T Bruker CEST post-processing tools (MLSVD-CEST and AD-OnVDMP).
 - id: yale-mrrc-dmi
   name: Yale Magnetic Resonance Research Center (de Graaf, De Feyter & BioImage Suite)
   short_name: Yale MRRC
