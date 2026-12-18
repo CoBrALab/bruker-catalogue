@@ -1,0 +1,72 @@
+id: fli-shanoir-ng
+title: Small Animal Shanoir / Shanoir-NG (Preclinical Bruker Imaging Repository)
+short_name: Shanoir-NG (SAS)
+categories:
+- software
+summary: GPL-3.0 cloud-based neuroimaging data repository from France Life Imaging (FLI-IAM) featuring
+  a dedicated preclinical microservice (shanoir-ng-preclinical) for Bruker ParaVision 2dseq archive
+  upload, Dicomifier conversion, animal metadata management, and study sharing.
+research_group_ids:
+- fli-iam
+- grenoble-irmage-gipsa
+- strasbourg-icube
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+- rodent_brain
+tags:
+- converter_reader
+- viewer
+- xnat_dicom
+- docker
+- java_imagej
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+- generation: pv6
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+  notes: Imports zipped Bruker ParaVision study archives via shanoir-ng-preclinical and converts 2dseq
+    datasets to DICOM and NIfTI using bundled Dicomifier and dcm2niix services.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Clone and deploy fli-iam/shanoir-ng via Docker Compose from GitHub, or register on
+    the France Life Imaging research portal at shanoir.irisa.fr.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: GPL-3.0-only
+  sequence_terms: not_applicable
+distributions:
+- role: source_repo
+  url: https://github.com/fli-iam/shanoir-ng
+  reachability: public
+  notes: Microservice codebase including shanoir-ng-preclinical Bruker upload API and bundled Dicomifier
+    conversion service.
+- role: project_homepage
+  url: https://shanoir.irisa.fr/shanoir-ng/welcome
+  reachability: public
+  notes: Hosted France Life Imaging research instance (account registration required for study uploads).
+relations:
+- target_id: torino-xnat-pic
+  type: alternative_to
+  notes: Both provide open-source preclinical imaging repositories with native Bruker ParaVision import
+    workflows.
+- target_id: icube-dicomifier
+  type: processes
+  notes: Uses Dicomifier as its backend Bruker-to-DICOM conversion microservice.
+citations:
+- bibkey: kain2020shanoir
+  role: primary_method
+last_verified: '2026-12-18'

@@ -1,0 +1,67 @@
+id: irmage-populse-mia
+title: Populse MIA (Multiparametric Image Analysis Platform with Bruker Import)
+short_name: Populse MIA
+categories:
+- software
+summary: CeCILL v2.1 Python desktop application from IRMaGe Grenoble for managing multiparametric preclinical
+  and clinical MRI studies, embedding MRI File Manager (populse/mri_conv) to import Bruker ParaVision
+  datasets into reproducible Capsul processing pipelines.
+research_group_ids:
+- grenoble-irmage-gipsa
+modalities:
+- general_multi_modality
+platforms:
+- bruker_paravision
+readouts:
+- not_applicable
+species_anatomy:
+- whole_body_preclinical
+- rodent_brain
+tags:
+- analysis
+- viewer
+- converter_reader
+- python
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+- generation: pv6
+  status: data_reader_only
+- generation: pv7
+  status: data_reader_only
+- generation: pv360
+  status: data_reader_only
+  subversions:
+  - pv360.unspecified
+  notes: Imports Bruker ParaVision studies through the integrated MRI File Manager (populse/mri_conv)
+    plugin.
+field_strength:
+  status: universal
+access:
+  mode: open_download
+  instructions: Install populse-mia from PyPI or clone populse/populse_mia from GitHub (with Git LFS
+    enabled for developer installs).
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: custom
+  sequence_terms: not_applicable
+  notes: Licensed under the CeCILL Free Software License Agreement v2.1.
+distributions:
+- role: source_repo
+  url: https://github.com/populse/populse_mia
+  reachability: public
+- role: documentation
+  url: https://populse.github.io/populse_mia/
+  reachability: public
+  notes: Official Populse MIA documentation including the MRI File Manager Bruker import guide.
+relations:
+- target_id: irmage-mri-file-manager
+  type: processes
+  notes: Embeds populse/mri_conv (MRI File Manager) to import and preview Bruker ParaVision scans.
+- target_id: gin-mp3
+  type: alternative_to
+  notes: Python-based Grenoble sibling platform to the MATLAB-based MP3 multiparametric MRI pipeline
+    manager.
+last_verified: '2026-12-18'

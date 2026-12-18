@@ -62,11 +62,18 @@ install_notes: '1. Copy the matching PV360 binary (.PvUserBinMethod) to /opt/PV3
   3. Run the bundled Julia MRIReco.jl scripts for offline compressed-sensing reconstruction.
 
   '
+usage_notes: Version 0.2.0 and later adds optional 3D slab excitation profile correction via
+  reconstruction_MP2RAGE(path_expno; mean_NR=true, slab_correction=true) to improve quantitative
+  T1 uniformity near slab edges.
 distributions:
 - role: binary_download
   url: https://github.com/CRMSB/SEQ_BRUKER_a_MP2RAGE_CS_360
   reachability: public
   notes: Pre-compiled PV360.3.5, 3.6, and 3.7 binaries plus Julia reconstruction pipeline.
+- role: documentation
+  url: https://crmsb.github.io/SEQ_BRUKER_a_MP2RAGE_CS_360/dev/
+  reachability: public
+  notes: Online Julia package documentation including v0.2.0 slab profile correction examples.
 - role: forum_topic
   url: https://pci-community.com/t/1059
   reachability: login_gated
@@ -82,4 +89,4 @@ relations:
 citations:
 - bibkey: trotier2019mp2rage
   role: primary_method
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'

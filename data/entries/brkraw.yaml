@@ -44,7 +44,11 @@ distributions:
 - role: source_repo
   url: https://github.com/BrkRaw/brkraw
   reachability: public
-last_verified: '2026-12-02'
+- role: documentation
+  url: https://brkraw.github.io/getting-started/bids.html
+  reachability: public
+  notes: Official BrkRaw documentation covering modular BIDS conversion and metadata export.
+last_verified: '2026-12-18'
 citations:
 - bibkey: brkraw2020zenodo
   role: primary_method

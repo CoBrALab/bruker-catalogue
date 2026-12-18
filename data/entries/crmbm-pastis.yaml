@@ -1,0 +1,78 @@
+id: crmbm-pastis
+title: PASTIS (Single-Voxel MRS Processing, Simulation & Quantification with Bruker I/O)
+short_name: PASTIS
+categories:
+- software
+- framework_template
+summary: BSD-3-Clause Python single-voxel magnetic resonance spectroscopy (MRS) toolbox from CRMBM
+  Marseille supporting native Bruker ParaVision 5 and 6 raw file import (fid, fid.ref, fid.orig,
+  rawdata.job0) via brukerapi alongside GAMMA sequence simulation, automated artifact rejection, and
+  linear-combination quantification.
+research_group_ids:
+- crmbm-marseille
+modalities:
+- spectroscopy_mrsi
+platforms:
+- bruker_paravision
+- siemens_reference
+nuclei:
+- 1H
+readouts:
+- csi_svs_spectroscopy
+species_anatomy:
+- spinal_cord
+- heart_cardiac
+- whole_body_preclinical
+- human_reference
+tags:
+- analysis
+- converter_reader
+- simulator
+- python
+paravision_support:
+- generation: pv5
+  status: data_reader_only
+  notes: Implements BRUKER_fid_reader_PV5 in pastis/io.py for ParaVision 5 fid, fid.ref, and fid.orig
+    files.
+- generation: pv6
+  status: data_reader_only
+  notes: Implements BRUKER_fid_reader_PV6 and BRUKER_rawdata_reader_PV6 in pastis/io.py via brukerapi
+    for ParaVision 6 fid and rawdata.job0 files.
+field_strength:
+  status: universal
+  hardware_notes: Supports arbitrary B0 fields for GAMMA-based PRESS, STEAM, and sLASER simulations;
+    primary human cervical spinal cord study ran at 7 T.
+access:
+  mode: open_download
+  instructions: Clone tngrssl/pastis from GitHub and install its Python dependencies, including brukerapi
+    and the author's patched suspect fork (tngrssl/suspect).
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: BSD-3-Clause
+  sequence_terms: not_applicable
+known_upstream_caveats:
+- Upstream README notes NumPy deprecation incompatibilities in upstream suspect and directs users
+  to install the patched fork at github.com/tngrssl/suspect.
+- Primary publication demonstrates 7 T human cervical spinal cord MRS on Siemens while pastis/io.py
+  directly supports Bruker ParaVision 5 and 6 raw spectroscopy files.
+distributions:
+- role: source_repo
+  url: https://github.com/tngrssl/pastis
+  reachability: public
+- role: documentation
+  url: https://crmbm.univ-amu.fr/resources/softwares-pastis/
+  reachability: public
+  notes: CRMBM Marseille open-resources landing page for PASTIS.
+contact_ids:
+- tangi-roussel
+relations:
+- target_id: bailey-pyfida
+  type: alternative_to
+  notes: Both are BSD-3-Clause Python MRS processing and simulation packages supporting Bruker raw
+    spectroscopy files.
+citations:
+- bibkey: roussel2022pastis
+  role: primary_method
+last_verified: '2026-12-18'

@@ -43,13 +43,17 @@ distributions:
 - role: source_repo
   url: https://github.com/nifm-gin/MP3
   reachability: public
+- role: source_repo
+  url: https://github.com/nifm-gin/MP3_User_Modules_Repository
+  reachability: public
+  notes: Community repository of freely available MATLAB processing modules for MP3.
 - role: forum_topic
   url: https://pci-community.com/t/250
   reachability: login_gated
 - role: forum_topic
   url: https://pci-community.com/t/1073
   reachability: login_gated
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'
 citations:
 - bibkey: brossard2020mp3
   role: primary_method

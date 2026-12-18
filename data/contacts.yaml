@@ -124,9 +124,10 @@ contacts:
     name: Tangi Roussel
     role: Sequence Developer
     affiliation: Weizmann Institute of Science / CRMBM
-    research_group_ids: [frydman-weizmann]
+    research_group_ids: [frydman-weizmann, crmbm-marseille]
     public_urls:
       - https://www.weizmann.ac.il/chembiophys/Frydman_group/software
+      - https://github.com/tngrssl
     contact_consent: pending
 
   - contact_id: maxime-yon

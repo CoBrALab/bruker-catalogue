@@ -50,6 +50,10 @@ distributions:
 - role: documentation
   url: https://crmbm.univ-amu.fr/resources/b1-mapping-actual-flip-angle-bruker/
   reachability: public
+- role: documentation
+  url: https://github.com/lsoustelle/MR_sequences
+  reachability: public
+  notes: CRMBM sequence index README.
 contact_ids:
 - lucas-soustelle
 - amu-drv-valorisation
@@ -63,4 +67,4 @@ citations:
   role: background_methodology
 - bibkey: nehrke2009afi
   role: background_methodology
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'

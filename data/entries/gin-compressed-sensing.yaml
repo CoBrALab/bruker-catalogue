@@ -1,0 +1,77 @@
+id: gin-compressed-sensing
+title: GIN Compressed Sensing 3D FLASH & 3D SE-DWI (ParaVision 7)
+short_name: GIN CS 3D FLASH / DWI
+categories:
+- pulse_sequence
+- software
+summary: Openly shared ParaVision 7.0.0 3D compressed-sensing FLASH and spin-echo diffusion-weighted
+  source methods (.PvUserSrcMethod) from GIN Grenoble paired with MATLAB BART-CS and Kernel Low-Rank
+  (KLR) reconstruction scripts.
+research_group_ids:
+- nifm-gin
+included_methods:
+- pv7_DTISt_3DCS_v5_7.0.0
+- pv7_DtiStd_Ref4ch_v5_7.0.0
+- pv7_FLASH_3DCS_v3_7.0.0
+- pv7_FLASH_Ref_4ch_v2_7.0.0
+modalities:
+- diffusion
+- structural_anatomical
+platforms:
+- bruker_paravision
+nuclei:
+- 1H
+readouts:
+- flash_gre
+species_anatomy:
+- mouse_brain
+- ex_vivo_tissue
+tags:
+- compressed_sensing
+- reconstruction
+- matlab
+- multi_method_archive
+paravision_support:
+- generation: pv7
+  status: tested
+  versions:
+  - 7.0.0
+  notes: Four .PvUserSrcMethod source archives (3D CS FLASH, 4-channel reference FLASH, 3D CS DTI,
+    and 4-channel reference DTI) built for ParaVision 7.0.0.
+field_strength:
+  status: verified
+  values_tesla:
+  - 9.4
+  hardware_notes: Validated at 9.4 T on a Bruker BioSpec with a 4-element receive cryocoil on mouse
+    brains (wild-type and MAP6 knockout) up to acceleration factor 6 (de Souza et al., Front. Neurosci.
+    2023).
+access:
+  mode: open_download
+  instructions: Download the four ParaVision 7.0.0 .PvUserSrcMethod source archives and MATLAB BART-CS
+    and KLR-CS reconstruction scripts directly from nifm-gin/compressedSensing on GitHub.
+  request_channels:
+  - direct
+  delivery_method: public_repo
+licensing:
+  code_license: NONE
+  sequence_terms: open_source
+  notes: No LICENSE file is present in nifm-gin/compressedSensing; sequences and MATLAB scripts are
+    publicly hosted alongside the CC-BY-4.0 Frontiers in Neuroscience paper.
+install_notes: Import the .PvUserSrcMethod files in ParaVision 7 via File -> Import -> Source Method
+  and compile on the scanner workstation. Configure MATLAB with BART (v0.7.00 or v0.8.00) and the
+  bundled diffusionKPCA library for offline multi-channel FID reconstruction.
+known_upstream_caveats:
+- The external Google Drive dataset link in datasets/linkOnlineStorage returns HTTP 404 (unavailable
+  as of 2026-12-18).
+- Example MATLAB reconstruction scripts contain hardcoded local Linux directory paths that must be
+  updated before running on new acquisitions.
+distributions:
+- role: source_repo
+  url: https://github.com/nifm-gin/compressedSensing
+  reachability: public
+  notes: Contains pv7InHouseCSSequences (.PvUserSrcMethod files) and MATLAB anatCS/dwiCS BART-CS and
+    KLR-CS reconstruction scripts.
+citations:
+- bibkey: desouza2023klrcs
+  role: primary_method
+last_verified: '2026-12-18'

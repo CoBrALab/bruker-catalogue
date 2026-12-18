@@ -1092,6 +1092,31 @@
         "text": "Carotid-cavernous fistula (CCF) is a rare complication after transsphenoidal surgery with only 10 cases published (Ahuja et al., 1992; Cinar et al., 2013; Cossu et al., 2020; Dolenc et al., 1999; Kalia et al., 2009; Karaman et al., 2009; Kocer et al., 2002; Koitschev et al., 2006; Pigott et al., 1989; Takahashi et al., 1969). Intraoperative findings vary from unrecognized events to life-threatening hemorrhages. We provide a description of the management of an acute CCF occurring during sphenoidotomy in a patient with pituitary apoplexy. Osteotomy performed in the rostrum resulted in a fracture, which extended toward the intracavernous carotid artery. Bleeding was managed with mechanical compression. Endovascular treatment allowed closure of the fistula through transarterial coiling and glue. Arterial patency was preserved and the patient had no new neurological deficit. Drilling should be considered over osteotomy for the anterior sphenoidotomy. The video can be found here: https://youtu.be/0Me23xIVeNI."
       }
     },
+    "desouza2023klrcs": {
+      "bibkey": "desouza2023klrcs",
+      "doi": "10.3389/fnins.2023.1172830",
+      "doi_url": "https://doi.org/10.3389/fnins.2023.1172830",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fnins.2023.1172830/pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272537/",
+      "pmcid": "PMC10272537",
+      "pmid": "37332879",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37332879/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from de Souza, Diego Alves Rodrigues (2023), Frontiers in Neuroscience, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Compressed sensing (CS) is widely used to accelerate clinical diffusion MRI acquisitions, but it is not widely used in preclinical settings yet. In this study, we optimized and compared several CS reconstruction methods for diffusion imaging. Different undersampling patterns and two reconstruction approaches were evaluated: conventional CS, based on Berkeley Advanced Reconstruction Toolbox (BART-CS) toolbox, and a new kernel low-rank (KLR)-CS, based on kernel principal component analysis and low-resolution-phase (LRP) maps. 3D CS acquisitions were performed at 9.4T using a 4-element cryocoil on mice (wild type and a MAP6 knockout). Comparison metrics were error and structural similarity index measure (SSIM) on fractional anisotropy (FA) and mean diffusivity (MD), as well as reconstructions of the anterior commissure and fornix. Acceleration factors (AF) up to 6 were considered. In the case of retrospective undersampling, the proposed KLR-CS outperformed BART-CS up to AF = 6 for FA and MD maps and tractography. For instance, for AF = 4, the maximum errors were, respectively, 8.0% for BART-CS and 4.9% for KLR-CS, considering both FA and MD in the corpus callosum. Regarding undersampled acquisitions, these maximum errors became, respectively, 10.5% for BART-CS and 7.0% for KLR-CS. This difference between simulations and acquisitions arose mainly from repetition noise, but also from differences in resonance frequency drift, signal-to-noise ratio, and in reconstruction noise. Despite this increased error, fully sampled and AF = 2 yielded comparable results for FA, MD and tractography, and AF = 4 showed minor faults. Altogether, KLR-CS based on LRP maps seems a robust approach to accelerate preclinical diffusion MRI and thereby limit the effect of the frequency drift."
+      }
+    },
     "dhakal2025practical": {
       "bibkey": "dhakal2025practical",
       "doi": "10.1038/s44303-025-00129-4",
@@ -2039,6 +2064,31 @@
       "pmid": "15324759",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/15324759/",
       "verbatim_abstract": null
+    },
+    "kain2020shanoir": {
+      "bibkey": "kain2020shanoir",
+      "doi": "10.3389/fninf.2020.00020",
+      "doi_url": "https://doi.org/10.3389/fninf.2020.00020",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "eligible",
+        "openalex_primary": "eligible",
+        "pmc_permissions": "eligible"
+      },
+      "license_status": "verified_cc_by",
+      "mesh_terms": [],
+      "oa_url": "https://www.frontiersin.org/articles/10.3389/fninf.2020.00020/pdf",
+      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7248267/",
+      "pmcid": "PMC7248267",
+      "pmid": "32508612",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32508612/",
+      "verbatim_abstract": {
+        "attribution_text": "Abstract from Kain, Michael (2020), Frontiers in Neuroinformatics, licensed under https://creativecommons.org/licenses/by/4.0/.",
+        "license_uri": "https://creativecommons.org/licenses/by/4.0/",
+        "nlm_courtesy_required": true,
+        "source_api": "pubmed",
+        "text": "Clinical multicenter imaging studies are frequent and rely on a wide range of existing tools for sharing data and processing pipelines. This is not the case for preclinical (small animal) studies. Animal population imaging is still in infancy, especially because a complete standardization and control of initial conditions in animal models across labs is still difficult and few studies aim at standardization of acquisition and post-processing techniques. Clearly, there is a need of appropriate tools for the management and sharing of data, post-processing and analysis methods dedicated to small animal imaging. Solutions developed for Human imaging studies cannot be directly applied to this specific domain. In this paper, we present the Small Animal Shanoir (SAS) solution for supporting animal population imaging using tools compatible with open data. The integration of automated workflow tools ensures accessibility and reproducibility of research outputs. By sharing data and imaging processing tools, hosted by SAS, we promote data preparation and tools for reproducibility and reuse, and participation in multicenter or replication \"open science\" studies contributing to the improvement of quality science in preclinical domain. SAS is a first step for promoting open science for small animal imaging and a contribution to the valorization of data and pipelines of reference."
+      }
     },
     "kalantari2024automated": {
       "bibkey": "kalantari2024automated",
@@ -3773,6 +3823,32 @@
       "pmcid": null,
       "pmid": "24989944",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/24989944/",
+      "verbatim_abstract": null
+    },
+    "roussel2022pastis": {
+      "bibkey": "roussel2022pastis",
+      "doi": "10.1002/mrm.29182",
+      "doi_url": "https://doi.org/10.1002/mrm.29182",
+      "license_conflict": false,
+      "license_sources": {
+        "crossref": "ineligible",
+        "openalex_primary": "unknown",
+        "pmc_permissions": "unknown"
+      },
+      "license_status": "not_eligible",
+      "mesh_terms": [
+        "Algorithms",
+        "Cervical Cord",
+        "Humans",
+        "Magnetic Resonance Spectroscopy",
+        "Reproducibility of Results",
+        "Spinal Cord"
+      ],
+      "oa_url": "https://amu.hal.science/hal-03582048v1/file/2022_T.Roussel_7T_MRS_manuscript_SI_hal.pdf",
+      "pmc_url": null,
+      "pmcid": null,
+      "pmid": "35181915",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35181915/",
       "verbatim_abstract": null
     },
     "sahin2023metabolite": {

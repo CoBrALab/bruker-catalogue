@@ -281,6 +281,16 @@ groups:
   city: Zurich
   country: CH
   notes: Small Animal Magnetic Resonance Imaging (SAMRI) multi-species ParaVision reference test data.
+- id: fli-iam
+  name: France Life Imaging — Information Analysis and Management (FLI-IAM / Inria)
+  short_name: FLI-IAM / Shanoir
+  institution: Inria / CNRS / INSERM / Université de Rennes / Université Grenoble Alpes / Université de Strasbourg
+  city: Rennes
+  country: FR
+  homepage_url: https://shanoir.irisa.fr/shanoir-ng/welcome
+  portal_url: https://github.com/fli-iam
+  notes: Developers of Small Animal Shanoir (Shanoir-NG), an open-source imaging repository with native
+    Bruker ParaVision archive upload and Dicomifier conversion used across the French SAIN network.
 - id: fraunhofer-ibmt
   name: Fraunhofer Institute for Biomedical Engineering (IBMT)
   short_name: Fraunhofer IBMT
