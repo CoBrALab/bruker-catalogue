@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-18",
   "publications": {
     "alves2026mrs4brain": {
       "bibkey": "alves2026mrs4brain",
@@ -362,7 +362,7 @@
       "license_conflict": false,
       "license_sources": {
         "crossref": "eligible",
-        "openalex_primary": "ineligible",
+        "openalex_primary": "eligible",
         "pmc_permissions": "eligible"
       },
       "license_status": "override_cc_by",
@@ -4348,32 +4348,6 @@
       "pmcid": null,
       "pmid": "30198115",
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/30198115/",
-      "verbatim_abstract": null
-    },
-    "trotier2022csmp2rage": {
-      "bibkey": "trotier2022csmp2rage",
-      "doi": "10.1097/RLI.0000000000000849",
-      "doi_url": "https://doi.org/10.1097/RLI.0000000000000849",
-      "license_conflict": false,
-      "license_sources": {
-        "crossref": "ineligible",
-        "openalex_primary": "ineligible",
-        "pmc_permissions": "proprietary_notice"
-      },
-      "license_status": "not_eligible",
-      "mesh_terms": [
-        "Algorithms",
-        "Brain",
-        "Gray Matter",
-        "Humans",
-        "Magnetic Resonance Imaging",
-        "Neuroimaging"
-      ],
-      "oa_url": "https://doi.org/10.1097/rli.0000000000000849",
-      "pmc_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9390231/",
-      "pmcid": "PMC9390231",
-      "pmid": "35030106",
-      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/35030106/",
       "verbatim_abstract": null
     },
     "trotier2024subspace": {

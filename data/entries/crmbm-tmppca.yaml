@@ -3,8 +3,9 @@ title: CRMBM tMPPCA (Tensor MP-PCA MRI Denoiser)
 short_name: tMPPCA
 categories:
 - software
-summary: Python and C++/Eigen implementation of Marchenko-Pastur PCA and tensor MP-PCA
-  denoising designed as a preprocessing companion to CRMBM DW-frEPI diffusion acquisitions.
+summary: Python and C++/Eigen Marchenko-Pastur PCA and tensor MP-PCA MRI denoiser supporting
+  magnitude and complex-domain (magnitude + phase) denoising on any Bruker or Siemens NIfTI
+  dataset.
 research_group_ids:
 - crmbm-marseille
 modalities:
@@ -20,10 +21,10 @@ tags:
 - python
 - cpp_c
 paravision_support:
-- generation: pv6
-  status: data_reader_only
-- generation: pv7
-  status: data_reader_only
+- generation: hardware_independent
+  status: tested
+  notes: Operates on NIfTI images (vendor- and ParaVision-version-agnostic; works with
+    Bruker or Siemens acquisitions after NIfTI conversion).
 field_strength:
   status: universal
 access:
@@ -35,6 +36,11 @@ access:
 licensing:
   code_license: MIT
   sequence_terms: open_source
+usage_notes: Supports magnitude and complex-domain denoising (added December 2026; removes
+  the Rician noise floor and outputs denoised phase), multiple 4D NIfTI inputs, linear phase
+  unwinding across echoes (for multi-echo SPGR, VFA/qMT, and phase-cycled bSSFP), and the
+  MP upper-bound estimator for single-slice data. Complex inputs require identical coil-combination
+  weights across volumes; avoid non-linearly combined magnitude inputs such as sum-of-squares.
 distributions:
 - role: source_repo
   url: https://github.com/lsoustelle/tMPPCA
@@ -44,4 +50,4 @@ contact_ids:
 relations:
 - target_id: crmbm-dw-frepi
   type: processes
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'

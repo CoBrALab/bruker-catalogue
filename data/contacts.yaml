@@ -5,13 +5,15 @@
 contacts:
   - contact_id: aurelien-trotier
     name: Aurélien J. Trotier
-    role: Principal Investigator / Sequence Developer
+    role: CNRS Study Engineer / Sequence Developer
     affiliation: CRMSB, UMR 5536 CNRS / Université de Bordeaux
     research_group_ids: [crmsb-bordeaux, pulseq-preclinical]
     public_urls:
       - https://github.com/aTrotier
       - https://github.com/CRMSB
-    contact_consent: pending
+    contact_consent: approved
+    consent_date: "2026-12-18"
+    email: aurelien.trotier@rmsb.u-bordeaux.fr
 
   - contact_id: emeline-ribot
     name: Emeline J. Ribot
@@ -48,7 +50,8 @@ contacts:
     public_urls:
       - https://github.com/lsoustelle
       - https://crmbm.univ-amu.fr/resources/
-    contact_consent: pending
+    contact_consent: declined
+    consent_date: "2026-12-18"
 
   - contact_id: amu-drv-valorisation
     name: Aix-Marseille Université DRV Valorisation (Tech Transfer)
@@ -113,7 +116,9 @@ contacts:
     research_group_ids: [frydman-weizmann]
     public_urls:
       - https://www.weizmann.ac.il/chembiophys/Frydman_group/software
-    contact_consent: pending
+    contact_consent: approved
+    consent_date: "2026-12-18"
+    email: lucio.frydman@weizmann.ac.il
 
   - contact_id: tangi-roussel
     name: Tangi Roussel

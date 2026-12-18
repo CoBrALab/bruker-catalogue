@@ -192,7 +192,7 @@ groups:
   city: Bordeaux
   country: FR
   portal_url: https://github.com/CRMSB
-  notes: Distinct from CRMBM Marseille. Develops CS-MP2RAGE, Subspace MESE/DWI, SG-BSSFP, radial MESE,
+  notes: Distinct from CRMBM Marseille. Develops CS-MP2RAGE, Subspace MESE/DWI, SG-BSSFP,
     and muscle MRI methods.
 - id: csic-biomedical-mr
   name: Biomedical-MR Lab (IIB Sols-Morreale, CSIC/UAM)

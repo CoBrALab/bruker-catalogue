@@ -59,11 +59,10 @@ The following candidate classes are included in the Catalogue:
 - **PCI-Community shares and parameter protocols:** Substantive offer-on-request entries, official login-gated Bruker standard datasets, downloadable `.PvProtocols` or waveform archives, consensus protocol repositories, and reproducible parameter-only forum write-ups.
 - **Official Bruker manufacturer resources:** Official Bruker BioSpin login-gated PCI-Community portal pages for ParaVision release and patch archives, DICOM Export Conformance Statements, the ParaVision 360 feature updates matrix, BioSpec/PharmaScan/Maxwell and MRI RF coil user manuals, official MRI application notes, and ParaVision training or workflow guides, indexed strictly as metadata links without mirroring or redistributing proprietary vendor files.
 - **Bruker Hardware & CAD designs:** 3D-printable animal holders, cradles, cranial mounts, phantom designs, RF coil designs, and custom trigger or rig designs for Bruker MRI systems.
-- **Legacy continuity benchmark:** Existing `CRMSB/PAPER_MP2RAGE_CS` remains indexed as a Siemens reference platform (platform values are described in 3.4), with its paired Siemens Zenodo record (`5059979`) linked on that entry rather than promoted standalone.
 
 The following candidate classes are excluded from the Catalogue:
 
-- **Non-Bruker or vendor-agnostic software:** Clinical-first, Siemens-only, Varian-only, pharmacokinetic-only, or vendor-agnostic toolboxes without Bruker ParaVision integration, and study-specific code snapshots superseded by a canonical upstream toolbox.
+- **Non-Bruker or vendor-agnostic software:** Clinical-first, Siemens-only (including `CRMSB/PAPER_MP2RAGE_CS`, previously retained as a legacy continuity benchmark and removed on 2026-12-18 at author request under Axiom A3), Varian-only, pharmacokinetic-only, or vendor-agnostic toolboxes without Bruker ParaVision integration, and study-specific code snapshots superseded by a canonical upstream toolbox.
 - **Biological study cohorts:** General disease, aging, or experimental animal cohort imaging datasets that do not serve as validation or benchmark Reference Datasets.
 - **Artifact-free publications:** Journal articles or conference abstracts that share no code, binary, protocol, reproducible parameter table, Reference Dataset, or request channel.
 - **Non-MRI or proprietary vendor dumps:** Analytical TopSpin NMR code, mass spectrometry, FTIR, or EPR tools, unrelated name collisions containing `"ParaVision"`, and raw uploads of proprietary Bruker vendor include headers.

@@ -19,10 +19,10 @@ tags:
 - motion_correction
 - python
 paravision_support:
-- generation: pv6
-  status: data_reader_only
-- generation: pv7
-  status: data_reader_only
+- generation: hardware_independent
+  status: tested
+  notes: Operates on NIfTI images (vendor- and ParaVision-version-agnostic; works with
+    Bruker or Siemens acquisitions after NIfTI conversion).
 field_strength:
   status: universal
 access:
@@ -37,6 +37,9 @@ licensing:
   sequence_terms: eula_required
   notes: Custom AMU/CNRS copyright license (LICENSE) with separate licensing for the
     optional ihMT-MoCo module.
+usage_notes: Operates on NIfTI ihMT datasets converted from any Bruker ParaVision version
+  or Siemens scanner; optional gradient non-linearity unwarping requires a Siemens .grad file
+  and optional ihMT-MoCo targets human brain data.
 distributions:
 - role: source_repo
   url: https://github.com/lsoustelle/ihmt_proc
@@ -49,4 +52,4 @@ relations:
 citations:
 - bibkey: hertanu2022ihmt1
   role: companion_software
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'

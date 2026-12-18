@@ -19,10 +19,10 @@ tags:
 - python
 - cpp_c
 paravision_support:
-- generation: pv6
-  status: data_reader_only
-- generation: pv7
-  status: data_reader_only
+- generation: hardware_independent
+  status: tested
+  notes: Operates on NIfTI images (vendor- and ParaVision-version-agnostic; works with
+    Bruker or Siemens acquisitions after NIfTI conversion).
 field_strength:
   status: universal
 access:
@@ -34,6 +34,8 @@ access:
 licensing:
   code_license: MIT
   sequence_terms: open_source
+usage_notes: Accepts NIfTI inputs converted from any Bruker ParaVision version or Siemens
+  scanner (for example, via dcm2niix or Dicomifier).
 distributions:
 - role: source_repo
   url: https://github.com/lsoustelle/qMT
@@ -48,4 +50,4 @@ relations:
 citations:
 - bibkey: soustelle2023qmt
   role: primary_method
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'

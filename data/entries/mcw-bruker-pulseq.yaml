@@ -10,7 +10,6 @@ summary: Native ParaVision user method that reads and executes hardware-independ
 research_group_ids:
 - mcw-budde
 - pulseq-preclinical
-- crmsb-bordeaux
 included_methods:
 - bruker_pulseq
 modalities:
@@ -69,7 +68,6 @@ distributions:
   notes: PCI-Community collaborative Bruker Pulseq thread (updated Nov 2026).
 contact_ids:
 - matt-budde
-- aurelien-trotier
 family_id: pulseq-bruker
 relations:
 - target_id: pulseq-bruker-interpreter
@@ -80,4 +78,4 @@ citations:
   role: background_methodology
 - bibkey: chen2026pulseq
   role: application
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'
