@@ -130,7 +130,9 @@ contacts:
     public_urls:
       - https://www.weizmann.ac.il/chembiophys/Frydman_group/software
       - https://github.com/tngrssl
-    contact_consent: pending
+    contact_consent: approved
+    consent_date: "2026-12-19"
+    email: tangi.roussel@gmx.com
 
   - contact_id: maxime-yon
     name: Maxime Yon
